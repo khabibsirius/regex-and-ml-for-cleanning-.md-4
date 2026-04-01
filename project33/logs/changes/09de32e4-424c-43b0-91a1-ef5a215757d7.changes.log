@@ -1,0 +1,297 @@
+DETAILED CHANGE LOG
+generated_at: 2026-03-31T11:28:37
+source_file: C:\project\last\project33\inputs\09de32e4-424c-43b0-91a1-ef5a215757d7.md
+output_file: C:\project\last\project33\outputs\09de32e4-424c-43b0-91a1-ef5a215757d7.md
+status: cleaned
+confirmation: PENDING_REVIEW
+
+SUMMARY
+deleted_rows: 8
+changed_rows: 134
+inserted_rows: 0
+
+DELETED ROWS
+- L1: ![](_page_0_Picture_0.jpeg)
+- L2: 
+- L7: ![](_page_2_Picture_0.jpeg)
+- L8: 
+- L15: ![](_page_2_Picture_4.jpeg)
+- L16: 
+- L2297: 
+- L2298: ![](_page_131_Picture_0.jpeg)
+
+CHANGED ROWS
+~ OLD L49: Ey, ikki jahon birliging isbotiga goʻyo, Zarroti jahon mazharida<sup>1</sup> kun kibi paydo.
+  NEW L43: Ey, ikki jahon birliging isbotiga goʻyo, Zarroti jahon mazharida kun kibi paydo.
+~ OLD L50: 
+  NEW L44: 
+~ OLD L51: Ham Avval-u, Oxirsen-u, ham Zohir-u Botin, Ham Mubdiyi ashyosen-u, ham Hayyi tavono<sup>2</sup>.
+  NEW L45: Ham Avval-u, Oxirsen-u, ham Zohir-u Botin, Ham Mubdiyi ashyosen-u, ham Hayyi tavono .
+~ OLD L52: 
+  NEW L46: 
+~ OLD L53: Bosh birla muallaq turar amringni eshitib, Koʻkning tabaqotikim, erur xirqasi xazro<sup>3</sup>.
+  NEW L47: Bosh birla muallaq turar amringni eshitib, Koʻkning tabaqotikim, erur xirqasi xazro .
+~ OLD L57: <sup>2</sup> Bu tavsiflar «Asmoi husna»dan, ya'ni Haq taoloning 99 ta eng goʻzal ism-sifatlaridan olingan.
+  NEW L51: Bu tavsiflar «Asmoi husna»dan, ya'ni Haq taoloning 99 ta eng goʻzal ism-sifatlaridan olingan.
+~ OLD L63: Bahr-u barr erur gʻarqi ni'aming, oning uchun, Daryogʻa tegar mavj tun-u xorgʻa xoro<sup>4</sup>.
+  NEW L57: Bahr-u barr erur gʻarqi ni'aming, oning uchun, Daryogʻa tegar mavj tun-u xorgʻa xoro .
+~ OLD L64: 
+  NEW L58: 
+~ OLD L65: Anvoyi mazohirkim erur husnun(g)ga mir'ot, Ismedur-u, yoʻq Sensiz anga hech musammo<sup>5</sup>.
+  NEW L59: Anvoyi mazohirkim erur husnun(g)ga mir'ot, Ismedur-u, yoʻq Sensiz anga hech musammo .
+~ OLD L66: 
+  NEW L60: 
+~ OLD L67: Husn elining ogʻzidin tushmaydur otingkim, Har zarra erur vahdating izhoriga goʻyo<sup>6</sup>.
+  NEW L61: Husn elining ogʻzidin tushmaydur otingkim, Har zarra erur vahdating izhoriga goʻyo .
+~ OLD L68: 
+  NEW L62: 
+~ OLD L69: Ahmad dami «Lo uhsiy» urar chun sifatingda, Ne haddi bila Lutfiy sano aylasun insho?!.<sup>7</sup>
+  NEW L63: Ahmad dami «Lo uhsiy» urar chun sifatingda, Ne haddi bila Lutfiy sano aylasun insho?!.
+~ OLD L75: <sup>\*</sup> Xoro – 1) qimmatbaho tosh; 2) tovlanib turadigan qimmatli ipak toʻqima. Isro surasining 70-oyatiga ishora, ma'nosi: «Darhaqiqat, Biz Odam farzandlarini (ya'ni, iymon ahllarini) aziz-u mukarram qildik, ularni barr-u bahrda – quruqlik va dengizda (ulovlarda) koʻtarib qoʻydik, ularga goʻzal, pok, halol narsalardan rizq berdik va haqiqatan, ularni Oʻzimiz yaratgan koʻplab narsalardan ustun qildik».
+  NEW L69: \* Xoro – 1) qimmatbaho tosh; 2) tovlanib turadigan qimmatli ipak toʻqima. Isro surasining 70-oyatiga ishora, ma'nosi: «Darhaqiqat, Biz Odam farzandlarini (ya'ni, iymon ahllarini) aziz-u mukarram qildik, ularni barr-u bahrda – quruqlik va dengizda (ulovlarda) koʻtarib qoʻydik, ularga goʻzal, pok, halol narsalardan rizq berdik va haqiqatan, ularni Oʻzimiz yaratgan koʻplab narsalardan ustun qildik».
+~ OLD L76: 
+  NEW L70: 
+~ OLD L77: <sup>5</sup> «Xilma-xil mazharlar, ya'ni ko'rinib turuvchi turli-tuman narsalar Sening husningga ko'zgudir, oinadir. Ularning hammasi bir ismdan iboratdir-u, lekin ularga Sendan boshqa nom beruvchi zot yo'qdir».
+  NEW L71: «Xilma-xil mazharlar, ya'ni ko'rinib turuvchi turli-tuman narsalar Sening husningga ko'zgudir, oinadir. Ularning hammasi bir ismdan iboratdir-u, lekin ularga Sendan boshqa nom beruvchi zot yo'qdir».
+~ OLD L78: 
+  NEW L72: 
+~ OLD L79: <sup>6</sup> «Sening muborak, goʻzal noming husn ahlining, goʻzallik ahlining tilidan tushmaydi, chunki har bir zarra Sening birligingni – yakka-yagonaligingni oshkor soʻzlab turadi!»
+  NEW L73: «Sening muborak, goʻzal noming husn ahlining, goʻzallik ahlining tilidan tushmaydi, chunki har bir zarra Sening birligingni – yakka-yagonaligingni oshkor soʻzlab turadi!»
+~ OLD L113: Shakardek ogʻzi manga qubla<sup>8</sup> omad xufya, Nedur soʻzi oni(ng), shirin kerak, ado qilsa.
+  NEW L107: Shakardek ogʻzi manga qubla omad xufya, Nedur soʻzi oni(ng), shirin kerak, ado qilsa.
+~ OLD L119: <sup>8</sup> Qubla – boʻsa, oʻpich. (Qibla – yuzlanadigan tomon, muqaddas Ka'ba.)
+  NEW L113: Qubla – boʻsa, oʻpich. (Qibla – yuzlanadigan tomon, muqaddas Ka'ba.)
+~ OLD L179: Oy yuzung lavhinda mahfuz oyati «Umm ul-Kitob»<sup>9</sup>, Tugʻmadi barlos ulusindin seningdek oftob.
+  NEW L173: Oy yuzung lavhinda mahfuz oyati «Umm ul-Kitob» , Tugʻmadi barlos ulusindin seningdek oftob.
+~ OLD L183: Qoʻpti husnungdin qiyomat yetti kishvardin bu kun, Ishta<sup>10</sup>, qosh-u koʻz, kiprik – daftari yavm ul-hisob.
+  NEW L177: Qoʻpti husnungdin qiyomat yetti kishvardin bu kun, Ishta , qosh-u koʻz, kiprik – daftari yavm ul-hisob.
+~ OLD L191: <sup>9</sup> «Umm ul-Kitob» – Kitobning (Qur'onning) asli, onasi. Oli Imron surasi, 7-oyatida kelgan ibora. Oyat ma'nosi: «Sizga Kitobni (Qur'onni) nozil qilgan Zot Udir. U (Qur'on)ning bir qismi muhkam (ochiq va aniq) oyatlardirki, ular Kitobning onasi (asli-tamali)dir, bir qismi esa mutashobih oyatlardir...»
+  NEW L185: «Umm ul-Kitob» – Kitobning (Qur'onning) asli, onasi. Oli Imron surasi, 7-oyatida kelgan ibora. Oyat ma'nosi: «Sizga Kitobni (Qur'onni) nozil qilgan Zot Udir. U (Qur'on)ning bir qismi muhkam (ochiq va aniq) oyatlardirki, ular Kitobning onasi (asli-tamali)dir, bir qismi esa mutashobih oyatlardir...»
+~ OLD L199: Ittek chu meni jon torturaturguncha munungdek, Koʻz qoq bir-u<sup>11</sup>, kirpuk oʻqina qilgʻil ishorat.
+  NEW L193: Ittek chu meni jon torturaturguncha munungdek, Koʻz qoq bir-u , kirpuk oʻqina qilgʻil ishorat.
+~ OLD L211: <sup>11</sup> «Bir koʻz qoq-u», - deyilmoqchi.
+  NEW L205: «Bir koʻz qoq-u», - deyilmoqchi.
+~ OLD L221: Zulfungni koʻrub qildi koʻngul mayli ziyorat, Ul silsilagʻa berdi ravon dasti irodat<sup>12</sup>.
+  NEW L215: Zulfungni koʻrub qildi koʻngul mayli ziyorat, Ul silsilagʻa berdi ravon dasti irodat .
+~ OLD L222: 
+  NEW L216: 
+~ OLD L223: Har kimki shahid boʻlmadi dilbar qilichidin, Bechora borib topmadi ul shahdi shahodat<sup>13</sup>.
+  NEW L217: Har kimki shahid boʻlmadi dilbar qilichidin, Bechora borib topmadi ul shahdi shahodat .
+~ OLD L229: Sochingni koʻrub, halqa bagoʻsh oʻldi qoshingda, Har kimki urar erdi burun lofi sivodat<sup>14</sup>.
+  NEW L223: Sochingni koʻrub, halqa bagoʻsh oʻldi qoshingda, Har kimki urar erdi burun lofi sivodat .
+~ OLD L230: 
+  NEW L224: 
+~ OLD L231: Oshiqqa oʻzin sotsa raqibing, nega mengzar? Arslon bila tulkugaki, lof ursa jalodat<sup>15</sup>.
+  NEW L225: Oshiqqa oʻzin sotsa raqibing, nega mengzar? Arslon bila tulkugaki, lof ursa jalodat .
+~ OLD L232: 
+  NEW L226: 
+~ OLD L233: Xurshid tugʻar har kun oʻshul oy yoqasidin, Oy koʻnglakiga Haq ne balo berdi saodat!<sup>16</sup>
+  NEW L227: Xurshid tugʻar har kun oʻshul oy yoqasidin, Oy koʻnglakiga Haq ne balo berdi saodat!
+~ OLD L234: 
+  NEW L228: 
+~ OLD L235: Qutlugʻ ayogʻing yerga tegibdur, oning uchun El yerga qoʻyub bosh, qilur barcha ibodat<sup>17</sup>.
+  NEW L229: Qutlugʻ ayogʻing yerga tegibdur, oning uchun El yerga qoʻyub bosh, qilur barcha ibodat .
+~ OLD L236: 
+  NEW L230: 
+~ OLD L237: Ne boʻlgʻay, agar Lutfiyi bechorani koʻrsang? Kim, xayr ishidur – xastagʻa kim qilsa iyodat<sup>18</sup>.
+  NEW L231: Ne boʻlgʻay, agar Lutfiyi bechorani koʻrsang? Kim, xayr ishidur – xastagʻa kim qilsa iyodat .
+~ OLD L243: <sup>17</sup> «Sening muborak oyogʻing yerga tekkan ekan, shuning uchun xalq, odamlar boshini yerga qoʻyib, hammalari Haq taologa ibodat qilishadi!» Bu xitob janob Paygʻambarimiz Muhammad alayhissalomga qaratilgan.
+  NEW L237: «Sening muborak oyogʻing yerga tekkan ekan, shuning uchun xalq, odamlar boshini yerga qoʻyib, hammalari Haq taologa ibodat qilishadi!» Bu xitob janob Paygʻambarimiz Muhammad alayhissalomga qaratilgan.
+~ OLD L244: 
+  NEW L238: 
+~ OLD L245: <sup>18</sup> «Bechora Lutfiyni bir borib koʻrsang, nima boʻlar edi, axir, bemorni yoʻqlab, holidan xabar olish yaxshi, xayrli, savob ishdir!» Iyodat – bemorni yoʻqlab borish, holidan xabar olish.
+  NEW L239: «Bechora Lutfiyni bir borib koʻrsang, nima boʻlar edi, axir, bemorni yoʻqlab, holidan xabar olish yaxshi, xayrli, savob ishdir!» Iyodat – bemorni yoʻqlab borish, holidan xabar olish.
+~ OLD L246: 
+  NEW L240: 
+~ OLD L247: <sup>14</sup> «Sening sochingni koʻrib, avval ulugʻlikdan, rahnamolikdan, shohlik-sultonlikdan lof uradigan kimki bor boʻlsa, endi huzuringda halqa bagoʻsh boʻldi, ya'ni senga sodiq, samimiy qul boʻldi». Halqa bagoʻsh boʻlmoq — mumtoz she'riyat tilida qul boʻlmoqni bildiradi. Chunki eski zamonda kimki qul boʻlsa, uning qulogʻiga qullik halqasini taqib qoʻyishgan.
+  NEW L241: «Sening sochingni koʻrib, avval ulugʻlikdan, rahnamolikdan, shohlik-sultonlikdan lof uradigan kimki bor boʻlsa, endi huzuringda halqa bagoʻsh boʻldi, ya'ni senga sodiq, samimiy qul boʻldi». Halqa bagoʻsh boʻlmoq — mumtoz she'riyat tilida qul boʻlmoqni bildiradi. Chunki eski zamonda kimki qul boʻlsa, uning qulogʻiga qullik halqasini taqib qoʻyishgan.
+~ OLD L279: Bu Lutfiyi bechoragʻa gah-gah nazar ayla, Ey turki sumansoidu, v-ey<sup>19</sup> sarvi parizod.
+  NEW L273: Bu Lutfiyi bechoragʻa gah-gah nazar ayla, Ey turki sumansoidu, v-ey sarvi parizod.
+~ OLD L287: <sup>19</sup> "V-ey" - "va ey" so'zining qisqargan shakli.
+  NEW L281: "V-ey" - "va ey" so'zining qisqargan shakli.
+~ OLD L301: Tut quloq Lutfiyning iboratigʻa, Kim, oning lafzini guhar dedilar. Ul koʻzki Horut<sup>20</sup> anga shogirdi kamindur, Choʻlpon dedim, ul vajh ilakim tonggʻa yaqindur.
+  NEW L295: Tut quloq Lutfiyning iboratigʻa, Kim, oning lafzini guhar dedilar. Ul koʻzki Horut anga shogirdi kamindur, Choʻlpon dedim, ul vajh ilakim tonggʻa yaqindur.
+~ OLD L315: <sup>20</sup> Horut – Qur'oni karimda zikri kelgan, insonlarni sehr balosidan ogohlantirib, sehrni o'rgatuvchi ikki farishtaning biri. Baqara surasi, 102-oyati ma'nosi: «...Lekin u shaytonlar insonlarga Bobildagi Horut va Morut ismli ikki farishtaga tushirilgan (ilhom bilan bildirilgan) narsani – (ya'ni) sehrni o'rgatib, kofir bo'ldilar. Holbuki, u ikkovlari (mo'jiza bilan sehrning farqini bildirar va) toki: «Biz faqat fitnamiz – imtihon (uchun yuborilgan)miz; zinhor (sehr qilib) kofir bo'lma!» – demasdan turib, hech kimga (biror narsani) o'rgatmas edilar».
+  NEW L309: Horut – Qur'oni karimda zikri kelgan, insonlarni sehr balosidan ogohlantirib, sehrni o'rgatuvchi ikki farishtaning biri. Baqara surasi, 102-oyati ma'nosi: «...Lekin u shaytonlar insonlarga Bobildagi Horut va Morut ismli ikki farishtaga tushirilgan (ilhom bilan bildirilgan) narsani – (ya'ni) sehrni o'rgatib, kofir bo'ldilar. Holbuki, u ikkovlari (mo'jiza bilan sehrning farqini bildirar va) toki: «Biz faqat fitnamiz – imtihon (uchun yuborilgan)miz; zinhor (sehr qilib) kofir bo'lma!» – demasdan turib, hech kimga (biror narsani) o'rgatmas edilar».
+~ OLD L333: Katon<sup>21</sup> yangliq meni behol qilgʻon – Qamartek tal'ati tobandasidur.
+  NEW L327: Katon yangliq meni behol qilgʻon – Qamartek tal'ati tobandasidur.
+~ OLD L349: <sup>21</sup> Katon (katton) – oyning yorugʻiga chiday olmay tez yirtiladigan, kanopdan toʻqilgan kiyim.
+  NEW L343: Katon (katton) – oyning yorugʻiga chiday olmay tez yirtiladigan, kanopdan toʻqilgan kiyim.
+~ OLD L359: Ey sarvi guluzor, yangogʻingdin oʻftonib<sup>22</sup>, Yobongʻa shahrdin qochibon, lola zor erur.
+  NEW L353: Ey sarvi guluzor, yangogʻingdin oʻftonib , Yobongʻa shahrdin qochibon, lola zor erur.
+~ OLD L369: Umrinda gul yuzungga oʻzun bir dam oʻxshatib, Boʻlmish araqta gʻarq<sup>23</sup>, hanuz infi'oli<sup>24</sup> bor.
+  NEW L363: Umrinda gul yuzungga oʻzun bir dam oʻxshatib, Boʻlmish araqta gʻarq , hanuz infi'oli bor.
+~ OLD L370: 
+  NEW L364: 
+~ OLD L371: <sup>22</sup> O'ftonmoq - uyalmoq, xijolat bo'lmoq, tortinmoq.<sup>&</sup>lt;sup>23</sup> Araqda gʻarq boʻlmoq – terga botmoq. Infi'ol - xijolat, uyalish, biror narsadan ta'sirlanish.
+  NEW L365: O'ftonmoq - uyalmoq, xijolat bo'lmoq, tortinmoq. & lt;sup>23 Araqda gʻarq boʻlmoq – terga botmoq. Infi'ol - xijolat, uyalish, biror narsadan ta'sirlanish.
+~ OLD L372: 
+  NEW L366: 
+~ OLD L373: Gulgun qabo netak quchar ul inchka belni, Afsun oʻqurmu, yoxud oning oʻzga oli<sup>25</sup> bor?
+  NEW L367: Gulgun qabo netak quchar ul inchka belni, Afsun oʻqurmu, yoxud oning oʻzga oli bor?
+~ OLD L387: Ul bel-u ogʻizdin ne tamattu<sup>26</sup> koʻrayinkim, Ma'dum<sup>27</sup> tamannosi-yu, ne multamase bor.
+  NEW L381: Ul bel-u ogʻizdin ne tamattu koʻrayinkim, Ma'dum tamannosi-yu, ne multamase bor.
+~ OLD L391: <sup>&</sup>lt;sup>25</sup> Ol – 1) huzur, old tomon, ro'baro'lik; 2) peshona, chakka; 3) qizil, qizil tus; 4) hiyla, finb; 5) oila, xonadon, qarindosh-urug'. Bu o'rinda hiyla-finb ma'nosida kelmoqda.
+  NEW L385: & lt;sup>25 Ol – 1) huzur, old tomon, ro'baro'lik; 2) peshona, chakka; 3) qizil, qizil tus; 4) hiyla, finb; 5) oila, xonadon, qarindosh-urug'. Bu o'rinda hiyla-finb ma'nosida kelmoqda.
+~ OLD L403: Lutfiy tilagay ulki, yuzungni koʻrub oʻlsa, Rad qilmaki miskinga, muvajjah<sup>28</sup> havase bor.
+  NEW L397: Lutfiy tilagay ulki, yuzungni koʻrub oʻlsa, Rad qilmaki miskinga, muvajjah havase bor.
+~ OLD L409: Yoʻlungda qosh erur koʻz bahrina pul<sup>29</sup>, Sanga har nechakim mundin guzar bor.
+  NEW L403: Yoʻlungda qosh erur koʻz bahrina pul , Sanga har nechakim mundin guzar bor.
+~ OLD L421: Laylat ul-me'rojning<sup>30</sup> sharhi sochi tobindadur. «Qoba qavsayn»<sup>31</sup> ittihodi<sup>32</sup> qoshi mehrobindadur.
+  NEW L415: Laylat ul-me'rojning sharhi sochi tobindadur. «Qoba qavsayn» ittihodi qoshi mehrobindadur.
+~ OLD L422: 
+  NEW L416: 
+~ OLD L423: Xizrning ayni yoshunmish, koʻktin inmas ham Masih, Netsun, ul mu'jiz bu dam yoquti serobindadur<sup>33</sup>.
+  NEW L417: Xizrning ayni yoshunmish, koʻktin inmas ham Masih, Netsun, ul mu'jiz bu dam yoquti serobindadur .
+~ OLD L424: 
+  NEW L418: 
+~ OLD L425: Xomayi qudrat-la bitganda ne mus'hafdur yuzi, Kim, malohat<sup>34</sup> oyati majmu aning bobindadur.
+  NEW L419: Xomayi qudrat-la bitganda ne mus'hafdur yuzi, Kim, malohat oyati majmu aning bobindadur.
+~ OLD L426: 
+  NEW L420: 
+~ OLD L427: Koʻp yugurdi ravzada aynan tusammo Salsabil, Topmadi ul choshnikim, shakkari nobindadur<sup>35</sup>.
+  NEW L421: Koʻp yugurdi ravzada aynan tusammo Salsabil, Topmadi ul choshnikim, shakkari nobindadur .
+~ OLD L433: <sup>&</sup>lt;sup>32</sup> Ittihod – birlashish, birikish, qovushish (ikki yoyning bir-biriga yaqin kelishi).
+  NEW L427: & lt;sup>32 Ittihod – birlashish, birikish, qovushish (ikki yoyning bir-biriga yaqin kelishi).
+~ OLD L434: 
+  NEW L428: 
+~ OLD L435: <sup>&</sup>lt;sup>33</sup> Xizrning ayni – Xizr alayhissalom hayot suvini topgan buloq. Majma' ul-bahraynga ishorat bor. Ko'ktin inmas ham Masih – Iso Masih ibn Maryam alayhissalomning osmondan tushishlari haqidagi islomiy e'tiqodga ishora. Baytning ma'nosi: «Xizr alayhissalomning abadiy hayot suvini topgan bulog'i ham, hazrati Iso Masih alayhissalomning osmondan tushish mo'jizalari ham u zotning yoquti serobida mavjuddir.
+  NEW L429: & lt;sup>33 Xizrning ayni – Xizr alayhissalom hayot suvini topgan buloq. Majma' ul-bahraynga ishorat bor. Ko'ktin inmas ham Masih – Iso Masih ibn Maryam alayhissalomning osmondan tushishlari haqidagi islomiy e'tiqodga ishora. Baytning ma'nosi: «Xizr alayhissalomning abadiy hayot suvini topgan bulog'i ham, hazrati Iso Masih alayhissalomning osmondan tushish mo'jizalari ham u zotning yoquti serobida mavjuddir.
+~ OLD L445: Lutfiyni mayxonada oshufta koʻrsang, qilma ayb, Kim, bu majnun ixtiyori zulfi qullobindadur<sup>37</sup>.
+  NEW L439: Lutfiyni mayxonada oshufta koʻrsang, qilma ayb, Kim, bu majnun ixtiyori zulfi qullobindadur .
+~ OLD L446: 
+  NEW L440: 
+~ OLD L447: * * *
+  NEW L441: * * *
+~ OLD L448: 
+  NEW L442: 
+~ OLD L449: Ulkim yangogʻi koʻzuma gulzor koʻrunur, Xoʻblar koʻzima andin oʻgun<sup>38</sup> xor koʻrunur.
+  NEW L443: Ulkim yangogʻi koʻzuma gulzor koʻrunur, Xoʻblar koʻzima andin oʻgun xor koʻrunur.
+~ OLD L450: 
+  NEW L444: 
+~ OLD L451: Ketti xiradim boshta, chu ul qoshini koʻrdum, Oy boshta payvasta hilol, or<sup>39</sup>, koʻrunur.
+  NEW L445: Ketti xiradim boshta, chu ul qoshini koʻrdum, Oy boshta payvasta hilol, or , koʻrunur.
+~ OLD L457: <sup>&</sup>lt;sup>37</sup> Oshufta: 1) maftun boʻlgan, berilgan, oshiq boʻlgan, shaydo boʻlgan; 2) parishon, tarqoq, roʻzgʻigan. Qullob: 1) qarmoq; 2) sirtmoq; 3) majozan: soch, zulf. Mayxona - tasavvufda 1) bandaning ishq va shavq bilan Rabbiga munojot qiladigan joyi; 2) komil insonning ilohiy ishq, shavq va ma'rifatga toʻla koʻngli, xonaqoh; 3) lohut olami (Tahonaviy, II, 1653).
+  NEW L451: & lt;sup>37 Oshufta: 1) maftun boʻlgan, berilgan, oshiq boʻlgan, shaydo boʻlgan; 2) parishon, tarqoq, roʻzgʻigan. Qullob: 1) qarmoq; 2) sirtmoq; 3) majozan: soch, zulf. Mayxona - tasavvufda 1) bandaning ishq va shavq bilan Rabbiga munojot qiladigan joyi; 2) komil insonning ilohiy ishq, shavq va ma'rifatga toʻla koʻngli, xonaqoh; 3) lohut olami (Tahonaviy, II, 1653).
+~ OLD L458: 
+  NEW L452: 
+~ OLD L459: <sup>&</sup>lt;sup>38</sup> Oʻgun – boshqa, oʻzga, (biror kishi yoki narsadan) tashqari.
+  NEW L453: & lt;sup>38 Oʻgun – boshqa, oʻzga, (biror kishi yoki narsadan) tashqari.
+~ OLD L513: Zarratek tor ogʻzidin qaydin topilsun bizga kom? Kim, kalom ahli aqal derlarki: «Yoʻq sonindadur»<sup>40</sup>.
+  NEW L507: Zarratek tor ogʻzidin qaydin topilsun bizga kom? Kim, kalom ahli aqal derlarki: «Yoʻq sonindadur» .
+~ OLD L1073: Nechakim, hukming erur, shohim, ravon Lutfiy uza, Chun har ish soʻrulgʻusi, albatta, adl-u dod qil<sup>55</sup>.
+  NEW L1067: Nechakim, hukming erur, shohim, ravon Lutfiy uza, Chun har ish soʻrulgʻusi, albatta, adl-u dod qil .
+~ OLD L1074: 
+  NEW L1068: 
+~ OLD L1075: * * *
+  NEW L1069: * * *
+~ OLD L1076: 
+  NEW L1070: 
+~ OLD L1077: Ey oyati rahmat yuzungiz sha'nida nozil<sup>56</sup>, Boʻlgʻay qocharıng birla qachon mehr muqobil.
+  NEW L1071: Ey oyati rahmat yuzungiz sha'nida nozil , Boʻlgʻay qocharıng birla qachon mehr muqobil.
+~ OLD L1083: <sup>55</sup> Baytda ishorat qilingan oyatlar: Takosur surasi, 8-oyat, ma'nosi: «Soʻng yana qasamki, u kun (sizlar dunyoda berilgan) ne'matlardan soʻralgaysizlar». Luqmon surasi, 36-oyat, ma'nosi: «Oʻzingiz bilmagan narsaga ergashmang! Chunki quloq, koʻz va koʻngil – bularning har biri oʻshandan (siz ergashgan narsadan) savol qilinguvchidir».
+  NEW L1077: Baytda ishorat qilingan oyatlar: Takosur surasi, 8-oyat, ma'nosi: «Soʻng yana qasamki, u kun (sizlar dunyoda berilgan) ne'matlardan soʻralgaysizlar». Luqmon surasi, 36-oyat, ma'nosi: «Oʻzingiz bilmagan narsaga ergashmang! Chunki quloq, koʻz va koʻngil – bularning har biri oʻshandan (siz ergashgan narsadan) savol qilinguvchidir».
+~ OLD L1087: Yolgʻuz men emasmenmu sening birla giriftor? Husningga turur hur-u malak jon bila moyil<sup>57</sup>.
+  NEW L1081: Yolgʻuz men emasmenmu sening birla giriftor? Husningga turur hur-u malak jon bila moyil .
+~ OLD L1091: Jon mus'hafi si pora<sup>58</sup> boʻlur qaygʻuda har dam, Yengil iliki boʻynina to boʻldi hamoyil.
+  NEW L1085: Jon mus'hafi si pora boʻlur qaygʻuda har dam, Yengil iliki boʻynina to boʻldi hamoyil.
+~ OLD L1105: <sup>57</sup> Baytda ishorat qilingan oyat: Tahrim surasi, 4-oyati, ma'nosi: «...Agar sizlar u (Paygʻambar)ga qarshi bir-biringizga suyanchiq boʻlsangizlar, shubhasiz, Alloh Oʻzi uning doʻsti va madadkoridir, Jabroil ham, solih moʻminlar ham (uning yordamchilaridir). Undan keyin farishtalar ham unga suyanchiq (yordamchi)dir».
+  NEW L1099: Baytda ishorat qilingan oyat: Tahrim surasi, 4-oyati, ma'nosi: «...Agar sizlar u (Paygʻambar)ga qarshi bir-biringizga suyanchiq boʻlsangizlar, shubhasiz, Alloh Oʻzi uning doʻsti va madadkoridir, Jabroil ham, solih moʻminlar ham (uning yordamchilaridir). Undan keyin farishtalar ham unga suyanchiq (yordamchi)dir».
+~ OLD L1153: Oy yuzungdin yetti kishvar xoʻblarigʻa infi'ol<sup>59</sup>, Dilraboligʻ fanni husnung davrida topti kamol.
+  NEW L1147: Oy yuzungdin yetti kishvar xoʻblarigʻa infi'ol , Dilraboligʻ fanni husnung davrida topti kamol.
+~ OLD L1157: <sup>59</sup> Infi'ol - xijolat, uyalish, biror narsadan ta'sirlanish.
+  NEW L1151: Infi'ol - xijolat, uyalish, biror narsadan ta'sirlanish.
+~ OLD L1183: Oy yuzungni kunga oʻxshatsam, muvajjahdur<sup>60</sup> dalil, Obi hayvon desam ogʻzingni, erur molokalom<sup>61</sup>.
+  NEW L1177: Oy yuzungni kunga oʻxshatsam, muvajjahdur dalil, Obi hayvon desam ogʻzingni, erur molokalom .
+~ OLD L1193: Vaz-zuho, Val-layl<sup>62</sup> oʻqurmen zulf-u yuzungni koʻrub, Kechti Lutfiy umri-yu, virdi erur bu subh-u shom.
+  NEW L1187: Vaz-zuho, Val-layl oʻqurmen zulf-u yuzungni koʻrub, Kechti Lutfiy umri-yu, virdi erur bu subh-u shom.
+~ OLD L1194: 
+  NEW L1188: 
+~ OLD L1195: <sup>60</sup> Muvajjah – maqbul, yaxshi, yoqimli.
+  NEW L1189: Muvajjah – maqbul, yaxshi, yoqimli.
+~ OLD L1429: Oy yuzungning husnikim, ruh anglamas kayfiyatin, Qildi isbot «Ahsanut-taqvim»ning<sup>63</sup> mohiyatin.
+  NEW L1423: Oy yuzungning husnikim, ruh anglamas kayfiyatin, Qildi isbot «Ahsanut-taqvim»ning mohiyatin.
+~ OLD L1443: <sup>63</sup> Ahsanut-taqvim — eng goʻzal shakl-shamoyil. Tin surasining, 1-4-oyatlariga ishora, ma'nosi: «Anjirga qasam va zaytunga qasam, Sino togʻiga va ushbu omonlik shahri (boʻlmish Makka)ga qasamki, darhaqiqat, Biz insonni eng goʻzal shakl-shamoyilda yaratdik».
+  NEW L1437: Ahsanut-taqvim — eng goʻzal shakl-shamoyil. Tin surasining, 1-4-oyatlariga ishora, ma'nosi: «Anjirga qasam va zaytunga qasam, Sino togʻiga va ushbu omonlik shahri (boʻlmish Makka)ga qasamki, darhaqiqat, Biz insonni eng goʻzal shakl-shamoyilda yaratdik».
+~ OLD L1447: Yuz uza zulfungni solib boʻstonda yurusang biror, Sunbul mengizlik toʻlgʻonur oʻz-oʻzicha vard-u<sup>64</sup> suman.
+  NEW L1441: Yuz uza zulfungni solib boʻstonda yurusang biror, Sunbul mengizlik toʻlgʻonur oʻz-oʻzicha vard-u suman.
+~ OLD L1457: Bu Lutfiy koʻngli orzular zulfung javorinda oʻrin, Har necha ul kufr elidur, «Iymondin ul hubbul-vatan»<sup>65</sup>.
+  NEW L1451: Bu Lutfiy koʻngli orzular zulfung javorinda oʻrin, Har necha ul kufr elidur, «Iymondin ul hubbul-vatan» .
+~ OLD L1569: Ey chibin, ul damki, irni sori parvoz aylading, Bizni yetkursang ne boʻlgʻay, eltubon ol ustina. Ul tani siymin uza yel teksa, titrar koʻnglaki, Titragay andoqki mudxil<sup>66</sup> ganj ila mol ustina.
+  NEW L1563: Ey chibin, ul damki, irni sori parvoz aylading, Bizni yetkursang ne boʻlgʻay, eltubon ol ustina. Ul tani siymin uza yel teksa, titrar koʻnglaki, Titragay andoqki mudxil ganj ila mol ustina.
+~ OLD L1570: 
+  NEW L1564: 
+~ OLD L1571: Bilmagay ul til ogʻizdin, hech yoʻq qaygʻu bila, Lutfiyning umri tugandi qiyl ila qol<sup>67</sup> ustina.
+  NEW L1565: Bilmagay ul til ogʻizdin, hech yoʻq qaygʻu bila, Lutfiyning umri tugandi qiyl ila qol ustina.
+~ OLD L1577: Ne yuz bila oy yuzunga oʻxshatsun oʻzini, Ul yuzi chechaklikki, qolibtur bahaq<sup>68</sup> ichra.
+  NEW L1571: Ne yuz bila oy yuzunga oʻxshatsun oʻzini, Ul yuzi chechaklikki, qolibtur bahaq ichra.
+~ OLD L1587: <sup>66</sup> Mudxil - baxil, xasis, laim.
+  NEW L1581: Mudxil - baxil, xasis, laim.
+~ OLD L1591: <sup>68</sup> Bahaq - koʻpincha yoshlarning anjomida paydo boʻladigan bir turli illat, kasallik («Gʻiyos ul-lugʻo»).
+  NEW L1585: Bahaq - koʻpincha yoshlarning anjomida paydo boʻladigan bir turli illat, kasallik («Gʻiyos ul-lugʻo»).
+~ OLD L1607: Darveza<sup>69</sup> qilur kun koʻzidin nursiz, ore, Ul biri giriftori diq-u<sup>70</sup>, biri daq<sup>71</sup> ichra.
+  NEW L1601: Darveza qilur kun koʻzidin nursiz, ore, Ul biri giriftori diq-u , biri daq ichra.
+~ OLD L1611: <sup>69</sup> Darveza (daryoʻza) – gadoylik, tilanchilik, faqirlik.
+  NEW L1605: Darveza (daryoʻza) – gadoylik, tilanchilik, faqirlik.
+~ OLD L1615: Ul zulf savodini<sup>72</sup> koʻrub madrasa ahli, Sahv etti bari Lutfiy kibi har sabaq ichra.
+  NEW L1609: Ul zulf savodini koʻrub madrasa ahli, Sahv etti bari Lutfiy kibi har sabaq ichra.
+~ OLD L1633: <sup>72</sup> Savod – 1) qoralik, qora tus; 2) shahar va nohiyalarning tevarak-atroflari (uzoqdan koʻrinadigan belgilari).
+  NEW L1627: Savod – 1) qoralik, qora tus; 2) shahar va nohiyalarning tevarak-atroflari (uzoqdan koʻrinadigan belgilari).
+~ OLD L1643: Bir gʻamza yetar Lutfiyni devona qilurgʻa, Bordur masal: «Al-oqil-u yakfih ul-ishora»<sup>73</sup>.
+  NEW L1637: Bir gʻamza yetar Lutfiyni devona qilurgʻa, Bordur masal: «Al-oqil-u yakfih ul-ishora» .
+~ OLD L1653: <sup>73</sup> Ma'nosi: «Oqilga bir ishora kifoyadir».
+  NEW L1647: Ma'nosi: «Oqilga bir ishora kifoyadir».
+~ OLD L1689: Yuzungni koʻrmasa, bir damda jon berur Lutfiy, Saburliqni tilar ishq mubtalosinda. Koʻrdum seni-yu, ketti gʻam, al-minnatu lillah<sup>74</sup>, Jon topti hayot ushbu dam, al-minnatu lillah.
+  NEW L1683: Yuzungni koʻrmasa, bir damda jon berur Lutfiy, Saburliqni tilar ishq mubtalosinda. Koʻrdum seni-yu, ketti gʻam, al-minnatu lillah , Jon topti hayot ushbu dam, al-minnatu lillah.
+~ OLD L1705: <sup>74</sup> Al-minnatu lillah - Allohga shukr boʻlsin.
+  NEW L1699: Al-minnatu lillah - Allohga shukr boʻlsin.
+~ OLD L1713: Ey shakkaringda moʻjizi Iyso<sup>75</sup> qarinasi, Yusuf jamoli – vasf-u sifoting kaminasi.
+  NEW L1707: Ey shakkaringda moʻjizi Iyso qarinasi, Yusuf jamoli – vasf-u sifoting kaminasi.
+~ OLD L1725: <sup>75</sup> Moʻjizi Iyso – Iyso (alayhissalom) moʻjizasi.
+  NEW L1719: Moʻjizi Iyso – Iyso (alayhissalom) moʻjizasi.
+~ OLD L1755: Quvma Lutfiyni eshikdin, ber zakoti husn anga, Qayda aytsun sen gʻani borinda «shay'anloh»ni <sup>76</sup>.
+  NEW L1749: Quvma Lutfiyni eshikdin, ber zakoti husn anga, Qayda aytsun sen gʻani borinda «shay'anloh»ni .
+~ OLD L1763: <sup>76</sup> «Shay'anloh» – tilanchining soʻzi. Asli «Shay'anlilloh» («Alloh uchun biror narsa ber!»). Bu oʻrinda vazn e'tibori bilan qisqargan.
+  NEW L1757: «Shay'anloh» – tilanchining soʻzi. Asli «Shay'anlilloh» («Alloh uchun biror narsa ber!»). Bu oʻrinda vazn e'tibori bilan qisqargan.
+~ OLD L1797: Bir kun ul husn elining sultoni tutqay deb quloq, Ishq Lutfiyning soʻzini durri maknun ayladi. Chu maxfiy ogʻzi takallum bila mubin boʻldi, Kichikda piri Masiho soʻzi yaqin boʻldi<sup>77</sup>.
+  NEW L1791: Bir kun ul husn elining sultoni tutqay deb quloq, Ishq Lutfiyning soʻzini durri maknun ayladi. Chu maxfiy ogʻzi takallum bila mubin boʻldi, Kichikda piri Masiho soʻzi yaqin boʻldi .
+~ OLD L1851: Ey, soching shaydo koʻngullarning savodi a'zami<sup>¬</sup>, Halqa-halqa ruhning sarmanzilidur har xami.
+  NEW L1845: Ey, soching shaydo koʻngullarning savodi a'zami ¬ , Halqa-halqa ruhning sarmanzilidur har xami.
+~ OLD L1865: <sup>78</sup> Savodi a'zam - 1) katta shahar; 2) uzoqdan ko'rinadigan zo'r qoralik, belgi, alomat.
+  NEW L1859: Savodi a'zam - 1) katta shahar; 2) uzoqdan ko'rinadigan zo'r qoralik, belgi, alomat.
+~ OLD L1909: Sunbulingni tong yeli tarqatti gulpoʻsh etgali, Bexato Chin butlarini halqadargoʻsh<sup>79</sup> etgali.
+  NEW L1903: Sunbulingni tong yeli tarqatti gulpoʻsh etgali, Bexato Chin butlarini halqadargoʻsh etgali.
+~ OLD L1919: <sup>79</sup> Halqadargo'sh (halqabargo'sh) qilmoq – qul qilmoq, asir etmoq, o'z mulki hukmiga olmoq.
+  NEW L1913: Halqadargo'sh (halqabargo'sh) qilmoq – qul qilmoq, asir etmoq, o'z mulki hukmiga olmoq.
+~ OLD L1933: Lutfiydek hijron tununda lol edim, hayron qolib, Gul yuzung qildi yana bulbul chiloy<sup>80</sup> goʻyo meni.
+  NEW L1927: Lutfiydek hijron tununda lol edim, hayron qolib, Gul yuzung qildi yana bulbul chiloy goʻyo meni.
+~ OLD L1939: <sup>80</sup> Bulbul chiloy - bulbul kabi.
+  NEW L1933: Bulbul chiloy - bulbul kabi.
+~ OLD L1987: Isbot etar agarchi yuzung oftobni, Zulfing abiri<sup>81</sup> nafy qilur mushki nobni.
+  NEW L1981: Isbot etar agarchi yuzung oftobni, Zulfing abiri nafy qilur mushki nobni.
+~ OLD L1993: <sup>81</sup> Abir - xushbo'y modda, ifor.
+  NEW L1987: Abir - xushbo'y modda, ifor.
+~ OLD L1999: Kun pardagʻa kirib yuzung oyi hayosidin, Yigʻlar oʻzi-yu, oragʻa tortar sahobni<sup>82</sup>.
+  NEW L1993: Kun pardagʻa kirib yuzung oyi hayosidin, Yigʻlar oʻzi-yu, oragʻa tortar sahobni .
+~ OLD L2013: <sup>82</sup> Sahob - bulut.
+  NEW L2007: Sahob - bulut.
+~ OLD L2019: Haromi<sup>83</sup> gʻamzang elindin madad, hoy, Koʻzung sehri malolindin madad, hoy.
+  NEW L2013: Haromi gʻamzang elindin madad, hoy, Koʻzung sehri malolindin madad, hoy.
+~ OLD L2033: <sup>83</sup> Haromi - qaroqchi, yoʻltoʻsar oʻgʻri.
+  NEW L2027: Haromi - qaroqchi, yoʻltoʻsar oʻgʻri.
+~ OLD L2079: Bir nazar qildim, qul oʻldum oya men, Ul sababdin jon-u dilni oyamen. Gar meni shohimgʻa yetkursa Xudoy, Hazratingda sarguzashtim oyamen<sup>84</sup>.
+  NEW L2073: Bir nazar qildim, qul oʻldum oya men, Ul sababdin jon-u dilni oyamen. Gar meni shohimgʻa yetkursa Xudoy, Hazratingda sarguzashtim oyamen .
+~ OLD L2107: Bermagil derlar vafosizga koʻngul – Kim, aning noʻshindin ortuq neshi bor. Uzmagayman la'lidin, oʻlsam, umid, Jon mening jonim, kishining neshi bor?<sup>85</sup>
+  NEW L2101: Bermagil derlar vafosizga koʻngul – Kim, aning noʻshindin ortuq neshi bor. Uzmagayman la'lidin, oʻlsam, umid, Jon mening jonim, kishining neshi bor?
+~ OLD L2113: <sup>85</sup> Ne ishi bor?
+  NEW L2107: Ne ishi bor?
+~ OLD L2189: | <b>«</b> | Ey pari ruxsorlar, bizga nigoh aylab oʻtung» | . 58 |
+  NEW L2183: | « | Ey pari ruxsorlar, bizga nigoh aylab oʻtung» | . 58 |
+~ OLD L2292: «AKADEMNASHR» nashriyotida tayyorlandi. 100156, Toshkent shahri Chilonzor tumani 20<sup>A</sup>-mavze 42-uy.
+  NEW L2286: «AKADEMNASHR» nashriyotida tayyorlandi. 100156, Toshkent shahri Chilonzor tumani 20 A -mavze 42-uy.
+
+INSERTED ROWS
+- none
+
+REVIEW CHECKLIST
+[ ] I have reviewed this file-level change log.

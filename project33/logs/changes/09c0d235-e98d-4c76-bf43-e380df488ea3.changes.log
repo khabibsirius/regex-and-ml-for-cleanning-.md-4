@@ -1,0 +1,457 @@
+DETAILED CHANGE LOG
+generated_at: 2026-03-31T11:28:37
+source_file: C:\project\last\project33\inputs\09c0d235-e98d-4c76-bf43-e380df488ea3.md
+output_file: C:\project\last\project33\outputs\09c0d235-e98d-4c76-bf43-e380df488ea3.md
+status: cleaned
+confirmation: PENDING_REVIEW
+
+SUMMARY
+deleted_rows: 142
+changed_rows: 147
+inserted_rows: 0
+
+DELETED ROWS
+- L147: ![](_page_6_Picture_8.jpeg)
+- L148: 
+- L205: ![](_page_9_Picture_2.jpeg)
+- L206: 
+- L217: ![](_page_9_Picture_9.jpeg)
+- L218: 
+- L229: ![](_page_10_Picture_3.jpeg)
+- L230: 
+- L239: ![](_page_10_Picture_8.jpeg)
+- L240: 
+- L272: 
+- L273: ![](_page_12_Figure_3.jpeg)
+- L331: 
+- L332: ![](_page_15_Picture_6.jpeg)
+- L367: 
+- L368: ![](_page_17_Picture_3.jpeg)
+- L411: ![](_page_19_Picture_2.jpeg)
+- L412: 
+- L445: ![](_page_21_Picture_0.jpeg)
+- L446: 
+- L459: ![](_page_21_Picture_8.jpeg)
+- L460: 
+- L505: 
+- L506: ![](_page_23_Picture_9.jpeg)
+- L547: ![](_page_25_Picture_8.jpeg)
+- L548: 
+- L554: 
+- L555: ![](_page_26_Picture_1.jpeg)
+- L600: 
+- L601: ![](_page_28_Picture_2.jpeg)
+- L630: 
+- L631: ![](_page_29_Picture_9.jpeg)
+- L653: 
+- L654: ![](_page_30_Picture_11.jpeg)
+- L684: ![](_page_32_Picture_0.jpeg)
+- L685: 
+- L725: 
+- L726: ![](_page_34_Picture_1.jpeg)
+- L753: ![](_page_36_Picture_0.jpeg)
+- L754: 
+- L779: 
+- L780: ![](_page_38_Picture_0.jpeg)
+- L805: 
+- L806: ![](_page_39_Picture_4.jpeg)
+- L848: ![](_page_41_Picture_0.jpeg)
+- L849: 
+- L850: ![](_page_41_Picture_1.jpeg)
+- L851: 
+- L886: 
+- L887: ![](_page_43_Picture_0.jpeg)
+- L913: ![](_page_44_Picture_1.jpeg)
+- L914: 
+- L927: ![](_page_45_Picture_0.jpeg)
+- L928: 
+- L943: ![](_page_46_Picture_0.jpeg)
+- L944: 
+- L952: 
+- L953: ![](_page_47_Picture_0.jpeg)
+- L1015: ![](_page_50_Picture_2.jpeg)
+- L1016: 
+- L1034: 
+- L1035: ![](_page_51_Picture_4.jpeg)
+- L1089: 
+- L1090: ![](_page_54_Picture_5.jpeg)
+- L1123: 
+- L1124: ![](_page_56_Picture_4.jpeg)
+- L1171: ![](_page_59_Picture_0.jpeg)
+- L1172: 
+- L1182: ![](_page_60_Picture_2.jpeg)
+- L1183: 
+- L1218: 
+- L1219: ![](_page_63_Picture_1.jpeg)
+- L1269: 
+- L1270: ![](_page_66_Picture_0.jpeg)
+- L1285: ![](_page_67_Picture_0.jpeg)
+- L1286: 
+- L1305: ![](_page_68_Picture_8.jpeg)
+- L1306: 
+- L1328: 
+- L1329: ![](_page_70_Picture_0.jpeg)
+- L1345: ![](_page_71_Picture_0.jpeg)
+- L1346: 
+- L1373: ![](_page_73_Picture_3.jpeg)
+- L1374: 
+- L1403: ![](_page_75_Picture_2.jpeg)
+- L1404: 
+- L1415: ![](_page_76_Picture_1.jpeg)
+- L1416: 
+- L1434: 
+- L1435: ![](_page_77_Picture_5.jpeg)
+- L1488: ![](_page_80_Picture_0.jpeg)
+- L1489: 
+- L1505: 
+- L1506: ![](_page_80_Picture_9.jpeg)
+- L1542: ![](_page_82_Picture_3.jpeg)
+- L1543: 
+- L1550: ![](_page_83_Picture_0.jpeg)
+- L1551: 
+- L1563: 
+- L1564: ![](_page_84_Picture_0.jpeg)
+- L1580: ![](_page_85_Picture_0.jpeg)
+- L1581: 
+- L1582: ![](_page_85_Picture_1.jpeg)
+- L1583: 
+- L1585: 
+- L1586: ![](_page_85_Picture_3.jpeg)
+- L1629: ![](_page_87_Picture_4.jpeg)
+- L1630: 
+- L1672: ![](_page_89_Picture_5.jpeg)
+- L1673: 
+- L1678: ![](_page_90_Picture_0.jpeg)
+- L1679: 
+- L1692: ![](_page_91_Picture_0.jpeg)
+- L1693: 
+- L1731: ![](_page_93_Picture_0.jpeg)
+- L1732: 
+- L1748: 
+- L1749: ![](_page_94_Picture_4.jpeg)
+- L1785: ![](_page_96_Picture_4.jpeg)
+- L1786: 
+- L1850: ![](_page_99_Picture_0.jpeg)
+- L1851: 
+- L1884: ![](_page_101_Picture_2.jpeg)
+- L1885: 
+- L1905: ![](_page_102_Picture_6.jpeg)
+- L1906: 
+- L1934: 
+- L1935: ![](_page_104_Picture_0.jpeg)
+- L1989: ![](_page_107_Picture_3.jpeg)
+- L1990: 
+- L2043: ![](_page_110_Picture_1.jpeg)
+- L2044: 
+- L2057: 
+- L2058: ![](_page_111_Picture_0.jpeg)
+- L2095: ![](_page_113_Picture_0.jpeg)
+- L2096: 
+- L2100: 
+- L2101: ![](_page_113_Picture_3.jpeg)
+- L2131: 
+- L2132: ![](_page_115_Picture_0.jpeg)
+- L2169: ![](_page_117_Picture_0.jpeg)
+- L2170: 
+
+CHANGED ROWS
+~ OLD L9: > **TOSHKENT "O'ZBEKISTON" 2006**
+  NEW L9: > **TOSHKENT "O'ZBEKISTON" 2006** www.ziyouz.com kutubxonasi
+~ OLD L10: 
+  NEW L10: 
+~ OLD L11: www.ziyouz.com kutubxonasi
+  NEW L11: 
+~ OLD L61: | A a           | Aa            | A            |
+  NEW L59: | A a | Aa | A |
+~ OLD L62: | B b           | Bb            | Be           |
+  NEW L60: | B b | Bb | Be |
+~ OLD L63: | C c           | $\mathcal{C}_{\mathcal{C}}$ | Se           |
+  NEW L61: | C c | $\mathcal{C}_{\mathcal{C}}$ | Se |
+~ OLD L64: | D d           | Dd            | De           |
+  NEW L62: | D d | Dd | De |
+~ OLD L65: | E e           | <u>Ee</u>     | E            |
+  NEW L63: | E e | Ee | E |
+~ OLD L66: | F f           | Ff            | Ef           |
+  NEW L64: | F f | Ff | Ef |
+~ OLD L67: | G g           | Gg            | Ge           |
+  NEW L65: | G g | Gg | Ge |
+~ OLD L68: | H h           | Hh            | Ash          |
+  NEW L66: | H h | Hh | Ash |
+~ OLD L69: | I i           | Ii            | I            |
+  NEW L67: | I i | Ii | I |
+~ OLD L70: | J j           | Jj            | Iot          |
+  NEW L68: | J j | Jj | Iot |
+~ OLD L71: | K k           | Kk            | Ka           |
+  NEW L69: | K k | Kk | Ka |
+~ OLD L72: | L l           | Ll            | El           |
+  NEW L70: | L l | Ll | El |
+~ OLD L73: | M m           | Mm            | Em           |
+  NEW L71: | M m | Mm | Em |
+~ OLD L74: | N n           | Nn            | En           |
+  NEW L72: | N n | Nn | En |
+~ OLD L75: | O o           | Oo            | O            |
+  NEW L73: | O o | Oo | O |
+~ OLD L76: | P p           | Pp            | Pe           |
+  NEW L74: | P p | Pp | Pe |
+~ OLD L77: | Q q           | $Q_{\mathcal{F}}$ | Kyu          |
+  NEW L75: | Q q | $Q_{\mathcal{F}}$ | Kyu |
+~ OLD L78: | R r           | Rr            | Er           |
+  NEW L76: | R r | Rr | Er |
+~ OLD L79: | S s           | Ss            | Es           |
+  NEW L77: | S s | Ss | Es |
+~ OLD L80: | T t           | $\mathcal{I}t$ | Te           |
+  NEW L78: | T t | $\mathcal{I}t$ | Te |
+~ OLD L81: | U u           | Uu            | U            |
+  NEW L79: | U u | Uu | U |
+~ OLD L82: | V v           | $\mathcal{V}_{v}$ | Ve           |
+  NEW L80: | V v | $\mathcal{V}_{v}$ | Ve |
+~ OLD L83: | W w           | Ww            | Dubl-ve      |
+  NEW L81: | W w | Ww | Dubl-ve |
+~ OLD L84: | X x           | $\chi_x$      | Iks          |
+  NEW L82: | X x | $\chi_x$ | Iks |
+~ OLD L85: | Y y           | Yy            | Igrek        |
+  NEW L83: | Y y | Yy | Igrek |
+~ OLD L86: | Z z           | Zz            | Zet          |
+  NEW L84: | Z z | Zz | Zet |
+~ OLD L87: 
+  NEW L85: 
+~ OLD L88: # Harflar talaffuzi va ularning oʻqilishi| Harf<br>yoki harf<br>birikmasi | Talaffuz<br>etilishi | Qanday hollarda uchraydi | Misol |
+  NEW L86: # Harflar talaffuzi va ularning oʻqilishi| Harf yoki harf birikmasi | Talaffuz etilishi | Qanday hollarda uchraydi | Misol |
+~ OLD L92: | ae | ae | Bu holda <i>e</i> harfi ustiga ikki nuqta qoʻyiladi | Aenlus – aenlus |
+  NEW L90: | ae | ae | Bu holda e harfi ustiga ikki nuqta qoʻyiladi | Aenlus – aenlus |
+~ OLD L101: | H | x yoki g –<br>yumshoq | Koʻp hollarda | Humulus – xumulus<br>Hordeum – gordeum |
+  NEW L99: | H | x yoki g – yumshoq | Koʻp hollarda | Humulus – xumulus Hordeum – gordeum |
+~ OLD L102: | H | oʻqilmaydi | Rh, gh, th – birgalikda kelsa | Rheum – reum<br>Theobroma – teobroma |
+  NEW L100: | H | oʻqilmaydi | Rh, gh, th – birgalikda kelsa | Rheum – reum Theobroma – teobroma |
+~ OLD L112: | Oe | oe | Bunday hollarda «e» ustiga ikki<br>nuqta qoʻyiladi | Aloe - aloe |
+  NEW L110: | Oe | oe | Bunday hollarda «e» ustiga ikki nuqta qoʻyiladi | Aloe - aloe |
+~ OLD L115: | Q | | Faqatgina qu<br>birgalikda qoʻllaniladi | |
+  NEW L113: | Q | | Faqatgina qu birgalikda qoʻllaniladi | |
+~ OLD L119: | S | z | Ikki unli orasida va m, rt, r bilan<br>birgalikda | Rosa - roza |
+  NEW L117: | S | z | Ikki unli orasida va m, rt, r bilan birgalikda | Rosa - roza |
+~ OLD L122: | ti | tsi | Unlilardan oldin, s, x, t<br>dan keyin<br>emas | Nicotiana - nikotsiana |
+  NEW L120: | ti | tsi | Unlilardan oldin, s, x, t dan keyin emas | Nicotiana - nikotsiana |
+~ OLD L124: | | v | q<br>dan soʻng va aqu<br>birgalikda<br>kelganda | Aquilegia - akvilegia |
+  NEW L122: | | v | q dan soʻng va aqu birgalikda kelganda | Aquilegia - akvilegia |
+~ OLD L125: | | v | Unlidan oldin, baʼzan su<br>unlidan<br>oldin | Suaeda - sveda |
+  NEW L123: | | v | Unlidan oldin, baʼzan su unlidan oldin | Suaeda - sveda |
+~ OLD L131: ### <span id="page-6-0"></span>**I BOB. TUBAN OʻSIMLIKLAR (THALLOBIONTA)**
+  NEW L129: ### **I BOB. TUBAN OʻSIMLIKLAR (THALLOBIONTA)**
+~ OLD L135: <span id="page-6-1"></span>**Jinsiy koʻpayish organi - oogoniy va anteridiylar bir hujayrali.**
+  NEW L133: **Jinsiy koʻpayish organi - oogoniy va anteridiylar bir hujayrali.**
+~ OLD L162:   - **2. Kuzatilgan obyektlarni albomga chizish va qismlarini koʻrsatish.**
+  NEW L158: - **2. Kuzatilgan obyektlarni albomga chizish va qismlarini koʻrsatish.**
+~ OLD L177:   - **2. Tana tuzilishining o'ziga xosligi nimada?**
+  NEW L173: - **2. Tana tuzilishining o'ziga xosligi nimada?**
+~ OLD L178:   - **3. Ko'k-yashil suvo'tlar deb atalishiga qanday pigmentlar sababchi?**
+  NEW L174: - **3. Ko'k-yashil suvo'tlar deb atalishiga qanday pigmentlar sababchi?**
+~ OLD L179:   - **4. Ko'k-yashil suvo'tlari qanday usulda ko'payadi?**
+  NEW L175: - **4. Ko'k-yashil suvo'tlari qanday usulda ko'payadi?**
+~ OLD L180:   - **5. Bo'lim suvo'tlari qanday muhitda tarqalgan va oziqlanadi?**
+  NEW L176: - **5. Bo'lim suvo'tlari qanday muhitda tarqalgan va oziqlanadi?**
+~ OLD L181: 
+  NEW L177: 
+~ OLD L182: ### <span id="page-8-0"></span>**2-mavzu. YASHIL SUVO'TLARI BO'LIMI (Chlorophyta)**
+  NEW L178: ### **2-mavzu. YASHIL SUVO'TLARI BO'LIMI (Chlorophyta)**
+~ OLD L201:   - **2. Kuzatilganlarni chizib olish va qismlarini belgilash.**
+  NEW L197: - **2. Kuzatilganlarni chizib olish va qismlarini belgilash.**
+~ OLD L248:   - **2. Bo'lim vakillarida qanday ko'payishlar kuzatiladi?**
+  NEW L236: - **2. Bo'lim vakillarida qanday ko'payishlar kuzatiladi?**
+~ OLD L249:   - **3. Xlamidomonada va volvokslarda jinsiy ko'payish qanday o'tadi?**
+  NEW L237: - **3. Xlamidomonada va volvokslarda jinsiy ko'payish qanday o'tadi?**
+~ OLD L250: 
+  NEW L238: 
+~ OLD L251: ## <span id="page-11-0"></span>**3-mavzu. ULOTRIKSSIMONLAR VA KONYUGATSIMONLAR SINFI (Ulothrichophyceae va Conjugatae)**
+  NEW L239: ## **3-mavzu. ULOTRIKSSIMONLAR VA KONYUGATSIMONLAR SINFI (Ulothrichophyceae va Conjugatae)**
+~ OLD L252: 
+  NEW L240: 
+~ OLD L253: ![](_page_11_Picture_5.jpeg)
+  NEW L241: 
+~ OLD L326:   - **3. Kuzatilgan suvo'tlari rasmlarini chizish va izohlash.**
+  NEW L310: - **3. Kuzatilgan suvo'tlari rasmlarini chizish va izohlash.**
+~ OLD L360: **Har bir shoxcha ham xuddi «tana» kabi bo'g'im va bo'g'im oraliqlarga bo'lingan bo'ladi. I------------------<sup>1</sup>**
+  NEW L342: **Har bir shoxcha ham xuddi «tana» kabi bo'g'im va bo'g'im oraliqlarga bo'lingan bo'ladi. I------------------ **
+~ OLD L376:   - 5 spermatozoidlar;
+  NEW L356: - 5 spermatozoidlar;
+~ OLD L377:   - 6 o'simtasi.
+  NEW L357: - 6 o'simtasi.
+~ OLD L420:   - **2. Ichki tuzilishi bilan tanishiladi.**
+  NEW L398: - **2. Ichki tuzilishi bilan tanishiladi.**
+~ OLD L463:   - **3 zoosporalar;**
+  NEW L437: - **3 zoosporalar;**
+~ OLD L464:   - **4 erkak gametofit;**
+  NEW L438: - **4 erkak gametofit;**
+~ OLD L466:   - **6 yosh sporofit.**
+  NEW L440: - **6 yosh sporofit.**
+~ OLD L498: ## <span id="page-23-0"></span>**6-mavzu. SIKLOSPORASIMONLAR SINFI VA QIZIL SUVO'TLAR BO'LIMI (Rhodophyta)**
+  NEW L472: ## **6-mavzu. SIKLOSPORASIMONLAR SINFI VA QIZIL SUVO'TLAR BO'LIMI (Rhodophyta)**
+~ OLD L566:   - **3. Jinsiy ko'payish organlarini aniqlash va tuzilishini o'rganib, chizib olish.**
+  NEW L534: - **3. Jinsiy ko'payish organlarini aniqlash va tuzilishini o'rganib, chizib olish.**
+~ OLD L587: - <span id="page-27-0"></span>**4. Bo'lim qanday sinflarga bo'linadi, qanday vakillarini bilasiz?**
+  NEW L555: - **4. Bo'lim qanday sinflarga bo'linadi, qanday vakillarini bilasiz?**
+~ OLD L644: - <span id="page-30-0"></span>**6. Takomillashmagan zamburug'lar (Fungi imperfecti).**
+  NEW L608: - **6. Takomillashmagan zamburug'lar (Fungi imperfecti).**
+~ OLD L706:   - **3. Fitoftoraning taraqqiyot sikli qanday boradi?**
+  NEW L666: - **3. Fitoftoraning taraqqiyot sikli qanday boradi?**
+~ OLD L707: 
+  NEW L667: 
+~ OLD L708: ## <span id="page-33-0"></span>**9-mavzu. ZIGOMITSETSIMONLAR VA ASKOMITSETSIMONLAR SINFI VAKILLARI BILAN TANISHISH (Mukor va Sacchoromyces)**
+  NEW L668: ## **9-mavzu. ZIGOMITSETSIMONLAR VA ASKOMITSETSIMONLAR SINFI VAKILLARI BILAN TANISHISH (Mukor va Sacchoromyces)**
+~ OLD L720:   - **3. Jinssiz va jinsiy (zigogamiya) jarayonlari oʻrganiladi.**
+  NEW L680: - **3. Jinssiz va jinsiy (zigogamiya) jarayonlari oʻrganiladi.**
+~ OLD L772: ![](_page_37_Picture_0.jpeg)#### **23-rasm. Askomitsetsimonlar yoki xaltachali zamburug'lar jinsiy jarayoni (Ascomycetes):**
+  NEW L728: **23-rasm. Askomitsetsimonlar yoki xaltachali zamburug'lar jinsiy jarayoni (Ascomycetes):**
+~ OLD L794:   - **3. Meva tana nima va qanday turlarga ega?**
+  NEW L748: - **3. Meva tana nima va qanday turlarga ega?**
+~ OLD L795:   - **4. Achitqi zamburug'lari ishlab chiqarishda qanday ahamiyatga ega?**
+  NEW L749: - **4. Achitqi zamburug'lari ishlab chiqarishda qanday ahamiyatga ega?**
+~ OLD L819:   - **4. Stroma va undagi mevatana xaltachalarning tuzilishi, joylashishiga e'tibor**
+  NEW L771: - **4. Stroma va undagi mevatana xaltachalarning tuzilishi, joylashishiga e'tibor**
+~ OLD L875: ### <span id="page-42-0"></span>**11-mavzu. BAZIDIOMITSETSIMONLAR SINFI (Basidiomycetes)**
+  NEW L823: ### **11-mavzu. BAZIDIOMITSETSIMONLAR SINFI (Basidiomycetes)**
+~ OLD L982: - <span id="page-48-0"></span>**4. Qorakuya zamburug'i bilan zang zamburug'ining taraqqiyot siklida qanday farqlar mavjud?**
+  NEW L920: - **4. Qorakuya zamburug'i bilan zang zamburug'ining taraqqiyot siklida qanday farqlar mavjud?**
+~ OLD L1009:   - **2. Paremiya va peltigera kabi bargsimon lishayniklarning plastinkasimon tal-**
+  NEW L947: - **2. Paremiya va peltigera kabi bargsimon lishayniklarning plastinkasimon tal-**
+~ OLD L1049:   - **4) ostki po'stloq qatlami bo'lib, uning substratga birikkan qismi aniqlanadi.**
+  NEW L983: - **4) ostki po'stloq qatlami bo'lib, uning substratga birikkan qismi aniqlanadi.**
+~ OLD L1059: ## <span id="page-53-0"></span>**II BOB. YUKSAK YOKI POYABARGLI O'SIMLIKLAR (CORMOBIONTA)**
+  NEW L993: ## **II BOB. YUKSAK YOKI POYABARGLI O'SIMLIKLAR (CORMOBIONTA)**
+~ OLD L1076: - <span id="page-53-1"></span>**8. Magnoliyatoifa yoki gulli (yopiq urug'li) o'simliklar bo'limi (Magnoliophyta)**
+  NEW L1010: - **8. Magnoliyatoifa yoki gulli (yopiq urug'li) o'simliklar bo'limi (Magnoliophyta)**
+~ OLD L1108:   - **3. O'rganilgan turlardan birining taraqqiyot siklini ifodalang (sxematik).**
+  NEW L1040: - **3. O'rganilgan turlardan birining taraqqiyot siklini ifodalang (sxematik).**
+~ OLD L1136:   - **3. Bo'lim tasnifi nimaga asoslanadi?**
+  NEW L1066: - **3. Bo'lim tasnifi nimaga asoslanadi?**
+~ OLD L1137:   - **4. Morshansiyalarning hayotiy sikli qanday?**
+  NEW L1067: - **4. Morshansiyalarning hayotiy sikli qanday?**
+~ OLD L1138:   - **5. Funariya moxi qanday o'ziga xos belgilarga ega?**
+  NEW L1068: - **5. Funariya moxi qanday o'ziga xos belgilarga ega?**
+~ OLD L1139:   - **6. Sfagnum moxi qanday tuzilishiga asosan primitiv hisoblanadi (36-rasm)?**
+  NEW L1069: - **6. Sfagnum moxi qanday tuzilishiga asosan primitiv hisoblanadi (36-rasm)?**
+~ OLD L1140: 
+  NEW L1070: 
+~ OLD L1141: ![](_page_57_Picture_8.jpeg)
+  NEW L1071: 
+~ OLD L1147: ## <span id="page-58-0"></span>**14-mavzu. PLAUNTOIFALAR BO'LIMI (Lycopodiophyta)**
+  NEW L1075: ## **14-mavzu. PLAUNTOIFALAR BO'LIMI (Lycopodiophyta)**
+~ OLD L1189:   - **2. Spora saqlovchi boshoqchalar qanday tuzilishga ega?**
+  NEW L1113: - **2. Spora saqlovchi boshoqchalar qanday tuzilishga ega?**
+~ OLD L1191:   - **4. Har xil sporaga ega bo'lishning evolutsion ahamiyati nimada?**
+  NEW L1115: - **4. Har xil sporaga ega bo'lishning evolutsion ahamiyati nimada?**
+~ OLD L1192: 
+  NEW L1116: 
+~ OLD L1193: ### <span id="page-61-0"></span>**15-mavzu. QIRQBO'G'IMTOIFALAR BO'LIMI (Equisetophyta)**
+  NEW L1117: ### **15-mavzu. QIRQBO'G'IMTOIFALAR BO'LIMI (Equisetophyta)**
+~ OLD L1205:   - **3. Mikroskop ostida dala qirqbo'g'imi sporalarini kuzatish.**
+  NEW L1129: - **3. Mikroskop ostida dala qirqbo'g'imi sporalarini kuzatish.**
+~ OLD L1206:   - **4. Chizma holida qirqbo'g'imlar taraqqiyot (hayotiy) siklini ifodalash.**
+  NEW L1130: - **4. Chizma holida qirqbo'g'imlar taraqqiyot (hayotiy) siklini ifodalash.**
+~ OLD L1207:   - **5. Yozgi-vegetativ novdaning tuzilishi bilan tanishish.**
+  NEW L1131: - **5. Yozgi-vegetativ novdaning tuzilishi bilan tanishish.**
+~ OLD L1208: 
+  NEW L1132: 
+~ OLD L1209: ![](_page_62_Picture_0.jpeg)
+  NEW L1133: 
+~ OLD L1238:   - **4. Dala qirqbo'g'imining gametofiti qanday tuzilishga ega?**
+  NEW L1158: - **4. Dala qirqbo'g'imining gametofiti qanday tuzilishga ega?**
+~ OLD L1239: 
+  NEW L1159: 
+~ OLD L1240: ## <span id="page-64-0"></span>**16-mavzu. QIRQQULOQTOIFA BO'LIMI (Polypodiophyta)**
+  NEW L1160: ## **16-mavzu. QIRQQULOQTOIFA BO'LIMI (Polypodiophyta)**
+~ OLD L1253:   - **1) Polipodiyanamolar.**
+  NEW L1173: - **1) Polipodiyanamolar.**
+~ OLD L1254:   - **2) Salviniyanamolar.**
+  NEW L1174: - **2) Salviniyanamolar.**
+~ OLD L1312:   - **2. Evolutsiya davomida vujudga kelgan qanday moslanishlar mavjud?**
+  NEW L1226: - **2. Evolutsiya davomida vujudga kelgan qanday moslanishlar mavjud?**
+~ OLD L1313:   - **3. Erkak qirqquloqning gametofiti qanday tuzilishga ega?**
+  NEW L1227: - **3. Erkak qirqquloqning gametofiti qanday tuzilishga ega?**
+~ OLD L1315:   - **5. Suv qirqqulog'ining jinsiy ko'payishi qanday o'tadi?**
+  NEW L1229: - **5. Suv qirqqulog'ining jinsiy ko'payishi qanday o'tadi?**
+~ OLD L1362:   - **4. Qubbadorsimonlar sinfi vakillaridagi urug'chi qubba tuzilishini tushuntiring.**
+  NEW L1272: - **4. Qubbadorsimonlar sinfi vakillaridagi urug'chi qubba tuzilishini tushuntiring.**
+~ OLD L1363:   - **5. Urug' qanday hosil bo'ladi va u qanday tuzilishga ega?**
+  NEW L1273: - **5. Urug' qanday hosil bo'ladi va u qanday tuzilishga ega?**
+~ OLD L1365:   - **7. Sarvidoshlar oilasining qanday turkum vakillarini bilasiz?**
+  NEW L1275: - **7. Sarvidoshlar oilasining qanday turkum vakillarini bilasiz?**
+~ OLD L1398:   - **2. Barg, gul va uning qismlari, meva, urug'lar rasmi chizib olinadi.**
+  NEW L1306: - **2. Barg, gul va uning qismlari, meva, urug'lar rasmi chizib olinadi.**
+~ OLD L1399:   - **3. Tekshirilgan turlar aniqlanadi.**
+  NEW L1307: - **3. Tekshirilgan turlar aniqlanadi.**
+~ OLD L1428:   - **3. Gul tuzilishi va diagrammasini chizing.**
+  NEW L1332: - **3. Gul tuzilishi va diagrammasini chizing.**
+~ OLD L1451:   - **3. Oila gulli o'simliklar evolutsiyasida qanday o'rin egallaydi?**
+  NEW L1353: - **3. Oila gulli o'simliklar evolutsiyasida qanday o'rin egallaydi?**
+~ OLD L1474:   - **4. O'rganilgan oilaning 2-3 turini aniqlang.**
+  NEW L1376: - **4. O'rganilgan oilaning 2-3 turini aniqlang.**
+~ OLD L1574:   - **3. Aniqlagichlar yordamida o'simliklarni aniqlash (sistematik belgilar asosida).**
+  NEW L1466: - **3. Aniqlagichlar yordamida o'simliklarni aniqlash (sistematik belgilar asosida).**
+~ OLD L1607: ## <span id="page-86-0"></span>**21-mavzu. ARALIANAMOLAR QABILASI (Araliales). ZIRADOSHLAR (SOYABONGULDOSHLAR) OILASI (Apiaceae)**
+  NEW L1493: ## **21-mavzu. ARALIANAMOLAR QABILASI (Araliales). ZIRADOSHLAR (SOYABONGULDOSHLAR) OILASI (Apiaceae)**
+~ OLD L1651:   - **3. Ziradoshlar oilasi qanday sistematik belgilarga ega?**
+  NEW L1535: - **3. Ziradoshlar oilasi qanday sistematik belgilarga ega?**
+~ OLD L1652:   - **4. Oilaning madaniy vakillariga ta'rif bering.**
+  NEW L1536: - **4. Oilaning madaniy vakillariga ta'rif bering.**
+~ OLD L1701:   - **2. Tasniflangan turning poya, barg gul va gul qismlarini, mevasini chizib olish.**
+  NEW L1579: - **2. Tasniflangan turning poya, barg gul va gul qismlarini, mevasini chizib olish.**
+~ OLD L1718:   - **3. Respublikamizda farmatsevtika sanoatida qo'llaniladigan turlarni ko'rsating.**
+  NEW L1596: - **3. Respublikamizda farmatsevtika sanoatida qo'llaniladigan turlarni ko'rsating.**
+~ OLD L1719:   - **4. Meva tiplari va ularning xo'jalik ahamiyati nimada?**
+  NEW L1597: - **4. Meva tiplari va ularning xo'jalik ahamiyati nimada?**
+~ OLD L1795: <sup>7 -</sup> O'simliklar sistematikasidan amaliy mashg'ulotlar
+  NEW L1667: 7 - O'simliklar sistematikasidan amaliy mashg'ulotlar
+~ OLD L1827: ## **25-mavzu. TOLNAMOLAR QABILASI (Salicales), TOLDOSHLAR OILASI (Salicaceae)**<span id="page-98-0"></span>**Kerakli materiallar: oilaning tipik vakillari gerbariysi va tirik obyektlar oq tol (Salix alba), qoratol (S. australior), echki tol (S. songarica) va majnuntol (S. babylonica), shuningdek, teraklar (Populus) turkumi vakillarining novdalari, to'pgulli mevalar.**
+  NEW L1699: ## **25-mavzu. TOLNAMOLAR QABILASI (Salicales), TOLDOSHLAR OILASI (Salicaceae)** **Kerakli materiallar: oilaning tipik vakillari gerbariysi va tirik obyektlar oq tol (Salix alba), qoratol (S. australior), echki tol (S. songarica) va majnuntol (S. babylonica), shuningdek, teraklar (Populus) turkumi vakillarining novdalari, to'pgulli mevalar.**
+~ OLD L1841:   - **3. Aniqlagichlardan foydalanib, tol va terakning biror bir turini aniqlash.**
+  NEW L1713: - **3. Aniqlagichlardan foydalanib, tol va terakning biror bir turini aniqlash.**
+~ OLD L1861:   - **3. Aniqlangan turlarning sistematik belgilarini ifodalangan holda chizib oling.**
+  NEW L1731: - **3. Aniqlangan turlarning sistematik belgilarini ifodalangan holda chizib oling.**
+~ OLD L1867:   - **3. Tollar va teraklarning qanday turlari xalq xo'jaligida katta ahamiyatga ega?**
+  NEW L1737: - **3. Tollar va teraklarning qanday turlari xalq xo'jaligida katta ahamiyatga ega?**
+~ OLD L1868:   - **4. Tol va terak turlarida gul, to'pgul va mevalar tuzilishidagi farqlar nimada?**
+  NEW L1738: - **4. Tol va terak turlarida gul, to'pgul va mevalar tuzilishidagi farqlar nimada?**
+~ OLD L1895:   - **3. Aniqlagichlar vositasida o'rganilgan o'simliklarni aniqlash.**
+  NEW L1763: - **3. Aniqlagichlar vositasida o'rganilgan o'simliklarni aniqlash.**
+~ OLD L1949:   - **3. O'rganilgan o'simliklarni aniqlang.**
+  NEW L1813: - **3. O'rganilgan o'simliklarni aniqlang.**
+~ OLD L1998:   - **2. Tanishilgan turlarning vegetativ, generativ organlari qismlarini chizib oling.**
+  NEW L1860: - **2. Tanishilgan turlarning vegetativ, generativ organlari qismlarini chizib oling.**
+~ OLD L1999:   - **3. Aniqlagichlar vositasida har bir oilacha vakillarini aniqlang.**
+  NEW L1861: - **3. Aniqlagichlar vositasida har bir oilacha vakillarini aniqlang.**
+~ OLD L2048:   - **2. O'rganilayotgan turlarning barg, to'pgul, gul va gul qismlarini chizib oling.**
+  NEW L1908: - **2. O'rganilayotgan turlarning barg, to'pgul, gul va gul qismlarini chizib oling.**
+~ OLD L2050:   - **4. Oilaga mansub bo'lgan 2-3 tur o'simlikni aniqlang.**
+  NEW L1910: - **4. Oilaga mansub bo'lgan 2-3 tur o'simlikni aniqlang.**
+~ OLD L2075:   - **4. Bir pallalilar sinfiga xos belgilarni ayting.**
+  NEW L1933: - **4. Bir pallalilar sinfiga xos belgilarni ayting.**
+~ OLD L2151:   - **3. Bug'doydoshlar oilasining oilachalari nima bilan farqlanadi?**
+  NEW L2003: - **3. Bug'doydoshlar oilasining oilachalari nima bilan farqlanadi?**
+~ OLD L2152:   - **4. Oilaning xalq xo'jaligida qo'llaniladigan turlari qaysi? Ularga ta'rif bering.**
+  NEW L2004: - **4. Oilaning xalq xo'jaligida qo'llaniladigan turlari qaysi? Ularga ta'rif bering.**
+~ OLD L2153: 
+  NEW L2005: 
+~ OLD L2154: ![](_page_116_Picture_0.jpeg)
+  NEW L2006: 
+~ OLD L2180: ## <span id="page-118-0"></span>**O'SIMLIKLARNI ANIQLASH**
+  NEW L2028: ## **O'SIMLIKLARNI ANIQLASH**
+~ OLD L2251: ## **Amaliy mashg'ulotlar uchun ishlatiladigan asosiy jihozlar va asboblar**- <span id="page-122-0"></span>**1. МБР-1 yoki «Биолам С» rusumli mikroskop**
+  NEW L2099: ## **Amaliy mashg'ulotlar uchun ishlatiladigan asosiy jihozlar va asboblar**- **1. МБР-1 yoki «Биолам С» rusumli mikroskop**
+~ OLD L2277: ### <span id="page-123-0"></span>**FOYDALANILGAN ADABIYOTLAR RO'YXATI**- **1. A. Mustafayev. Botanika. Т.; «Mehnat», 2003.**
+  NEW L2125: ### **FOYDALANILGAN ADABIYOTLAR RO'YXATI**- **1. A. Mustafayev. Botanika. Т.; «Mehnat», 2003.**
+~ OLD L2329: | 11-мавзу. Базидиомитсетсимонлар синфи (Basidiomycetes)<br>43 | |
+  NEW L2177: | 11-мавзу. Базидиомитсетсимонлар синфи (Basidiomycetes) 43 | |
+~ OLD L2333: | 13-мавзу. Йўсинтоифа бўлими (Bryophyta)<br>54 | |
+  NEW L2181: | 13-мавзу. Йўсинтоифа бўлими (Bryophyta) 54 | |
+~ OLD L2335: | 15-мавзу. Қирқбўғимтоифалар бўлими (Equisetophyta)<br>62 | |
+  NEW L2183: | 15-мавзу. Қирқбўғимтоифалар бўлими (Equisetophyta) 62 | |
+~ OLD L2355: | Гулхайрикабилар синфчаси (Dilleniidae)<br>93 | |
+  NEW L2203: | Гулхайрикабилар синфчаси (Dilleniidae) 93 | |
+~ OLD L2362: | Итузумдошлар оиласи (Solanaceae) вакиллари билан танишиш<br>101 | |
+  NEW L2210: | Итузумдошлар оиласи (Solanaceae) вакиллари билан танишиш 101 | |
+
+INSERTED ROWS
+- none
+
+REVIEW CHECKLIST
+[ ] I have reviewed this file-level change log.

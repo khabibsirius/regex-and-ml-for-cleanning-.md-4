@@ -1,0 +1,29 @@
+DETAILED CHANGE LOG
+generated_at: 2026-03-30T10:59:56
+source_file: C:\project\last\project33\inputs\145733d9-c7b1-4c0c-a88f-25657b29c67c.md
+output_file: C:\project\last\project33\outputs\145733d9-c7b1-4c0c-a88f-25657b29c67c.md
+status: cleaned
+confirmation: PENDING_REVIEW
+
+SUMMARY
+deleted_rows: 6
+changed_rows: 1
+inserted_rows: 0
+
+DELETED ROWS
+- L4: 
+- L5: ![](_page_0_Picture_2.jpeg)
+- L212: ![](_page_18_Picture_0.jpeg)
+- L213: 
+- L214: ![](_page_19_Picture_0.jpeg)
+- L215: 
+
+CHANGED ROWS
+~ OLD L184: | <b>Ҳаёт</b> абади | ик 🚛 | - 4 | | | - 4 | | | | |
+  NEW L182: | Ҳаёт абади | ик 🚛 | - 4 | | | - 4 | | | | |
+
+INSERTED ROWS
+- none
+
+REVIEW CHECKLIST
+[ ] I have reviewed this file-level change log.

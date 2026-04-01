@@ -1,0 +1,1211 @@
+DETAILED CHANGE LOG
+generated_at: 2026-04-01T12:06:02
+source_file: C:\project\last\project33\inputs\0af82c3a-c1e4-4c91-831a-8229b14b84f1.md
+output_file: C:\project\last\project33\outputs\0af82c3a-c1e4-4c91-831a-8229b14b84f1.md
+status: cleaned
+confirmation: PENDING_REVIEW
+
+SUMMARY
+deleted_rows: 74
+changed_rows: 558
+inserted_rows: 0
+
+DELETED ROWS
+- L70: 
+- L71: ![](_page_344_Figure_0.jpeg)
+- L283: ![](_page_358_Figure_2.jpeg)
+- L284: 
+- L299: ![](_page_360_Figure_0.jpeg)
+- L300: 
+- L738: 
+- L739: ![](_page_387_Figure_0.jpeg)
+- L785: ![](_page_389_Figure_6.jpeg)
+- L786: 
+- L816: ![](_page_391_Figure_6.jpeg)
+- L817: 
+- L821: 
+- L822: ![](_page_392_Figure_0.jpeg)
+- L2543: 
+- L2544: ![](_page_22_Figure_0.jpeg)
+- L3101: 
+- L3102: ![](_page_59_Figure_1.jpeg)
+- L3172: 
+- L3173: ![](_page_65_Figure_6.jpeg)
+- L3467: 
+- L3468: ![](_page_88_Figure_1.jpeg)
+- L3620: 
+- L3621: ![](_page_98_Figure_4.jpeg)
+- L3650: ![](_page_101_Figure_4.jpeg)
+- L3651: 
+- L3665: 
+- L3666: ![](_page_103_Figure_3.jpeg)
+- L3700: 
+- L3701: ![](_page_106_Figure_1.jpeg)
+- L3823: ![](_page_113_Picture_2.jpeg)
+- L3824: 
+- L3849: ![](_page_116_Figure_2.jpeg)
+- L3850: 
+- L3860: 
+- L3861: ![](_page_117_Figure_3.jpeg)
+- L4046: ![](_page_130_Figure_1.jpeg)
+- L4047: 
+- L4056: ![](_page_131_Figure_2.jpeg)
+- L4057: 
+- L4535: 
+- L4536: ![](_page_160_Picture_3.jpeg)
+- L4537: 
+- L4538: ![](_page_160_Picture_4.jpeg)
+- L4574: 
+- L4575: ![](_page_164_Figure_0.jpeg)
+- L5213: 
+- L5214: ![](_page_201_Picture_4.jpeg)
+- L5394: 
+- L5395: ![](_page_213_Figure_4.jpeg)
+- L5494: ![](_page_221_Picture_2.jpeg)
+- L5495: 
+- L5496: ![](_page_221_Picture_3.jpeg)
+- L5497: 
+- L5613: 
+- L5614: ![](_page_229_Figure_5.jpeg)
+- L5729: 
+- L5730: ![](_page_236_Picture_2.jpeg)
+- L5731: 
+- L5732: ![](_page_236_Picture_3.jpeg)
+- L5786: 
+- L5787: ![](_page_241_Picture_3.jpeg)
+- L6087: 
+- L6088: ![](_page_258_Picture_3.jpeg)
+- L6109: 
+- L6110: ![](_page_259_Picture_7.jpeg)
+- L6596: ![](_page_291_Figure_5.jpeg)
+- L6597: 
+- L6624: ![](_page_294_Figure_1.jpeg)
+- L6625: 
+- L6639: 
+- L6640: ![](_page_295_Figure_2.jpeg)
+- L6673: ![](_page_297_Figure_3.jpeg)
+- L6674: 
+
+CHANGED ROWS
+~ OLD L46:   - 4. Ta'lim oluvchilarga qanday ko'rsatmalar berish kerak?
+  NEW L46: - 4. Ta'lim oluvchilarga qanday ko'rsatmalar berish kerak?
+~ OLD L179:   - A) Davlat ta'lim muassasalari uchun
+  NEW L177: - A) Davlat ta'lim muassasalari uchun
+~ OLD L180:   - B) Nodavlat ta'lim muassasalari uchun
+  NEW L178: - B) Nodavlat ta'lim muassasalari uchun
+~ OLD L181:   - D) O'zbekiston Respublikasidagi barcha ta'lim muassasalari uchun
+  NEW L179: - D) O'zbekiston Respublikasidagi barcha ta'lim muassasalari uchun
+~ OLD L182:   - E) Xalq ta'limi hamda Oliy va o'rta maxsus ta'lim vazirligi tasarrufidagi ta'lim muassasalari uchun
+  NEW L180: - E) Xalq ta'limi hamda Oliy va o'rta maxsus ta'lim vazirligi tasarrufidagi ta'lim muassasalari uchun
+~ OLD L184:   - A) Oraliq nazorat
+  NEW L182: - A) Oraliq nazorat
+~ OLD L185:   - B) Maxsus nazorat
+  NEW L183: - B) Maxsus nazorat
+~ OLD L186:   - D) Joriy nazorat
+  NEW L184: - D) Joriy nazorat
+~ OLD L187:   - E) Bosqichli nazorat
+  NEW L185: - E) Bosqichli nazorat
+~ OLD L189:   - A) Maktabgacha, maktabdan tashqari, oliy oʻquv yurtidan keyingi, malaka oshirish va qayta tayyorlash
+  NEW L187: - A) Maktabgacha, maktabdan tashqari, oliy oʻquv yurtidan keyingi, malaka oshirish va qayta tayyorlash
+~ OLD L190:   - B) Ta'lim turlarining barchasi uchun
+  NEW L188: - B) Ta'lim turlarining barchasi uchun
+~ OLD L191:   - D) Maktabgacha, malaka oshirish va qayta tayyorlash
+  NEW L189: - D) Maktabgacha, malaka oshirish va qayta tayyorlash
+~ OLD L192:   - E) Faqat malaka oshirish va qayta tayyorlash
+  NEW L190: - E) Faqat malaka oshirish va qayta tayyorlash
+~ OLD L194:   - A) Davlat ta'lim standartlari
+  NEW L192: - A) Davlat ta'lim standartlari
+~ OLD L195:   - B) Davlat talablari
+  NEW L193: - B) Davlat talablari
+~ OLD L196:   - D) Oʻquv rejalari
+  NEW L194: - D) Oʻquv rejalari
+~ OLD L197:   - E) Namunaviy o'quv reja
+  NEW L195: - E) Namunaviy o'quv reja
+~ OLD L199:   - A) Oʻqitish va tarbiyalash metodlariga bogʻliq
+  NEW L197: - A) Oʻqitish va tarbiyalash metodlariga bogʻliq
+~ OLD L200:   - B) Tarbiyaviy tugʻma nishonlarga bogʻliq
+  NEW L198: - B) Tarbiyaviy tugʻma nishonlarga bogʻliq
+~ OLD L201:   - D) O'zlashtirgan bilimlarning miqdori va hajmiga bogʻliq
+  NEW L199: - D) O'zlashtirgan bilimlarning miqdori va hajmiga bogʻliq
+~ OLD L202:   - E) Faoliyatning turlariga, aloqa va muloqotga, ta'lim-tarbiyaning metodik jihatdan muvofiqligiga
+  NEW L200: - E) Faoliyatning turlariga, aloqa va muloqotga, ta'lim-tarbiyaning metodik jihatdan muvofiqligiga
+~ OLD L205:   - A) Budjet asosidagi
+  NEW L203: - A) Budjet asosidagi
+~ OLD L206:   - B) Tanlov asosidagi
+  NEW L204: - B) Tanlov asosidagi
+~ OLD L207:   - D) Ixtiyoriy
+  NEW L205: - D) Ixtiyoriy
+~ OLD L208:   - E) To'lov asosidagi
+  NEW L206: - E) To'lov asosidagi
+~ OLD L210:   - A) «Barkamol avlod Oʻzbekiston taraqqiyoti poydevori»
+  NEW L208: - A) «Barkamol avlod Oʻzbekiston taraqqiyoti poydevori»
+~ OLD L211:   - B) «Barkamol avlod orzusi»
+  NEW L209: - B) «Barkamol avlod orzusi»
+~ OLD L212:   - D) «Buyuk maqsad yoʻlida ogʻishmaylik»
+  NEW L210: - D) «Buyuk maqsad yoʻlida ogʻishmaylik»
+~ OLD L213:   - E) «Oʻzbekiston kelajagi buyuk davlat»
+  NEW L211: - E) «Oʻzbekiston kelajagi buyuk davlat»
+~ OLD L225:   - 3. Ta'lim metodlari va vositalarining tavsifi.
+  NEW L223: - 3. Ta'lim metodlari va vositalarining tavsifi.
+~ OLD L226:   - 4. Sharq mutafakkirlarining ta'lim metodlari haqidagi fikrlari.
+  NEW L224: - 4. Sharq mutafakkirlarining ta'lim metodlari haqidagi fikrlari.
+~ OLD L330:   - · uzviylik va izchillik;
+  NEW L324: - · uzviylik va izchillik;
+~ OLD L331:   - · tahlil qilish va taqqoslash;
+  NEW L325: - · tahlil qilish va taqqoslash;
+~ OLD L332:   - · takrorlash;
+  NEW L326: - · takrorlash;
+~ OLD L333:   - · materialni koʻrgazmali bayon etish va shu kabilar.
+  NEW L327: - · materialni koʻrgazmali bayon etish va shu kabilar.
+~ OLD L366: - Ta'limda mustaqillik qonuni. Bu qonun bo'yicha ta'lim oluvchilarning bilimlarini hayotga qo'llay olish uchun ta'lim berish jarayonini faol fikrlash jarayoniga aylantirish asosida ularda ijodiy tashabbuskorlik va mustaqil tafakkur, nutq, madaniyati va ilmiy
+  NEW L360: - Ta'limda mustaqillik qonuni. Bu qonun bo'yicha ta'lim oluvchilarning bilimlarini hayotga qo'llay olish uchun ta'lim berish jarayonini faol fikrlash jarayoniga aylantirish asosida ularda ijodiy tashabbuskorlik va mustaqil tafakkur, nutq, madaniyati va ilmiy dunyoqarash, e'tiqodni tarkib toptirishning optimal variantlarini ishlab chiqiladi.
+~ OLD L367: 
+  NEW L361: 
+~ OLD L368: dunyoqarash, e'tiqodni tarkib toptirishning optimal variantlarini ishlab chiqiladi.
+  NEW L362: 
+~ OLD L380: ## 18.6. O'qituvchilarning pedagogik mahorat tajribasida ta'lim metodlari samaradorligini oshirish yo'llariPedagogik mahorat — ta'lim beruvchining ustoz-murabbiylik fazilatlari, o'qituvchilik kasbining sirlarini chuqur egallaganligi, insoniylik va iste'dodi hamda intellektual salohiyati va shu kabilar asosida
+  NEW L372: ## 18.6. O'qituvchilarning pedagogik mahorat tajribasida ta'lim metodlari samaradorligini oshirish yo'llariPedagogik mahorat — ta'lim beruvchining ustoz-murabbiylik fazilatlari, o'qituvchilik kasbining sirlarini chuqur egallaganligi, insoniylik va iste'dodi hamda intellektual salohiyati va shu kabilar asosida undagi kasbiy ta'lim, tushuncha, ko'nikma va malakalarning mukammal shakllangan kasbiy faoliyati.
+~ OLD L381: 
+  NEW L373: 
+~ OLD L382: undagi kasbiy ta'lim, tushuncha, ko'nikma va malakalarning mukammal shakllangan kasbiy faoliyati.
+  NEW L374: 
+~ OLD L412: • Ta'limning mulohazalarga asoslangan qarori - bu mazkur
+  NEW L402: • Ta'limning mulohazalarga asoslangan qarori - bu mazkur qarorni amalga oshirishdagi oʻqituvchi va ta'lim oluvchi oʻrtasidagi vazifalarni belgilash va taklif-mulohazalarni hisobga olish hamda amaliyotda foydalanishga tavsiyalash ishlab chiqish natijasi.
+~ OLD L413: 
+  NEW L403: 
+~ OLD L414: qarorni amalga oshirishdagi oʻqituvchi va ta'lim oluvchi oʻrtasidagi vazifalarni belgilash va taklif-mulohazalarni hisobga olish hamda amaliyotda foydalanishga tavsiyalash ishlab chiqish natijasi.
+  NEW L404: 
+~ OLD L448:   - A) Metod bu grekcha soʻzdan olinib, uslub demakdir
+  NEW L436: - A) Metod bu grekcha soʻzdan olinib, uslub demakdir
+~ OLD L449:   - B) Metod bu lotincha soʻzdan olinib, usul axborotini uzatish demakdir
+  NEW L437: - B) Metod bu lotincha soʻzdan olinib, usul axborotini uzatish demakdir
+~ OLD L450:   - D) Metod bu yunoncha «yoʻl, yoʻriq», usul orqali maqsadga erishish, degan ma'noni bildiradi
+  NEW L438: - D) Metod bu yunoncha «yoʻl, yoʻriq», usul orqali maqsadga erishish, degan ma'noni bildiradi
+~ OLD L451:   - E) Hamma javoblar toʻgʻri
+  NEW L439: - E) Hamma javoblar toʻgʻri
+~ OLD L453:   - A) 2 ta
+  NEW L441: - A) 2 ta
+~ OLD L454:   - B) 5 ta
+  NEW L442: - B) 5 ta
+~ OLD L455:   - D) 3 ta
+  NEW L443: - D) 3 ta
+~ OLD L456:   - E) 4 ta
+  NEW L444: - E) 4 ta
+~ OLD L458:   - A) Aflotun
+  NEW L446: - A) Aflotun
+~ OLD L459:   - B) Suqrot
+  NEW L447: - B) Suqrot
+~ OLD L460:   - D) Arastu
+  NEW L448: - D) Arastu
+~ OLD L461:   - E) Demokrit
+  NEW L449: - E) Demokrit
+~ OLD L462:   - 4. O'qituvchining suhbati ta'limning qaysi metodiga kiritiladi?
+  NEW L450: - 4. O'qituvchining suhbati ta'limning qaysi metodiga kiritiladi?
+~ OLD L463:     - A) Amaliy
+  NEW L451: - A) Amaliy
+~ OLD L464:     - B) Ogʻzaki
+  NEW L452: - B) Ogʻzaki
+~ OLD L465:     - D) Koʻrgazmali
+  NEW L453: - D) Koʻrgazmali
+~ OLD L466:     - E) Mashq qilish
+  NEW L454: - E) Mashq qilish
+~ OLD L468:   - A) Illyustratsiya, namoyish qilib koʻrsatish (demonstratsiya)
+  NEW L456: - A) Illyustratsiya, namoyish qilib koʻrsatish (demonstratsiya)
+~ OLD L469:   - B) Mashq qilish, laboratoriya va amaliy ishlar
+  NEW L457: - B) Mashq qilish, laboratoriya va amaliy ishlar
+~ OLD L470:   - D) Hikoya, tushuntirish, suhbat, ma'ruza
+  NEW L458: - D) Hikoya, tushuntirish, suhbat, ma'ruza
+~ OLD L471:   - E) Test, algoritmlash, qisman izlanish, induksiya
+  NEW L459: - E) Test, algoritmlash, qisman izlanish, induksiya
+~ OLD L473:   - A) Mashq qilish, laboratoriya va grafik ishlash
+  NEW L461: - A) Mashq qilish, laboratoriya va grafik ishlash
+~ OLD L474:   - B) Namoyish etish, tasvirlash ekskursiya
+  NEW L462: - B) Namoyish etish, tasvirlash ekskursiya
+~ OLD L475:   - D) Kuzatish, namoyish qilib koʻrsatish (demonstratsiya) va illyustratsiya. darslik va kitob bilan ishlash
+  NEW L463: - D) Kuzatish, namoyish qilib koʻrsatish (demonstratsiya) va illyustratsiya. darslik va kitob bilan ishlash
+~ OLD L476:   - E) Sxema va chizmalar tayyorlash, tablitsalar, grafiklar va diagrammalar tuzish
+  NEW L464: - E) Sxema va chizmalar tayyorlash, tablitsalar, grafiklar va diagrammalar tuzish
+~ OLD L478:   - A) Illyustratsiya, namoyish qilib ko'rsatish (demonstratsiya)
+  NEW L466: - A) Illyustratsiya, namoyish qilib ko'rsatish (demonstratsiya)
+~ OLD L479:   - B) Mashq qilish, laboratoriya va amaliy ishlar
+  NEW L467: - B) Mashq qilish, laboratoriya va amaliy ishlar
+~ OLD L480:   - D) Hikoya, tushuntirish, suhbat, ma'ruza
+  NEW L468: - D) Hikoya, tushuntirish, suhbat, ma'ruza
+~ OLD L481:   - E) Test, algoritmlash, qisman izlanish, induksiya
+  NEW L469: - E) Test, algoritmlash, qisman izlanish, induksiya
+~ OLD L483:   - A) Shakuriy
+  NEW L471: - A) Shakuriy
+~ OLD L484:   - B) Hamza
+  NEW L472: - B) Hamza
+~ OLD L485:   - D) Komenskiy
+  NEW L473: - D) Komenskiy
+~ OLD L486:   - E) Ushinskiy
+  NEW L474: - E) Ushinskiy
+~ OLD L488:   - A) Mashq
+  NEW L476: - A) Mashq
+~ OLD L489:   - B) Namoyish
+  NEW L477: - B) Namoyish
+~ OLD L490:   - D) Muammoli
+  NEW L478: - D) Muammoli
+~ OLD L491:   - E) Didaktik o'yin
+  NEW L479: - E) Didaktik o'yin
+~ OLD L493:   - A) Hikoya, ma'ruza, suhbat
+  NEW L481: - A) Hikoya, ma'ruza, suhbat
+~ OLD L494:   - B) Mashq, laboratoriya, amaliy ishlar
+  NEW L482: - B) Mashq, laboratoriya, amaliy ishlar
+~ OLD L495:   - D) Laboratoriya, suhbat, ma'ruza
+  NEW L483: - D) Laboratoriya, suhbat, ma'ruza
+~ OLD L496:   - E) Anketa, test, ma'ruza
+  NEW L484: - E) Anketa, test, ma'ruza
+~ OLD L502: ### 19-MAVZU. TA'LIMNI TASHKIL ETISH TURLARI VA SHAKLLARI. DARS – TA'LIM TIZIMINI TASHKIL ETISHNING ASOSIY SHAKLI SIFATIDA<sup>2</sup>
+  NEW L490: ### 19-MAVZU. TA'LIMNI TASHKIL ETISH TURLARI VA SHAKLLARI. DARS – TA'LIM TIZIMINI TASHKIL ETISHNING ASOSIY SHAKLI SIFATIDA
+~ OLD L509:   - 4. Ma'ruza va seminar mashg'ulotlari.
+  NEW L497: - 4. Ma'ruza va seminar mashg'ulotlari.
+~ OLD L522: <sup>2</sup> Mazkur mavzu J. Hasanboyev., H. Soriboyev., G. Niyozov, O. Hasanboyev, M. Usmonboyevalarning «Pedagogika» oʻquv qoʻllanmasi asosida tayyorlandi.
+  NEW L510: Mazkur mavzu J. Hasanboyev., H. Soriboyev., G. Niyozov, O. Hasanboyev, M. Usmonboyevalarning «Pedagogika» oʻquv qoʻllanmasi asosida tayyorlandi.
+~ OLD L526:   - 7. Turli o'quv ishlarida o'qituvchi faoliyatini yoritish.
+  NEW L514: - 7. Turli o'quv ishlarida o'qituvchi faoliyatini yoritish.
+~ OLD L556: Musulmon mamlakatlarida yoshlarni oʻqitish va tarbiyalashda ular tomonidan arab tilida nozil boʻlgan Qur'on Karim va paygʻambarimiz Muhammad alayhissalom Hadislarining yod olinishi — bilim egallashning asosiy sharti hisoblangan. Bulardan tashqari, oʻsha paytda bir qator maktablarda fors tili ham oʻrgatilgan. Yoshlar asosiy ta'limni boshlangʻich maktabda olganlar. Ilohiy va muqaddas kitoblarini
+  NEW L544: Musulmon mamlakatlarida yoshlarni oʻqitish va tarbiyalashda ular tomonidan arab tilida nozil boʻlgan Qur'on Karim va paygʻambarimiz Muhammad alayhissalom Hadislarining yod olinishi — bilim egallashning asosiy sharti hisoblangan. Bulardan tashqari, oʻsha paytda bir qator maktablarda fors tili ham oʻrgatilgan. Yoshlar asosiy ta'limni boshlangʻich maktabda olganlar. Ilohiy va muqaddas kitoblarini oʻqish, yodlash va talqin qilish mashgʻulotlari, shuningdek, boshqa manbalar boʻyicha ham oʻqish, yozish va hisoblash, tafakkurni shakllantirish faoliyatlari amalga oshirilgan.
+~ OLD L557: 
+  NEW L545: 
+~ OLD L558: oʻqish, yodlash va talqin qilish mashgʻulotlari, shuningdek, boshqa manbalar boʻyicha ham oʻqish, yozish va hisoblash, tafakkurni shakllantirish faoliyatlari amalga oshirilgan.
+  NEW L546: 
+~ OLD L640: Masofaviy ta'lim – bu masofadan turib o'qitishning usullariga asoslangan holda aholining keng qatlamlariga taqdim etiluvchi zamonaviy ta'lim texnologiyasidir. U o'quv adabiyotlarining almashinish vositalari (Yer sun'iy yo'ldoshi, televideniye, radio, kompyuter aloqa
+  NEW L626: Masofaviy ta'lim – bu masofadan turib o'qitishning usullariga asoslangan holda aholining keng qatlamlariga taqdim etiluvchi zamonaviy ta'lim texnologiyasidir. U o'quv adabiyotlarining almashinish vositalari (Yer sun'iy yo'ldoshi, televideniye, radio, kompyuter aloqa va boshqalar)ga tayanib, ixtisoslashtirilgan axborot muhiti yordamida masofadan mamlakat aholisining keng qatlamiga va xorijiy davlatlarga taqdim etiladigan ta'lim xizmatlari majmuyidan iborat.
+~ OLD L641: 
+  NEW L627: 
+~ OLD L642: va boshqalar)ga tayanib, ixtisoslashtirilgan axborot muhiti yordamida masofadan mamlakat aholisining keng qatlamiga va xorijiy davlatlarga taqdim etiladigan ta'lim xizmatlari majmuyidan iborat.
+  NEW L628: 
+~ OLD L691:   - · mashgʻulotlarning asosiy birligi dars hisoblanadi;
+  NEW L675: - · mashgʻulotlarning asosiy birligi dars hisoblanadi;
+~ OLD L707:   - jarayonlarning oddiy boshqarilishi;
+  NEW L691: - jarayonlarning oddiy boshqarilishi;
+~ OLD L716: XIX asr oxiri XX asr boshlarida aqliy rivojlanishda farq boʻlgan ta'lim oluvchilarni oʻqitishda individuallashtirishga e'tibor qaratish masalasi ayniqsa, dolzarb ahamiyat kasb etadi. Shunga mos ravishda
+  NEW L700: XIX asr oxiri XX asr boshlarida aqliy rivojlanishda farq boʻlgan ta'lim oluvchilarni oʻqitishda individuallashtirishga e'tibor qaratish masalasi ayniqsa, dolzarb ahamiyat kasb etadi. Shunga mos ravishda ta'limning tanlab o'qitish shakli yuzaga keldi. Bu AQShda Batov va Yevropada Manncheyms tizimlarida yaqqol seziladi.
+~ OLD L717: 
+  NEW L701: 
+~ OLD L718: ta'limning tanlab o'qitish shakli yuzaga keldi. Bu AQShda Batov va Yevropada Manncheyms tizimlarida yaqqol seziladi.
+  NEW L702: 
+~ OLD L763:   - 4. Takroriy-umumlashtiruvchi dars.
+  NEW L743: - 4. Takroriy-umumlashtiruvchi dars.
+~ OLD L764:   - 5. Aralash dars.
+  NEW L744: - 5. Aralash dars.
+~ OLD L864:   - A) Avloniy
+  NEW L838: - A) Avloniy
+~ OLD L865:   - B) Hamza
+  NEW L839: - B) Hamza
+~ OLD L866:   - D) Komenskiy
+  NEW L840: - D) Komenskiy
+~ OLD L867:   - E) Shakuriy
+  NEW L841: - E) Shakuriy
+~ OLD L869:   - A) An'anaviy ta'lim, noan'anaviy ta'lim, yakka tartibdagi ta'lim
+  NEW L843: - A) An'anaviy ta'lim, noan'anaviy ta'lim, yakka tartibdagi ta'lim
+~ OLD L870:   - B) Yakka tartibdagi ta'lim, repetitorlik ta'lim, fakultativ ta'lim
+  NEW L844: - B) Yakka tartibdagi ta'lim, repetitorlik ta'lim, fakultativ ta'lim
+~ OLD L871:   - D) Ekskursiya, ma'ruza, viktorina
+  NEW L845: - D) Ekskursiya, ma'ruza, viktorina
+~ OLD L872:   - E) Hamma javoblar toʻgʻri
+  NEW L846: - E) Hamma javoblar toʻgʻri
+~ OLD L874:   - A) Kombinatsion (aralash) dars
+  NEW L848: - A) Kombinatsion (aralash) dars
+~ OLD L875:   - B) Bilimlarni takrorlash va mustahkamlash darsi
+  NEW L849: - B) Bilimlarni takrorlash va mustahkamlash darsi
+~ OLD L876:   - D) Yangi bilimlarni oʻrganish darsi
+  NEW L850: - D) Yangi bilimlarni oʻrganish darsi
+~ OLD L877:   - E) Umumiylashtirish darsi
+  NEW L851: - E) Umumiylashtirish darsi
+~ OLD L879:   - A) Oʻquvchilarning yoshi, iqtidorini hisobga olish
+  NEW L853: - A) Oʻquvchilarning yoshi, iqtidorini hisobga olish
+~ OLD L880:   - B) Oʻqituvchi rahbarligi, vaqtning chegaralanganligini hisobga olish
+  NEW L854: - B) Oʻqituvchi rahbarligi, vaqtning chegaralanganligini hisobga olish
+~ OLD L881:   - D) Qat'iy jadvalning mavjudligi
+  NEW L855: - D) Qat'iy jadvalning mavjudligi
+~ OLD L882:   - E) Hammasi toʻgʻri
+  NEW L856: - E) Hammasi toʻgʻri
+~ OLD L883:   - 6. Ta'lim funksiyalari qaysi javobda toʻgʻri koʻrsatilgan?
+  NEW L857: - 6. Ta'lim funksiyalari qaysi javobda toʻgʻri koʻrsatilgan?
+~ OLD L884:     - A) Bilim, koʻnikma, malaka hosil qilish
+  NEW L858: - A) Bilim, koʻnikma, malaka hosil qilish
+~ OLD L885:     - B) Oʻquv fanlari mazmunini oʻzlashtirib olish
+  NEW L859: - B) Oʻquv fanlari mazmunini oʻzlashtirib olish
+~ OLD L886:     - D) Bilim berish, tarbiyalash, rivojlantirish
+  NEW L860: - D) Bilim berish, tarbiyalash, rivojlantirish
+~ OLD L887:   - E) Tevarak-atrofdagi voqealarni tushuntirish
+  NEW L861: - E) Tevarak-atrofdagi voqealarni tushuntirish
+~ OLD L927:   - 3. Bilimlarning natijalarini baholashda pedagogik testlarning roli.
+  NEW L901: - 3. Bilimlarning natijalarini baholashda pedagogik testlarning roli.
+~ OLD L928:   - 4. Baholash mezonlari va ulardagi xatoliklar.
+  NEW L902: - 4. Baholash mezonlari va ulardagi xatoliklar.
+~ OLD L940: <sup>3</sup> Mazkur mavzuni tayyorlashda J.Hasanboyev., Sariboyev H., Niyozov G., Hasanboyeva O., Usmonboyeva M. «Pedagogika» oʻquv qoʻllanmadan foydalanildi.—Toshkent: «Fan», 2006. 282-b.
+  NEW L914: Mazkur mavzuni tayyorlashda J.Hasanboyev., Sariboyev H., Niyozov G., Hasanboyeva O., Usmonboyeva M. «Pedagogika» oʻquv qoʻllanmadan foydalanildi.—Toshkent: «Fan», 2006. 282-b.
+~ OLD L959:   - 4) Ta'lim funksiyasi.
+  NEW L933: - 4) Ta'lim funksiyasi.
+~ OLD L960:   - 5) Nazoratning tarbiyaviy funksiyasi.
+  NEW L934: - 5) Nazoratning tarbiyaviy funksiyasi.
+~ OLD L961:   - 6) Nazoratning baholash funksiyasi.
+  NEW L935: - 6) Nazoratning baholash funksiyasi.
+~ OLD L970:   - hamma ta'lim oluvchilarda bir xil sharoit yaratish;
+  NEW L944: - hamma ta'lim oluvchilarda bir xil sharoit yaratish;
+~ OLD L972:   - turli guruhdagi ta'lim oluvchilar bilimini solishtirish;
+  NEW L946: - turli guruhdagi ta'lim oluvchilar bilimini solishtirish;
+~ OLD L1013:   - a) nazariy bilimlarni nazorat qilish uchun oʻzlashtirish testlari;
+  NEW L987: - a) nazariy bilimlarni nazorat qilish uchun oʻzlashtirish testlari;
+~ OLD L1055: ## 20.3. Bilimlarning natijalarini baholashda pedagogik testlarning roliTa'lim olganlikni tashxis etishning mohiyati<sup>4</sup>. Tashxis — bu didaktik jarayon kechadigan barcha sharoitlarni oydinlashtirish, uning natijalarini belgilash demakdir. Tashxissiz didaktik jarayonni samarali boshqarish, mavjud sharoit uchun optimal natijalarga erishish mumkin emas. Bunga sabab ta'lim olganlikni tashxislash orqali erishilgan natijalar va ta'lim olganlik ajratib olinadi.
+  NEW L1029: ## 20.3. Bilimlarning natijalarini baholashda pedagogik testlarning roliTa'lim olganlikni tashxis etishning mohiyati . Tashxis — bu didaktik jarayon kechadigan barcha sharoitlarni oydinlashtirish, uning natijalarini belgilash demakdir. Tashxissiz didaktik jarayonni samarali boshqarish, mavjud sharoit uchun optimal natijalarga erishish mumkin emas. Bunga sabab ta'lim olganlikni tashxislash orqali erishilgan natijalar va ta'lim olganlik ajratib olinadi.
+~ OLD L1056: 
+  NEW L1030: 
+~ OLD L1057: <sup>4</sup> Ushbu mavzu mohiyatini ochib berishda I.P.Podlasiy qarashlaridan foydalanildi (Подласый И.П. Педагогика. В 2-х кн. 1. Москва, Владос, 2001).
+  NEW L1031: Ushbu mavzu mohiyatini ochib berishda I.P.Podlasiy qarashlaridan foydalanildi (Подласый И.П. Педагогика. В 2-х кн. 1. Москва, Владос, 2001).
+~ OLD L1087: $$B = \frac{A}{T} \cdot 100 \%$$
+  NEW L1061: $$B = \frac{A}{T} \cdot 100 \%$$ nisbat asosida hisoblanadi.
+~ OLD L1088: 
+  NEW L1062: 
+~ OLD L1089: nisbat asosida hisoblanadi.
+  NEW L1063: 
+~ OLD L1179: $$R_f = \frac{V \cdot O'}{100}$$
+  NEW L1151: $$R_f = \frac{V \cdot O'}{100}$$ bu yerda:
+~ OLD L1180: 
+  NEW L1152: 
+~ OLD L1181: bu yerda:
+  NEW L1153: 
+~ OLD L1237:   - A) O'qish-mehnat
+  NEW L1207: - A) O'qish-mehnat
+~ OLD L1238:   - B) Mehnat-o'yin
+  NEW L1208: - B) Mehnat-o'yin
+~ OLD L1239:   - D) O'yin-o'qish
+  NEW L1209: - D) O'yin-o'qish
+~ OLD L1240:   - E) Muomala-mehnat
+  NEW L1210: - E) Muomala-mehnat
+~ OLD L1247:   - A) xolislik, tizimlilik, koʻrgazmalilik
+  NEW L1217: - A) xolislik, tizimlilik, koʻrgazmalilik
+~ OLD L1248:   - B) obyektivlik, tizimlilik, sistemalilik
+  NEW L1218: - B) obyektivlik, tizimlilik, sistemalilik
+~ OLD L1249:   - D) sistemalilik, koʻrgazmalilik, oshkoralik
+  NEW L1219: - D) sistemalilik, koʻrgazmalilik, oshkoralik
+~ OLD L1250:   - E) xolislik, obyektivlik, sistemalilik
+  NEW L1220: - E) xolislik, obyektivlik, sistemalilik
+~ OLD L1257:   - A) nazorat, oʻqitish, tarbiyalash vazifalari:
+  NEW L1227: - A) nazorat, oʻqitish, tarbiyalash vazifalari:
+~ OLD L1258:   - B) nazorat, oʻqitish, tarbiyalash va rivojlantirish vazifalari;
+  NEW L1228: - B) nazorat, oʻqitish, tarbiyalash va rivojlantirish vazifalari;
+~ OLD L1259:   - D) oʻqitish, tarbiyalash va rivojlantirish vazifalari;
+  NEW L1229: - D) oʻqitish, tarbiyalash va rivojlantirish vazifalari;
+~ OLD L1260:   - E) ta'limiy, tarbiyaviy va rivojlantirish vazifalari.
+  NEW L1230: - E) ta'limiy, tarbiyaviy va rivojlantirish vazifalari.
+~ OLD L1262:   - A) joriy nazorat (JN), oraliq nazorat (ON), yakuniy nazorat (YaN)
+  NEW L1232: - A) joriy nazorat (JN), oraliq nazorat (ON), yakuniy nazorat (YaN)
+~ OLD L1263:   - B) joriy nazorat (JN), yakuniy nazorat (YaN)
+  NEW L1233: - B) joriy nazorat (JN), yakuniy nazorat (YaN)
+~ OLD L1264:   - D) joriy nazorat (JN), oraliq nazorat (ON), yakuniy nazorat (YaN), umumiy nazorat (UN)
+  NEW L1234: - D) joriy nazorat (JN), oraliq nazorat (ON), yakuniy nazorat (YaN), umumiy nazorat (UN)
+~ OLD L1265:   - E) joriy nazorat (JN), oraliq nazorat (ON), umumiy nazorat (UN)
+  NEW L1235: - E) joriy nazorat (JN), oraliq nazorat (ON), umumiy nazorat (UN)
+~ OLD L1268:   - A) 55-70 ball oraligʻida
+  NEW L1238: - A) 55-70 ball oraligʻida
+~ OLD L1269:   - B) 71-85 ball oraligʻida
+  NEW L1239: - B) 71-85 ball oraligʻida
+~ OLD L1270:   - D) 85-100 ball oraligʻida
+  NEW L1240: - D) 85-100 ball oraligʻida
+~ OLD L1271:   - E) 0-54 gacha boʻlgan ball oraligʻida
+  NEW L1241: - E) 0-54 gacha boʻlgan ball oraligʻida
+~ OLD L1272:   - 8. Testga qanday talablar qoʻyiladi?
+  NEW L1242: - 8. Testga qanday talablar qoʻyiladi?
+~ OLD L1273:     - A) moslik (adekvatlilik), oddiylik, aniqlik
+  NEW L1243: - A) moslik (adekvatlilik), oddiylik, aniqlik
+~ OLD L1274:     - B) oddiylik, aniqlik va muayyanlik
+  NEW L1244: - B) oddiylik, aniqlik va muayyanlik
+~ OLD L1275:     - D) adekvatlilik, oddiylik, aniqlik va muayyanlik
+  NEW L1245: - D) adekvatlilik, oddiylik, aniqlik va muayyanlik
+~ OLD L1276:     - E) moslik (adekvatlilik), oddiylik, aniqlik va muayyanlik
+  NEW L1246: - E) moslik (adekvatlilik), oddiylik, aniqlik va muayyanlik
+~ OLD L1448:   - A) Defektologiya fani bolalar bilan differensial va integratsiyalashgan ta'limni oʻrganadi
+  NEW L1418: - A) Defektologiya fani bolalar bilan differensial va integratsiyalashgan ta'limni oʻrganadi
+~ OLD L1449:   - B) Bu jismoniy va ruhiy rivojlanishida nuqsoni bor bolalarning psixofiziologik rivojlanishidagi xususiyatlarini oʻrganadigan, ularning ta'lim-tarbiyasi bilan shugʻullanadigan fan
+  NEW L1419: - B) Bu jismoniy va ruhiy rivojlanishida nuqsoni bor bolalarning psixofiziologik rivojlanishidagi xususiyatlarini oʻrganadigan, ularning ta'lim-tarbiyasi bilan shugʻullanadigan fan
+~ OLD L1483:   - A) Konstitutsional, somatogen, serebral shakli
+  NEW L1453: - A) Konstitutsional, somatogen, serebral shakli
+~ OLD L1484:   - B) Somatogen, psixogen, serebral shakli, allergik holati
+  NEW L1454: - B) Somatogen, psixogen, serebral shakli, allergik holati
+~ OLD L1485:   - D) Konstitutsional, somatogen, psixogen, serebral shakli
+  NEW L1455: - D) Konstitutsional, somatogen, psixogen, serebral shakli
+~ OLD L1486:   - E) Konstitutsional, psixogen, somatogen, asteniya
+  NEW L1456: - E) Konstitutsional, psixogen, somatogen, asteniya
+~ OLD L1488:   - A) N.F. Kuzmina
+  NEW L1458: - A) N.F. Kuzmina
+~ OLD L1496:   - A) Koʻrishida nuqsoni bor bolalarning ta'lim-tarbiyasi bilan shugʻullanadigan fan
+  NEW L1466: - A) Koʻrishida nuqsoni bor bolalarning ta'lim-tarbiyasi bilan shugʻullanadigan fan
+~ OLD L1497:   - B) Eshitishida va koʻrishida nuqsoni bor bolalarning ta'lim-tarbiyasi bilan shugʻullanadigan fan
+  NEW L1467: - B) Eshitishida va koʻrishida nuqsoni bor bolalarning ta'lim-tarbiyasi bilan shugʻullanadigan fan
+~ OLD L1498:   - D) Aqlida va nutqida nuqsoni bor, uni bartaraf etish yoʻllari va usullarini oʻrganadigan fan
+  NEW L1468: - D) Aqlida va nutqida nuqsoni bor, uni bartaraf etish yoʻllari va usullarini oʻrganadigan fan
+~ OLD L1499:   - E) Ogʻir nutqiy nuqsoni bor bolalarni oʻrganish, oldini olish, bartaraf etish yoʻllari va usullarini oʻrganadigan fan
+  NEW L1469: - E) Ogʻir nutqiy nuqsoni bor bolalarni oʻrganish, oldini olish, bartaraf etish yoʻllari va usullarini oʻrganadigan fan
+~ OLD L1501:   - A) Koʻzi ojiz bolalar, koʻr bolalar, zaif koʻruvchi bolalar
+  NEW L1471: - A) Koʻzi ojiz bolalar, koʻr bolalar, zaif koʻruvchi bolalar
+~ OLD L1502:   - B) Koʻzi ojiz bolalar, koʻr bolalar
+  NEW L1472: - B) Koʻzi ojiz bolalar, koʻr bolalar
+~ OLD L1503:   - D) Koʻr bolalar, zaif koʻruvchi bolalar, kar bolalar
+  NEW L1473: - D) Koʻr bolalar, zaif koʻruvchi bolalar, kar bolalar
+~ OLD L1504:   - E) Koʻzi ojiz bolalar, zaif koʻruvchi bolalar, kar-soqov bolalar
+  NEW L1474: - E) Koʻzi ojiz bolalar, zaif koʻruvchi bolalar, kar-soqov bolalar
+~ OLD L1506:   - A) debil, imbetsil, idiot
+  NEW L1476: - A) debil, imbetsil, idiot
+~ OLD L1507:   - B) idiot, debil, ekzogen
+  NEW L1477: - B) idiot, debil, ekzogen
+~ OLD L1508:   - D) debil, imbetsil, oligofreniya
+  NEW L1478: - D) debil, imbetsil, oligofreniya
+~ OLD L1509:   - E) imbetsil, idiot, debil, endogen
+  NEW L1479: - E) imbetsil, idiot, debil, endogen
+~ OLD L1514:   - A) Tadbirkor shaxsni tarbiyalash
+  NEW L1484: - A) Tadbirkor shaxsni tarbiyalash
+~ OLD L1515:   - B) Umuminsoniy va milliy tarbiya
+  NEW L1485: - B) Umuminsoniy va milliy tarbiya
+~ OLD L1516:   - D) Barkamol, erkin fikrlovchi shaxsni tarbiyalash
+  NEW L1486: - D) Barkamol, erkin fikrlovchi shaxsni tarbiyalash
+~ OLD L1517:   - E) Mehnatsevarlik tarbiyasi
+  NEW L1487: - E) Mehnatsevarlik tarbiyasi
+~ OLD L1519:   - A) «Barkamol avlod Oʻzbekiston taraqqiyoti poydevori»
+  NEW L1489: - A) «Barkamol avlod Oʻzbekiston taraqqiyoti poydevori»
+~ OLD L1520:   - B) «Barkamol avlod orzusi»
+  NEW L1490: - B) «Barkamol avlod orzusi»
+~ OLD L1521:   - D) «Buyuk maqsad yoʻlidan ogʻishmaylik»
+  NEW L1491: - D) «Buyuk maqsad yoʻlidan ogʻishmaylik»
+~ OLD L1522:   - E) «Oʻzbekiston kelajagi buyuk davlat»
+  NEW L1492: - E) «Oʻzbekiston kelajagi buyuk davlat»
+~ OLD L1524:   - A) 1992-yil
+  NEW L1494: - A) 1992-yil
+~ OLD L1525:   - B) 1995-yil
+  NEW L1495: - B) 1995-yil
+~ OLD L1526:   - D) 1994-yil
+  NEW L1496: - D) 1994-yil
+~ OLD L1527:   - E) 1997-yil
+  NEW L1497: - E) 1997-yil
+~ OLD L1529:   - A) «Buyuk maqsad yoʻlidan ogʻishmaylik»
+  NEW L1499: - A) «Buyuk maqsad yoʻlidan ogʻishmaylik»
+~ OLD L1530:   - B) «Istiglol va ma'naviyat»
+  NEW L1500: - B) «Istiglol va ma'naviyat»
+~ OLD L1531:   - D) «Oʻzbekiston XXI asrga intilmoqda»
+  NEW L1501: - D) «Oʻzbekiston XXI asrga intilmoqda»
+~ OLD L1532:   - E) «Milliy istiqlol mafkurasi xalq e'tiqodi va buyuk kelajakka ishonchdir»
+  NEW L1502: - E) «Milliy istiqlol mafkurasi xalq e'tiqodi va buyuk kelajakka ishonchdir»
+~ OLD L1575:   - A) Illyustratsiya, namoyish qilib koʻrsatilishi (demonstratsiya)
+  NEW L1545: - A) Illyustratsiya, namoyish qilib koʻrsatilishi (demonstratsiya)
+~ OLD L1576:   - B) mashq qilish, laboratoriya va amaliy ishlar
+  NEW L1546: - B) mashq qilish, laboratoriya va amaliy ishlar
+~ OLD L1577:   - D) Hikoya, tushuntirish, suhbat, ma'ruza
+  NEW L1547: - D) Hikoya, tushuntirish, suhbat, ma'ruza
+~ OLD L1578:   - E) Test algoritmlash, qisman izlanish, induksiya
+  NEW L1548: - E) Test algoritmlash, qisman izlanish, induksiya
+~ OLD L1579:   - 12. «Pedagogika» atamasi ma'nosi nimani anglatadi?
+  NEW L1549: - 12. «Pedagogika» atamasi ma'nosi nimani anglatadi?
+~ OLD L1580:     - A) Bolani oʻqitaman
+  NEW L1550: - A) Bolani oʻqitaman
+~ OLD L1581:     - B) Bolani yetaklayman
+  NEW L1551: - B) Bolani yetaklayman
+~ OLD L1582:     - D) Bolani tarbiyalayman
+  NEW L1552: - D) Bolani tarbiyalayman
+~ OLD L1583:     - E) Bolani tarbiyalayman va oʻqitaman
+  NEW L1553: - E) Bolani tarbiyalayman va oʻqitaman
+~ OLD L1585:   - A) Budjet asosidagi
+  NEW L1555: - A) Budjet asosidagi
+~ OLD L1586:   - B) Tanlov asosidagi
+  NEW L1556: - B) Tanlov asosidagi
+~ OLD L1587:   - D) Ixtiyoriy
+  NEW L1557: - D) Ixtiyoriy
+~ OLD L1588:   - E) To'lov asosida
+  NEW L1558: - E) To'lov asosida
+~ OLD L1589:   - 14. Shaxsning rivojlanishiga ta'sir etuvchi omillar nechta?
+  NEW L1559: - 14. Shaxsning rivojlanishiga ta'sir etuvchi omillar nechta?
+~ OLD L1590:     - A) 2 ta
+  NEW L1560: - A) 2 ta
+~ OLD L1598:   - A) Bolalar bogʻchasida
+  NEW L1568: - A) Bolalar bogʻchasida
+~ OLD L1599:   - B) Oilada
+  NEW L1569: - B) Oilada
+~ OLD L1600:   - D) Maktabda
+  NEW L1570: - D) Maktabda
+~ OLD L1601:   - E) Mahallada
+  NEW L1571: - E) Mahallada
+~ OLD L1603:   - A) Hikoya, ma'ruza, suhbat
+  NEW L1573: - A) Hikoya, ma'ruza, suhbat
+~ OLD L1604:   - B) Mashq, laboratoriya, amaliy ishlar
+  NEW L1574: - B) Mashq, laboratoriya, amaliy ishlar
+~ OLD L1973: | Oʻquvchilar jamoasi – yagona pedagogik jarayonning<br>asosiy shakli |
+  NEW L1943: | Oʻquvchilar jamoasi – yagona pedagogik jarayonning asosiy shakli |
+~ OLD L2063: | 14.1 Oilada bola tarbiyasini tashkil etish | <b></b> 230 |
+  NEW L2033: | 14.1 Oilada bola tarbiyasini tashkil etish | 230 |
+~ OLD L2069: | - <del></del> | |
+  NEW L2039: | - | |
+~ OLD L2072: | 15.2. Didaktikaning maqsad-vazifalari va asosiy tushunchalari | 269<br>279 |
+  NEW L2042: | 15.2. Didaktikaning maqsad-vazifalari va asosiy tushunchalari | 269 279 |
+~ OLD L2074: | 15.4. Ta'lim paradigmalari | <del>,</del> 280 |
+  NEW L2044: | 15.4. Ta'lim paradigmalari | , 280 |
+~ OLD L2088: | · · · · · · · · · · · · · · · · · · · | || Ta'lim mazmuni. Oʻrta maxsus, kasb-hunar ta'limi mazmuni | ni |
+  NEW L2058: | · | || Ta'lim mazmuni. Oʻrta maxsus, kasb-hunar ta'limi mazmuni | ni |
+~ OLD L2187: Litsenziya AI №096 23.11.2007. Bosishga ruxsat etildi 5.08.2011. Bichimi 60×84<sup>1</sup>/<sub>16</sub>. «Times New Roman» garniturasi. Ofset bosma qogʻozi. Ofset bosma usulida bosildi. Shartli bosma taboq 28,5. Adadi 500 nusxa. 36-sonli buyurtma.
+  NEW L2157: Litsenziya AI №096 23.11.2007. Bosishga ruxsat etildi 5.08.2011. Bichimi 60×84 / 16 . «Times New Roman» garniturasi. Ofset bosma qogʻozi. Ofset bosma usulida bosildi. Shartli bosma taboq 28,5. Adadi 500 nusxa. 36-sonli buyurtma.
+~ OLD L2231: Ta'lim-tarbiya sohasida Respublikamizda qator tadbirlar amalga oshirilmoqda. Jumladan, «Ta'lim to'g'risida»gi Qonun, «Kadrlar tayyorlash milliy dasturi» va jahon ta'limi andozalari talablariga mos keluvchi «Davlat ta'lim standartlari»da davr bilan hamnafas, ya'ni «Intellektual asr»ning faol ishtirokchilarini tayyorlash ko'zda tutilgan. XXI asrning faol ishtirokchisi esa keng ma'noda ta'lim-tarbiya
+  NEW L2201: Ta'lim-tarbiya sohasida Respublikamizda qator tadbirlar amalga oshirilmoqda. Jumladan, «Ta'lim to'g'risida»gi Qonun, «Kadrlar tayyorlash milliy dasturi» va jahon ta'limi andozalari talablariga mos keluvchi «Davlat ta'lim standartlari»da davr bilan hamnafas, ya'ni «Intellektual asr»ning faol ishtirokchilarini tayyorlash ko'zda tutilgan. XXI asrning faol ishtirokchisi esa keng ma'noda ta'lim-tarbiya va ularning rivojlanishi haqidagi ma'lumotlar bilan bogʻlangan holda barkamol shaxsni voyaga yetkazishdek innovatsion jarayonni oʻzida mujassamlashtiradi.
+~ OLD L2232: 
+  NEW L2202: 
+~ OLD L2233: va ularning rivojlanishi haqidagi ma'lumotlar bilan bogʻlangan holda barkamol shaxsni voyaga yetkazishdek innovatsion jarayonni oʻzida mujassamlashtiradi.
+  NEW L2203: 
+~ OLD L2263:   - 3. Oʻqituvchi shaxsiga qoʻyiladigan talablar.
+  NEW L2231: - 3. Oʻqituvchi shaxsiga qoʻyiladigan talablar.
+~ OLD L2429:   - a) nutqning to'g'riligi;
+  NEW L2397: - a) nutqning to'g'riligi;
+~ OLD L2430:   - b) nutqning aniqligi;
+  NEW L2398: - b) nutqning aniqligi;
+~ OLD L2431:   - d) nutqning ifodaviyligi:
+  NEW L2399: - d) nutqning ifodaviyligi:
+~ OLD L2457:   - A) Barkamol avlod O'zbekiston taraqqiyotining poydevori
+  NEW L2425: - A) Barkamol avlod O'zbekiston taraqqiyotining poydevori
+~ OLD L2458:   - B) Barkamol avlod orzusi
+  NEW L2426: - B) Barkamol avlod orzusi
+~ OLD L2459:   - D) Buyuk maqsad yoʻlidan ogʻishmaylik
+  NEW L2427: - D) Buyuk maqsad yoʻlidan ogʻishmaylik
+~ OLD L2460:   - E) Oʻzbekiston kelajagi buyuk davlat
+  NEW L2428: - E) Oʻzbekiston kelajagi buyuk davlat
+~ OLD L2461:   - 3. «Kadrlar tayyorlash milliy dasturi» qachon qabul qilingan?
+  NEW L2429: - 3. «Kadrlar tayyorlash milliy dasturi» qachon qabul qilingan?
+~ OLD L2462:     - A) 1992 yil
+  NEW L2430: - A) 1992 yil
+~ OLD L2467:   - A) Buyuk maqsad yoʻlidan ogʻishmaylik
+  NEW L2435: - A) Buyuk maqsad yoʻlidan ogʻishmaylik
+~ OLD L2468:   - B) Istiqlol va ma'naviyat
+  NEW L2436: - B) Istiqlol va ma'naviyat
+~ OLD L2469:   - D) O'zbekiston XXI asrga intilmoqda
+  NEW L2437: - D) O'zbekiston XXI asrga intilmoqda
+~ OLD L2470:   - E) Milliy istiqlol mafkurasi xalq e'tiqodi va buyuk kelajakka ishonchdir
+  NEW L2438: - E) Milliy istiqlol mafkurasi xalq e'tiqodi va buyuk kelajakka ishonchdir
+~ OLD L2472:   - A) 1997-2000
+  NEW L2440: - A) 1997-2000
+~ OLD L2473:   - B) 2001-2003
+  NEW L2441: - B) 2001-2003
+~ OLD L2474:   - D) 2004-2005
+  NEW L2442: - D) 2004-2005
+~ OLD L2475:   - E) 1997-2000, 2003-2005, 2005 va undan keyingi yillar
+  NEW L2443: - E) 1997-2000, 2003-2005, 2005 va undan keyingi yillar
+~ OLD L2477:   - A) 40-modda
+  NEW L2445: - A) 40-modda
+~ OLD L2511:   - 2. Pedagogika fanining metodologik asoslari.
+  NEW L2479: - 2. Pedagogika fanining metodologik asoslari.
+~ OLD L2513:   - 4. Pedagogikaning ilmiy-tadqiqot metodlari.
+  NEW L2481: - 4. Pedagogikaning ilmiy-tadqiqot metodlari.
+~ OLD L2706: 6. «Kadrlar tayyorlash milliy dasturi» talablari asosida ta'limni texnologiyalashtirish: pedagogik texnologiya, ta'lim texnologiyasi, tarbiya texnologiyasi, innovatsion ta'lim texnologiyasi va shu kabilarni alohida o'rganish, ular asosida innovatsion pedagogik texnologiya, zamonaviy pedagogik texnologiya va zamonaviy axborot texnologiyalarni ishlab chiqish orqali ta'limni hamda
+  NEW L2672: 6. «Kadrlar tayyorlash milliy dasturi» talablari asosida ta'limni texnologiyalashtirish: pedagogik texnologiya, ta'lim texnologiyasi, tarbiya texnologiyasi, innovatsion ta'lim texnologiyasi va shu kabilarni alohida o'rganish, ular asosida innovatsion pedagogik texnologiya, zamonaviy pedagogik texnologiya va zamonaviy axborot texnologiyalarni ishlab chiqish orqali ta'limni hamda pedagogik tadqiqotlarni kompyuterlashtirishga erishish, shuningdek, zamonaviy ta'lim texnologiyasining ilmiy-nazariy asoslarini yaratish.
+~ OLD L2707: 
+  NEW L2673: 
+~ OLD L2708: pedagogik tadqiqotlarni kompyuterlashtirishga erishish, shuningdek, zamonaviy ta'lim texnologiyasining ilmiy-nazariy asoslarini yaratish.
+  NEW L2674: 
+~ OLD L2743: ### Fanlar tizimida pedagogikaning oʻrni va ahamiyatiPedagogika fani tarbiya nazariyasi va dialektikaning uygʻunligi asosida insonda bozor munosabatlarini shakllantirish, milliy-ma'naviy meros, an'analar, urf-odatlar milliy va umuminsoniy qadriyatlarning
+  NEW L2707: ### Fanlar tizimida pedagogikaning oʻrni va ahamiyatiPedagogika fani tarbiya nazariyasi va dialektikaning uygʻunligi asosida insonda bozor munosabatlarini shakllantirish, milliy-ma'naviy meros, an'analar, urf-odatlar milliy va umuminsoniy qadriyatlarning boy manbalari boʻlgan tarbiya va ta'lim berish haqidagi tushuncha, bilim, koʻnikma va malaka hosil qilishda boshqa fanlar qatori oʻz oʻrni va aloqadorligi bor. Pedagogika falsafa, psixologiya, odam anatomiyasi va fiziologiyasi, sinergetika va informatika kabi fanlar bilan mushtarak holda rivojlanib kelgan.
+~ OLD L2744: 
+  NEW L2708: 
+~ OLD L2745: boy manbalari boʻlgan tarbiya va ta'lim berish haqidagi tushuncha, bilim, koʻnikma va malaka hosil qilishda boshqa fanlar qatori oʻz oʻrni va aloqadorligi bor. Pedagogika falsafa, psixologiya, odam anatomiyasi va fiziologiyasi, sinergetika va informatika kabi fanlar bilan mushtarak holda rivojlanib kelgan.
+  NEW L2709: 
+~ OLD L2751: Pedagogik fanlarning boshqa fanlar bilan aloqasi. Pedagogika fani inson tarbiyasi bilan shugʻullanganligi sababli, unga hamma fanlar koʻmaklashishi tabiiydir. Inson tarbiyasining qaysi sohasini olib koʻrsangiz, u qaysidir fan bilan aloqadorlikda amalga oshiriladi, oʻsha fanning qonun-qoidalariga suyanadi. Pedagogikaning metodologik asosi bilan nazariyasi va tarbiyadagi qonun-qoidalari bevosita falsafa fanining ta'sirida amalga oshiriladi. Abu Nasr Forobiy «Talxisu navomisi Aflotun» (Aflotun qonunlarining mohiyati) asarida inson kamolotining falsafa fanining ta'sirida rivojlanishini shunday
+  NEW L2713: Pedagogik fanlarning boshqa fanlar bilan aloqasi. Pedagogika fani inson tarbiyasi bilan shugʻullanganligi sababli, unga hamma fanlar koʻmaklashishi tabiiydir. Inson tarbiyasining qaysi sohasini olib koʻrsangiz, u qaysidir fan bilan aloqadorlikda amalga oshiriladi, oʻsha fanning qonun-qoidalariga suyanadi. Pedagogikaning metodologik asosi bilan nazariyasi va tarbiyadagi qonun-qoidalari bevosita falsafa fanining ta'sirida amalga oshiriladi. Abu Nasr Forobiy «Talxisu navomisi Aflotun» (Aflotun qonunlarining mohiyati) asarida inson kamolotining falsafa fanining ta'sirida rivojlanishini shunday koʻrsatgan edi: «Yaxshi fazilatga ega boʻlgan shahar aholisi eng baxtiyor odam boʻlishi, qonunlarga ixtiyoriy boʻysunishini ta'minlash uchun qonunlarni takomillashtirish, ulardagi qoidalarni mustahkamlash zarurdir». Pedagogika psixologiya, mantiq, huquq va tibbiyot fanlaridagi qonun-qoidalarga bevosita bogʻlanadi. Pedagogika fanidan bolalarni davrlarga boʻlish tizimini asoslashda anatomiya, fiziologiya, maktab gigiyenasi fanlarining ham oʻrni katta. Pedagogika ilmiy-tadqiqot metodlarini takomillashtirishda matematika, fizika, informatika fanlari bilan bogʻlanadi.
+~ OLD L2752: 
+  NEW L2714: 
+~ OLD L2753: koʻrsatgan edi: «Yaxshi fazilatga ega boʻlgan shahar aholisi eng baxtiyor odam boʻlishi, qonunlarga ixtiyoriy boʻysunishini ta'minlash uchun qonunlarni takomillashtirish, ulardagi qoidalarni mustahkamlash zarurdir». Pedagogika psixologiya, mantiq, huquq va tibbiyot fanlaridagi qonun-qoidalarga bevosita bogʻlanadi. Pedagogika fanidan bolalarni davrlarga boʻlish tizimini asoslashda anatomiya, fiziologiya, maktab gigiyenasi fanlarining ham oʻrni katta. Pedagogika ilmiy-tadqiqot metodlarini takomillashtirishda matematika, fizika, informatika fanlari bilan bogʻlanadi.
+  NEW L2715: 
+~ OLD L2946:   - A) Psixologiya
+  NEW L2906: - A) Psixologiya
+~ OLD L2950:   - A) Kuzatish usuli, suhbat usuli
+  NEW L2910: - A) Kuzatish usuli, suhbat usuli
+~ OLD L2951:   - B) Hikoya usuli, suhbat usuli, ma'ruza
+  NEW L2911: - B) Hikoya usuli, suhbat usuli, ma'ruza
+~ OLD L2952:   - D) Induktiv usuli, deduktiv usuli
+  NEW L2912: - D) Induktiv usuli, deduktiv usuli
+~ OLD L2953:   - E) Illustrativ uslubi, demonstrativ uslub
+  NEW L2913: - E) Illustrativ uslubi, demonstrativ uslub
+~ OLD L2955:   - A) Bolani oʻqitaman
+  NEW L2915: - A) Bolani oʻqitaman
+~ OLD L2956:   - B) Bolani yetaklayman
+  NEW L2916: - B) Bolani yetaklayman
+~ OLD L2957:   - D) Bolani tarbiyalayman
+  NEW L2917: - D) Bolani tarbiyalayman
+~ OLD L2958:   - E) Bolani tarbiyalayman va oʻqitaman
+  NEW L2918: - E) Bolani tarbiyalayman va oʻqitaman
+~ OLD L2960:   - A) Umumiy pedagogika, ijtimoiy pedagogika, kasb ta'lim
+  NEW L2920: - A) Umumiy pedagogika, ijtimoiy pedagogika, kasb ta'lim
+~ OLD L2961:   - B) Maktabgacha ta'lim pedagogikasi metodikasi, pedagogika tarixi, ta'limni boshqarish va boshqalar
+  NEW L2921: - B) Maktabgacha ta'lim pedagogikasi metodikasi, pedagogika tarixi, ta'limni boshqarish va boshqalar
+~ OLD L2962:   - D) Umumiy pedagogika, maktabgacha ta'lim pedagogikasi, korreksion (maxsus) pedagogika, surdopedagogika, tiflopedagogika, oligofrenopedagogikasi va logopediya
+  NEW L2922: - D) Umumiy pedagogika, maktabgacha ta'lim pedagogikasi, korreksion (maxsus) pedagogika, surdopedagogika, tiflopedagogika, oligofrenopedagogikasi va logopediya
+~ OLD L2963:   - E) Pedagogik mahorat, ijtimoiy pedagogika, pedagogika tarixi
+  NEW L2923: - E) Pedagogik mahorat, ijtimoiy pedagogika, pedagogika tarixi
+~ OLD L2967: | nimadan iborat? |                       |        |                 |
+  NEW L2927: | nimadan iborat? | | | |
+~ OLD L2981:   - A) Tarbiya
+  NEW L2941: - A) Tarbiya
+~ OLD L2996:   - A) Siyosiy B) Huquqiy D) Ijtimoiy E) Didaktik
+  NEW L2956: - A) Siyosiy B) Huquqiy D) Ijtimoiy E) Didaktik
+~ OLD L2998:   - A) Shakuriy B) Hamza D) Avloniy E) Ayniy
+  NEW L2958: - A) Shakuriy B) Hamza D) Avloniy E) Ayniy
+~ OLD L3000:   - A) Aflotun B) Sugʻrot D) Arastu E) Demokrit
+  NEW L2960: - A) Aflotun B) Sugʻrot D) Arastu E) Demokrit
+~ OLD L3011: | A) 10 ta       | B) 11 ta | D)     | 12 ta          | E) 13 ta  |         |
+  NEW L2971: | A) 10 ta | B) 11 ta | D) | 12 ta | E) 13 ta | |
+~ OLD L3012: | 14. Pedagogika | qanday fan | ?      |                |           |         |
+  NEW L2972: | 14. Pedagogika | qanday fan | ? | | | |
+~ OLD L3013: | A) Shaxs haqida | gi fan   | B)     | O'quvchilar haq | idagi fan |         |
+  NEW L2973: | A) Shaxs haqida | gi fan | B) | O'quvchilar haq | idagi fan | |
+~ OLD L3014: | D) Oʻqitish haq | idagi fan | E)     | Tarbiya        | haqidagi  | fan     |
+  NEW L2974: | D) Oʻqitish haq | idagi fan | E) | Tarbiya | haqidagi | fan |
+~ OLD L3072: Tayanch ibora va atamalar: shaxs tushunchasi, individ, inson, ruh, aql, bosh miya, rivojlanish, salomatlik, ta'lim-tarbiya, shaxsning rivojlanishi, shaxsni rivojlantiruvchi omillar, ta'lim-tarbiya, biologik,
+  NEW L3032: Tayanch ibora va atamalar: shaxs tushunchasi, individ, inson, ruh, aql, bosh miya, rivojlanish, salomatlik, ta'lim-tarbiya, shaxsning rivojlanishi, shaxsni rivojlantiruvchi omillar, ta'lim-tarbiya, biologik, ijtimoiy omillar, irsiyat, muhit, oila muhiti, ijtimoiy muhit, mahalla, maktab, tarbiya, shaxsning kamol topishida tarbiya va faoliyatning bogʻliqligi, goʻdaklik davri, yangi davr, maktabgacha tarbiya yoshi, kichik maktab yoshi, oʻsmirlik davri, oʻspirinlik davri, jismoniy va ruhiy kamolot, barkamol shaxs.
+~ OLD L3073: 
+  NEW L3033: 
+~ OLD L3074: ijtimoiy omillar, irsiyat, muhit, oila muhiti, ijtimoiy muhit, mahalla, maktab, tarbiya, shaxsning kamol topishida tarbiya va faoliyatning bogʻliqligi, goʻdaklik davri, yangi davr, maktabgacha tarbiya yoshi, kichik maktab yoshi, oʻsmirlik davri, oʻspirinlik davri, jismoniy va ruhiy kamolot, barkamol shaxs.
+  NEW L3034: 
+~ OLD L3381:   - A) Tugʻilgandan to bir yoshgacha boʻlgan bolalik davri
+  NEW L3335: - A) Tugʻilgandan to bir yoshgacha boʻlgan bolalik davri
+~ OLD L3382:   - B) I yoshdan 3 yoshgacha boʻlgan davr va maktabgacha tarbiya yoshi davri
+  NEW L3336: - B) I yoshdan 3 yoshgacha boʻlgan davr va maktabgacha tarbiya yoshi davri
+~ OLD L3383:   - D) Kichik maktab, oʻsmirlik va oʻspirinlik davri
+  NEW L3337: - D) Kichik maktab, oʻsmirlik va oʻspirinlik davri
+~ OLD L3384:   - E) Yuqoridagilarning hammasi
+  NEW L3338: - E) Yuqoridagilarning hammasi
+~ OLD L3386:   - A) Jamoatni rivojlantirishga ta'sir etuvchi omillar
+  NEW L3340: - A) Jamoatni rivojlantirishga ta'sir etuvchi omillar
+~ OLD L3387:   - B) Shaxsni shakllantirishga ta'sir etuvchi omillar
+  NEW L3341: - B) Shaxsni shakllantirishga ta'sir etuvchi omillar
+~ OLD L3388:   - D) Shaxsni rivojlantirishga ta'sir etuvchi omillar
+  NEW L3342: - D) Shaxsni rivojlantirishga ta'sir etuvchi omillar
+~ OLD L3389:   - E) Bilim, koʻnikma va malakalarni shakllantiruvchi omillar
+  NEW L3343: - E) Bilim, koʻnikma va malakalarni shakllantiruvchi omillar
+~ OLD L3540:   - A) Oʻqish faoliyati
+  NEW L3492: - A) Oʻqish faoliyati
+~ OLD L3545:   - A) Aqliy, jismoniy, axloqiy, mehnat, nafosat, ekologik, estetik, iqtisodiy tarbiya turlari
+  NEW L3497: - A) Aqliy, jismoniy, axloqiy, mehnat, nafosat, ekologik, estetik, iqtisodiy tarbiya turlari
+~ OLD L3546:   - B) Matematik tarbiya, ijtimoiy tarbiya, jamoatchilik tarbiyasi
+  NEW L3498: - B) Matematik tarbiya, ijtimoiy tarbiya, jamoatchilik tarbiyasi
+~ OLD L3547:   - D) Oila tarbiyasi, axloqiy tarbiya, estetik tarbiya va boshqalar
+  NEW L3499: - D) Oila tarbiyasi, axloqiy tarbiya, estetik tarbiya va boshqalar
+~ OLD L3548:   - E) Barcha javoblar toʻgʻri
+  NEW L3500: - E) Barcha javoblar toʻgʻri
+~ OLD L3550:   - A) Ijtimoiy ongni shakllantiruvchi, odatlantiruvchi
+  NEW L3502: - A) Ijtimoiy ongni shakllantiruvchi, odatlantiruvchi
+~ OLD L3551:   - B) Hikoya, ma'ruza, suhbat
+  NEW L3503: - B) Hikoya, ma'ruza, suhbat
+~ OLD L3552:   - D) Pedagogik talab, mashqlantirish, ragʻbatlantiruvchi
+  NEW L3504: - D) Pedagogik talab, mashqlantirish, ragʻbatlantiruvchi
+~ OLD L3553:   - E) Hamma javoblar toʻgʻri
+  NEW L3505: - E) Hamma javoblar toʻgʻri
+~ OLD L3555:   - A) Geradotning «Tarix» kitobi
+  NEW L3507: - A) Geradotning «Tarix» kitobi
+~ OLD L3556:   - B) «Avesto» kitobi
+  NEW L3508: - B) «Avesto» kitobi
+~ OLD L3557:   - D) Esxilning «Forslar» kitobi
+  NEW L3509: - D) Esxilning «Forslar» kitobi
+~ OLD L3558:   - E) Xalq ogʻzaki ijodining qadimgi namunalari
+  NEW L3510: - E) Xalq ogʻzaki ijodining qadimgi namunalari
+~ OLD L3559:   - 9. Tarbiya ijtimoiy hodisa. Bunga asos nimada?
+  NEW L3511: - 9. Tarbiya ijtimoiy hodisa. Bunga asos nimada?
+~ OLD L3560:     - A) Maktabda tarbiya beriladi
+  NEW L3512: - A) Maktabda tarbiya beriladi
+~ OLD L3561:     - B) Inson oʻz-oʻzini tarbiyalaydi
+  NEW L3513: - B) Inson oʻz-oʻzini tarbiyalaydi
+~ OLD L3562:     - D) Oiladagi tarbiya
+  NEW L3514: - D) Oiladagi tarbiya
+~ OLD L3563:     - E) Inson umrining oxirigacha tarbiyalanadi va unga turli xil tashqi ta'sirlar boʻladi
+  NEW L3515: - E) Inson umrining oxirigacha tarbiyalanadi va unga turli xil tashqi ta'sirlar boʻladi
+~ OLD L3565:   - A) Tashqi ishlar jarayoni
+  NEW L3517: - A) Tashqi ishlar jarayoni
+~ OLD L3566:   - B) Tarbiya jarayoni
+  NEW L3518: - B) Tarbiya jarayoni
+~ OLD L3567:   - D) Ta'lim maqsadlarini amalga oshirish jarayoni
+  NEW L3519: - D) Ta'lim maqsadlarini amalga oshirish jarayoni
+~ OLD L3568:   - E) Tarbiyaviy tadbirlar
+  NEW L3520: - E) Tarbiyaviy tadbirlar
+~ OLD L3578:   - 3. Tarbiya jarayonining qonuniyatlari, qoidalari va tamoyillari.
+  NEW L3530: - 3. Tarbiya jarayonining qonuniyatlari, qoidalari va tamoyillari.
+~ OLD L3587:   - tarbiya jarayoni tizimi va uning qonuniyatlarini oʻrganish;
+  NEW L3539: - tarbiya jarayoni tizimi va uning qonuniyatlarini oʻrganish;
+~ OLD L3588:   - tarbiya tamoyillari va tasnifini ochib berish;
+  NEW L3540: - tarbiya tamoyillari va tasnifini ochib berish;
+~ OLD L3591: Tayanch ibora va atamalar: tarbiya tushunchasi, tarbiyaning tasnifi, tarbiya usullari, tarbiya maqsadi, vazifalari, tarbiyalanganlik, komil inson, tarbiya metodlari, metod tushunchasi, tarbiyaning maqsadi, vazifalari, tarbiyalanganlik, komil inson, kadr, mutaxassis, zamonaviy tarbiya mazmuni, tarbiya maqsadining aniqligi, bolalar va kattalarning birgalikdagi faoliyati, oʻz-oʻzini anglash, tarbiyaning
+  NEW L3543: Tayanch ibora va atamalar: tarbiya tushunchasi, tarbiyaning tasnifi, tarbiya usullari, tarbiya maqsadi, vazifalari, tarbiyalanganlik, komil inson, tarbiya metodlari, metod tushunchasi, tarbiyaning maqsadi, vazifalari, tarbiyalanganlik, komil inson, kadr, mutaxassis, zamonaviy tarbiya mazmuni, tarbiya maqsadining aniqligi, bolalar va kattalarning birgalikdagi faoliyati, oʻz-oʻzini anglash, tarbiyaning yoʻnaltiruvchanligi, ixtiyoriylik, tarbiya qonuniyatlari, tarbiya qoidalari, obyektiv va subyektiv omillar, demokratik tamoyil, faoliyat va munosabat birligi, ehtiyoj, ijtimoiy munosabat, faoliyat.
+~ OLD L3592: 
+  NEW L3544: 
+~ OLD L3593: yoʻnaltiruvchanligi, ixtiyoriylik, tarbiya qonuniyatlari, tarbiya qoidalari, obyektiv va subyektiv omillar, demokratik tamoyil, faoliyat va munosabat birligi, ehtiyoj, ijtimoiy munosabat, faoliyat.
+  NEW L3545: 
+~ OLD L3636:   - j) insonni oliy qadriyat sifatida qadrlash, uning sha'ni, or-nomusi, qadr-qimmati, huquq va burchlarini himoya qilishga oʻrgatish va boshqalar.
+  NEW L3584: - j) insonni oliy qadriyat sifatida qadrlash, uning sha'ni, or-nomusi, qadr-qimmati, huquq va burchlarini himoya qilishga oʻrgatish va boshqalar.
+~ OLD L3777:   - A) Yaxlit tizimlik talablari, uzoq muddatli, koʻp qirrali jarayon
+  NEW L3719: - A) Yaxlit tizimlik talablari, uzoq muddatli, koʻp qirrali jarayon
+~ OLD L3778:   - B) Ikki tomonlama aloqa, qisqa muddatli jarayon
+  NEW L3720: - B) Ikki tomonlama aloqa, qisqa muddatli jarayon
+~ OLD L3779:   - D) Faoliyat jarayoni
+  NEW L3721: - D) Faoliyat jarayoni
+~ OLD L3780:   - E) Toʻgʻri javob yoʻq
+  NEW L3722: - E) Toʻgʻri javob yoʻq
+~ OLD L3782:   - A) 5 ta
+  NEW L3724: - A) 5 ta
+~ OLD L3787:   - A) Aqliy, axloqiy, jinsiy
+  NEW L3729: - A) Aqliy, axloqiy, jinsiy
+~ OLD L3788:   - B) Jismoniy, estetik
+  NEW L3730: - B) Jismoniy, estetik
+~ OLD L3789:   - D) Mehnat, huquqiy, iqtisodiy va boshqalar
+  NEW L3731: - D) Mehnat, huquqiy, iqtisodiy va boshqalar
+~ OLD L3790:   - E) Yuqoridagilarning hammasi
+  NEW L3732: - E) Yuqoridagilarning hammasi
+~ OLD L3791:   - 4. Tarbiya qonuniyatlari qaysi qatorda toʻgʻri koʻrsatilgan?
+  NEW L3733: - 4. Tarbiya qonuniyatlari qaysi qatorda toʻgʻri koʻrsatilgan?
+~ OLD L3792:     - A) Aniq maqsadga yoʻnaltirilgan jarayon, koʻp qirrali jarayon, uzoq muddatli jarayon, uzluksiz jarayon, yaxlit tizimli jarayon, ikki tomonlama jarayon.
+  NEW L3734: - A) Aniq maqsadga yoʻnaltirilgan jarayon, koʻp qirrali jarayon, uzoq muddatli jarayon, uzluksiz jarayon, yaxlit tizimli jarayon, ikki tomonlama jarayon.
+~ OLD L3793:     - B) Texnologik jarayon, dialektik jarayon, dinamik jarayon
+  NEW L3735: - B) Texnologik jarayon, dialektik jarayon, dinamik jarayon
+~ OLD L3794:     - D) Ijtimoiy munosabatlar jarayoni, uzluksiz jarayon
+  NEW L3736: - D) Ijtimoiy munosabatlar jarayoni, uzluksiz jarayon
+~ OLD L3795:     - E) Barcha javoblar toʻgʻri
+  NEW L3737: - E) Barcha javoblar toʻgʻri
+~ OLD L3921:   - 3. Istiqbol uchun kurashning borishini aniq tashkil etish;
+  NEW L3857: - 3. Istiqbol uchun kurashning borishini aniq tashkil etish;
+~ OLD L3938:   - 3. Qoʻyilayotgan talablar aniq boʻlishi kerak;
+  NEW L3874: - 3. Qoʻyilayotgan talablar aniq boʻlishi kerak;
+~ OLD L3962: An'analarni yuzaga kelishida talaba-yoshlarning unga nisbatan munosabati katta ahamiyatga ega. Shaxs va jamoa o'rtasidagi munosabatlarning rivojlanishi borasida quyidagi andozaning yaratilishi ta'minlanadi (6.3.1-shakl).![](_page_126_Figure_0.jpeg)
+  NEW L3898: An'analarni yuzaga kelishida talaba-yoshlarning unga nisbatan munosabati katta ahamiyatga ega. Shaxs va jamoa o'rtasidagi munosabatlarning rivojlanishi borasida quyidagi andozaning yaratilishi ta'minlanadi (6.3.1-shakl).6.3.1-shakl. Shaxs va jamoa oʻrtasidagi munosabatlar.
+~ OLD L3963: 
+  NEW L3899: 
+~ OLD L3964: 6.3.1-shakl. Shaxs va jamoa oʻrtasidagi munosabatlar.
+  NEW L3900: 
+~ OLD L3995:   - A) Kundalik faoliyat B) Qonunda belgilangan bayramlar
+  NEW L3929: - A) Kundalik faoliyat B) Qonunda belgilangan bayramlar
+~ OLD L3996:   - D) Qadimiy bayramlar E) A va B javoblar toʻgʻri
+  NEW L3930: - D) Qadimiy bayramlar E) A va B javoblar toʻgʻri
+~ OLD L3998:   - A) Omma, yigʻilma
+  NEW L3932: - A) Omma, yigʻilma
+~ OLD L4003:   - A) Makarenko
+  NEW L3937: - A) Makarenko
+~ OLD L4017:   - 2. Tarbiyada ibrat-namuna koʻrsatishning tutgan oʻrni.
+  NEW L3951: - 2. Tarbiyada ibrat-namuna koʻrsatishning tutgan oʻrni.
+~ OLD L4018:   - 3. Tarbiyada ragʻbatlantirish va jazolash metodlari.
+  NEW L3952: - 3. Tarbiyada ragʻbatlantirish va jazolash metodlari.
+~ OLD L4070: Uchinchi guruh metodlariga shunday metodlar kiradiki, bular-
+  NEW L4000: Uchinchi guruh metodlariga shunday metodlar kiradiki, bularda tarbiyalanuvchilardagi ijobiy xulq-atvorni ragʻbatlantirish, salbiy xislatlarni tuzatish yoki oldini olish, ularning his-tuygʻulari va maqsadlariga bevosita ta'sir koʻrsatishda foydalaniladi. Ushbu guruhga ragʻbatlantirish va jazo berish kabi metodlar kiradi.
+~ OLD L4071: 
+  NEW L4001: 
+~ OLD L4072: da tarbiyalanuvchilardagi ijobiy xulq-atvorni ragʻbatlantirish, salbiy xislatlarni tuzatish yoki oldini olish, ularning his-tuygʻulari va maqsadlariga bevosita ta'sir koʻrsatishda foydalaniladi. Ushbu guruhga ragʻbatlantirish va jazo berish kabi metodlar kiradi.
+  NEW L4002: 
+~ OLD L4152:   - A) 5 ta B) 8 ta
+  NEW L4080: - A) 5 ta B) 8 ta
+~ OLD L4153:   - D) 9 ta E) 7 ta
+  NEW L4081: - D) 9 ta E) 7 ta
+~ OLD L4154:   - 8. Tarbiya metodlari qaysi qatorda toʻgʻri berilgan?
+  NEW L4082: - 8. Tarbiya metodlari qaysi qatorda toʻgʻri berilgan?
+~ OLD L4155:     - A) Ragʻbatlantirish va jazo
+  NEW L4083: - A) Ragʻbatlantirish va jazo
+~ OLD L4156:     - B) Ogohlantirish, tanbeh berish, uyaltirish,
+  NEW L4084: - B) Ogohlantirish, tanbeh berish, uyaltirish,
+~ OLD L4157:     - D) Soʻz orqali ifodalash, koʻrgazmalilik, amaliy namuna, ragʻbatlantirish va jazo
+  NEW L4085: - D) Soʻz orqali ifodalash, koʻrgazmalilik, amaliy namuna, ragʻbatlantirish va jazo
+~ OLD L4158:     - E) Oʻrgatish, ogohlantirish, oʻqitish
+  NEW L4086: - E) Oʻrgatish, ogohlantirish, oʻqitish
+~ OLD L4183:   - 2. Ularning mazmun-mohiyatini ochib berish.
+  NEW L4111: - 2. Ularning mazmun-mohiyatini ochib berish.
+~ OLD L4303:   - barkamol avlod tarbiyasining ma'naviy-ma'rifiy ildizlari;
+  NEW L4231: - barkamol avlod tarbiyasining ma'naviy-ma'rifiy ildizlari;
+~ OLD L4304:   - ta'lim-tarbiyani axborotlashtirishning yangi texnologiyalari;
+  NEW L4232: - ta'lim-tarbiyani axborotlashtirishning yangi texnologiyalari;
+~ OLD L4305:   - oʻquv rejalari va dasturlari;
+  NEW L4233: - oʻquv rejalari va dasturlari;
+~ OLD L4306:   - DTS;
+  NEW L4234: - DTS;
+~ OLD L4320:   - ma'lumotlarni axborotga aylantirish mezoni ishlab chiqildi;
+  NEW L4248: - ma'lumotlarni axborotga aylantirish mezoni ishlab chiqildi;
+~ OLD L4380: - oʻquv yurti bilan oila, mahalla va boshqa nufuzli tashkilotlar
+  NEW L4308: - oʻquv yurti bilan oila, mahalla va boshqa nufuzli tashkilotlar oʻrtasida MGʻning jamiyat taraqqiyotidagi oʻrni va nufuzi borasida anjumanlar uyushtirish;
+~ OLD L4381: 
+  NEW L4309: 
+~ OLD L4382: oʻrtasida MGʻning jamiyat taraqqiyotidagi oʻrni va nufuzi borasida anjumanlar uyushtirish;
+  NEW L4310: 
+~ OLD L4487:   - A) Oʻz vataniga halol xizmat qiluvchi kishi
+  NEW L4413: - A) Oʻz vataniga halol xizmat qiluvchi kishi
+~ OLD L4488:   - B) Oʻz xalqining ideallari uchun kurashuvchi kishi
+  NEW L4414: - B) Oʻz xalqining ideallari uchun kurashuvchi kishi
+~ OLD L4489:   - D) Ozod shaxs, erkin fikr yurituvchi kishi
+  NEW L4415: - D) Ozod shaxs, erkin fikr yurituvchi kishi
+~ OLD L4490:   - E) Barcha javoblar toʻgʻri
+  NEW L4416: - E) Barcha javoblar toʻgʻri
+~ OLD L4492:   - A) Ijtimoiy guruh, ijtimoiy qatlam gʻoyasi
+  NEW L4418: - A) Ijtimoiy guruh, ijtimoiy qatlam gʻoyasi
+~ OLD L4493:   - B) Maqsad-muddao, manfaatlar yigʻindisi
+  NEW L4419: - B) Maqsad-muddao, manfaatlar yigʻindisi
+~ OLD L4494:   - D) Manfaatlar yigʻindisi
+  NEW L4420: - D) Manfaatlar yigʻindisi
+~ OLD L4495:   - E) Ijtimoiy guruh, qatlam, davlat, xalq va jamiyatning ehtiyojlari, maqsad-muddaolari, maqsadlari, orzularini amalga oshirish tamoyillarini oʻzida mujassam etadigan gʻoyalar tizimi.
+  NEW L4421: - E) Ijtimoiy guruh, qatlam, davlat, xalq va jamiyatning ehtiyojlari, maqsad-muddaolari, maqsadlari, orzularini amalga oshirish tamoyillarini oʻzida mujassam etadigan gʻoyalar tizimi.
+~ OLD L4497:   - A) Vatan ravnaqida, millatlararo totuvlikda
+  NEW L4423: - A) Vatan ravnaqida, millatlararo totuvlikda
+~ OLD L4498:   - B) Yurt tinchligida, xalq farovonligida
+  NEW L4424: - B) Yurt tinchligida, xalq farovonligida
+~ OLD L4499:   - D) Komil inson tarbiyasida
+  NEW L4425: - D) Komil inson tarbiyasida
+~ OLD L4500:   - E) Barcha javoblarda milliy mafkuraning asosiy gʻoyasi toʻgʻri koʻrsatilgan
+  NEW L4426: - E) Barcha javoblarda milliy mafkuraning asosiy gʻoyasi toʻgʻri koʻrsatilgan
+~ OLD L4502:   - A) Konferensiya, seminar darslari
+  NEW L4428: - A) Konferensiya, seminar darslari
+~ OLD L4503:   - B) Badiiy oʻqish, kasbga bogʻlab bahs-munozara darslarida, integratsiyada, konferensiya, seminar darslarida
+  NEW L4429: - B) Badiiy oʻqish, kasbga bogʻlab bahs-munozara darslarida, integratsiyada, konferensiya, seminar darslarida
+~ OLD L4504:   - D) Ilmiy ommabop adabiyotlarini oʻrganishda
+  NEW L4430: - D) Ilmiy ommabop adabiyotlarini oʻrganishda
+~ OLD L4505:   - E) Axborot darslarida
+  NEW L4431: - E) Axborot darslarida
+~ OLD L4516:   - 2. Talabalarning dunyoqarashini yuksaltirish.
+  NEW L4442: - 2. Talabalarning dunyoqarashini yuksaltirish.
+~ OLD L4517:   - 3. Aqliy tarbiyaning vazifalari va mazmuni.
+  NEW L4443: - 3. Aqliy tarbiyaning vazifalari va mazmuni.
+~ OLD L4518:   - 4. Aqliy tarbiyani amalga oshirish yoʻllari va shakllari.
+  NEW L4444: - 4. Aqliy tarbiyani amalga oshirish yoʻllari va shakllari.
+~ OLD L4525:   - aqliy tarbiyani amalga oshirish yoʻllari va shakllarini yoritish;
+  NEW L4451: - aqliy tarbiyani amalga oshirish yoʻllari va shakllarini yoritish;
+~ OLD L4567:   - multimediali informatsion texnologiyalar.
+  NEW L4489: - multimediali informatsion texnologiyalar.
+~ OLD L4750:   - A) Axloqiy tarbiya
+  NEW L4670: - A) Axloqiy tarbiya
+~ OLD L4776:   - A) Faqat insonga
+  NEW L4696: - A) Faqat insonga
+~ OLD L4784:   - A) Ilm-fan, texnika, texnologiyadan tushuncha berish
+  NEW L4704: - A) Ilm-fan, texnika, texnologiyadan tushuncha berish
+~ OLD L4785:   - B) Yangiliklardan bilim berish
+  NEW L4705: - B) Yangiliklardan bilim berish
+~ OLD L4786:   - D) Ijtimoiy-tabiiy fanlardan bilimlar berish
+  NEW L4706: - D) Ijtimoiy-tabiiy fanlardan bilimlar berish
+~ OLD L4787:   - E) Barcha javoblar toʻgʻri
+  NEW L4707: - E) Barcha javoblar toʻgʻri
+~ OLD L4789:   - A) Kishilarning o'z idroki, qalbi va fikri asosida dunyoviy, hayotiy haqiqatlarni anglashi va ularga amal qilishidir
+  NEW L4709: - A) Kishilarning o'z idroki, qalbi va fikri asosida dunyoviy, hayotiy haqiqatlarni anglashi va ularga amal qilishidir
+~ OLD L4790:   - B) Ma'naviy-insoniy nuqtai nazar
+  NEW L4710: - B) Ma'naviy-insoniy nuqtai nazar
+~ OLD L4791:   - D) Qalb koʻzi
+  NEW L4711: - D) Qalb koʻzi
+~ OLD L4792:   - E) Dunyoni anglash
+  NEW L4712: - E) Dunyoni anglash
+~ OLD L4794:   - A) Kishi o'z tafakkurini mustaqil ishlata olishi, aqli rasolik, mustaqil fikrlilik
+  NEW L4714: - A) Kishi o'z tafakkurini mustaqil ishlata olishi, aqli rasolik, mustaqil fikrlilik
+~ OLD L4795:   - B) Aqli rasolik
+  NEW L4715: - B) Aqli rasolik
+~ OLD L4796:   - D) Hurfikrlilik
+  NEW L4716: - D) Hurfikrlilik
+~ OLD L4797:   - E) Komillik
+  NEW L4717: - E) Komillik
+~ OLD L4813:   - 7. Ekologik tarbiya yoʻnalishlari.
+  NEW L4733: - 7. Ekologik tarbiya yoʻnalishlari.
+~ OLD L4822:   - Yoshlarda bozor iqtisodiyoti sharoitida tejamkorlikni koʻrsatish;
+  NEW L4742: - Yoshlarda bozor iqtisodiyoti sharoitida tejamkorlikni koʻrsatish;
+~ OLD L4847:   - Tejamkorlik, ishbilarmonlikka muhabbatni uygʻotish;
+  NEW L4767: - Tejamkorlik, ishbilarmonlikka muhabbatni uygʻotish;
+~ OLD L4849:   - Tejamkorlik va boylikni ijtimoiy burch sifatida qarash;
+  NEW L4769: - Tejamkorlik va boylikni ijtimoiy burch sifatida qarash;
+~ OLD L4852:   - Iqtisodiyotni ilmiy asosda tashkil etish;
+  NEW L4772: - Iqtisodiyotni ilmiy asosda tashkil etish;
+~ OLD L4853:   - Mehnat samaraligidan faxrlanish.
+  NEW L4773: - Mehnat samaraligidan faxrlanish.
+~ OLD L4909: Oʻzbekiston Respublikasi Konstitutsiyasining 18-moddasida yer usti va yer osti boyliklarini, suv manbalarini, oʻsimlik va hayvonot dunyosini saqlash, qoʻriqlash hamda bu moddiy boyliklardan mamlakatimiz taraqqiyotini oʻylagan holda oqilona foydalanish, ob-havoning toza va musaffo boʻlishiga doimo harakat qilish, tabiiy (yer usti va osti) boyliklarni uzluksiz yuksaltirib borishni ta'minlash, atrofimizdagi olamni yaxshilash uchun doimo chora-tadbirlar koʻrib borishimiz ta'kidlangan. Bundan tashqari Oʻzbekiston Respublikasining 1992-yil 9-dekabrda qabul qilingan «Tabiatni muhofaza qilish
+  NEW L4829: Oʻzbekiston Respublikasi Konstitutsiyasining 18-moddasida yer usti va yer osti boyliklarini, suv manbalarini, oʻsimlik va hayvonot dunyosini saqlash, qoʻriqlash hamda bu moddiy boyliklardan mamlakatimiz taraqqiyotini oʻylagan holda oqilona foydalanish, ob-havoning toza va musaffo boʻlishiga doimo harakat qilish, tabiiy (yer usti va osti) boyliklarni uzluksiz yuksaltirib borishni ta'minlash, atrofimizdagi olamni yaxshilash uchun doimo chora-tadbirlar koʻrib borishimiz ta'kidlangan. Bundan tashqari Oʻzbekiston Respublikasining 1992-yil 9-dekabrda qabul qilingan «Tabiatni muhofaza qilish toʻgʻrisida»gi Qonuni, Oʻzbekiston Respublikasi Prezidentining 1993-yil 23-apreldagi «Sogʻlom avlod uchun» Xalqaro nodavlat xayriya jamgʻarmasini tashkil etish toʻgʻrisida»gi Farmoni, oʻsha yili «Sogʻlom avlod uchun» ordenining ta'sis etilishi, shu nomda Davlat dasturi, «Ekologik ta'lim-tarbiya konsepsiyasi»ning ishlab chiqilishi, «Ekosan» jamgʻarmasining tuzilishi mamlakatda ekologik muammolarni bartaraf etishga davlatimiz hukumatining gʻamxoʻrligidan dalolatdir.
+~ OLD L4910: 
+  NEW L4830: 
+~ OLD L4911: toʻgʻrisida»gi Qonuni, Oʻzbekiston Respublikasi Prezidentining 1993-yil 23-apreldagi «Sogʻlom avlod uchun» Xalqaro nodavlat xayriya jamgʻarmasini tashkil etish toʻgʻrisida»gi Farmoni, oʻsha yili «Sogʻlom avlod uchun» ordenining ta'sis etilishi, shu nomda Davlat dasturi, «Ekologik ta'lim-tarbiya konsepsiyasi»ning ishlab chiqilishi, «Ekosan» jamgʻarmasining tuzilishi mamlakatda ekologik muammolarni bartaraf etishga davlatimiz hukumatining gʻamxoʻrligidan dalolatdir.
+  NEW L4831: 
+~ OLD L4937: Demak, bundan ekologik ta'lim-tarbiyaning mazmun-mohiyatini quyidagicha ifodalash mumkin, ya'ni umumiy ta'lim-tarbiyaning asosiy va tarkibiy qismlaridan biri boʻlib, uning yordamida talaba-yoshlarda atrof-muhit va uning muammolari yechimlariga nisbatan
+  NEW L4855: Demak, bundan ekologik ta'lim-tarbiyaning mazmun-mohiyatini quyidagicha ifodalash mumkin, ya'ni umumiy ta'lim-tarbiyaning asosiy va tarkibiy qismlaridan biri boʻlib, uning yordamida talaba-yoshlarda atrof-muhit va uning muammolari yechimlariga nisbatan ongli munosabatni shakllantirish hamda ularni kelajakda ekologik tarbiyani olib borishga oid bilim, koʻnikma va malakalar bilan qurollantirishdir.
+~ OLD L4938: 
+  NEW L4856: 
+~ OLD L4939: ongli munosabatni shakllantirish hamda ularni kelajakda ekologik tarbiyani olib borishga oid bilim, koʻnikma va malakalar bilan qurollantirishdir.
+  NEW L4857: 
+~ OLD L4989:   - 4. Ekologik dunyoqarashni yuksaltirish.
+  NEW L4905: - 4. Ekologik dunyoqarashni yuksaltirish.
+~ OLD L4990:   - 5. Ekologik madaniyatni shakllantirish.
+  NEW L4906: - 5. Ekologik madaniyatni shakllantirish.
+~ OLD L4991:   - 6. Ekologik savodxonlikni yuksaltirish.
+  NEW L4907: - 6. Ekologik savodxonlikni yuksaltirish.
+~ OLD L5030:   - A) Tevarak-atrofdagi tabiiy muhitga ehtiyotkorlik bilan munosabatda boʻlishga oʻrgatish, tabiatga, insonga, hayvonlarga muhabbatni tarbiyalash, tabiatni muhofaza qilish sohasidagi asosiy tushunchalarni bilish
+  NEW L4946: - A) Tevarak-atrofdagi tabiiy muhitga ehtiyotkorlik bilan munosabatda boʻlishga oʻrgatish, tabiatga, insonga, hayvonlarga muhabbatni tarbiyalash, tabiatni muhofaza qilish sohasidagi asosiy tushunchalarni bilish
+~ OLD L5031:   - B) Umuminsoniy madaniyat va milliy qadriyatlarga jalb qilish
+  NEW L4947: - B) Umuminsoniy madaniyat va milliy qadriyatlarga jalb qilish
+~ OLD L5032:   - D) Baxtli insonni tarbiyalash
+  NEW L4948: - D) Baxtli insonni tarbiyalash
+~ OLD L5033:   - E) Huquqiy davlat qonunlari va huquqlarini hurmat ruhida tarbiyalash, oʻz mamlakatining ramzlarini hurmatlash.
+  NEW L4949: - E) Huquqiy davlat qonunlari va huquqlarini hurmat ruhida tarbiyalash, oʻz mamlakatining ramzlarini hurmatlash.
+~ OLD L5035:   - A) Ekologik tarbiyaga
+  NEW L4951: - A) Ekologik tarbiyaga
+~ OLD L5036:   - B) Mehnat tarbiyasiga
+  NEW L4952: - B) Mehnat tarbiyasiga
+~ OLD L5037:   - D) Iqtisodiy tarbiyaga
+  NEW L4953: - D) Iqtisodiy tarbiyaga
+~ OLD L5038:   - E) Estetik tarbiyaga
+  NEW L4954: - E) Estetik tarbiyaga
+~ OLD L5040:   - A) Aqliy tarbiya
+  NEW L4956: - A) Aqliy tarbiya
+~ OLD L5046:   - A) Qutadgʻu bilig
+  NEW L4962: - A) Qutadgʻu bilig
+~ OLD L5095:   - davlat ramzlari va ularga nisbatan hurmat hissini shakllantirish;
+  NEW L5011: - davlat ramzlari va ularga nisbatan hurmat hissini shakllantirish;
+~ OLD L5128:    Oʻzbekiston Respublikasi har bir fuqarosining burchidir.
+  NEW L5044: Oʻzbekiston Respublikasi har bir fuqarosining burchidir.
+~ OLD L5200: Davlat bayrogʻi — bu davlat ramzlaridan biri boʻlib, uni boshqa mamlakatlardan farqlovchi belgidir. U mamlakat hududida ilgari mavjud boʻlgan gʻoyat qudratli saltanatlar bayrogʻiga xos boʻlgan eng yaxshi an'analarni davom
+  NEW L5116: Davlat bayrogʻi — bu davlat ramzlaridan biri boʻlib, uni boshqa mamlakatlardan farqlovchi belgidir. U mamlakat hududida ilgari mavjud boʻlgan gʻoyat qudratli saltanatlar bayrogʻiga xos boʻlgan eng yaxshi an'analarni davom ettirgan holda respublika tabiati xususiyatlarini, xalqining milliy va madaniy sohalaridagi oʻzligini aks ettiradi. Bayroq maxsus qonun bilan tasdiqlanadi va qayerda, qachon oʻrnatilib qoʻyilishi belgilanadi. Bayroqning koʻrinishi, rangi, undagi belgilarning chuqur ma'nosi bor.
+~ OLD L5201: 
+  NEW L5117: 
+~ OLD L5202: ![](_page_200_Picture_4.jpeg)
+  NEW L5118: 
+~ OLD L5203: 
+  NEW L5119: 
+~ OLD L5204: ettirgan holda respublika tabiati xususiyatlarini, xalqining milliy va madaniy sohalaridagi oʻzligini aks ettiradi. Bayroq maxsus qonun bilan tasdiqlanadi va qayerda, qachon oʻrnatilib qoʻyilishi belgilanadi. Bayroqning koʻrinishi, rangi, undagi belgilarning chuqur ma'nosi bor.
+  NEW L5120: 
+~ OLD L5361:   - 4. Ma'naviy-axloqiy tarbiya metodlari va vositalari.
+  NEW L5271: - 4. Ma'naviy-axloqiy tarbiya metodlari va vositalari.
+~ OLD L5362:   - 5. Axloqiy tarbiya berishning yoʻllari.
+  NEW L5272: - 5. Axloqiy tarbiya berishning yoʻllari.
+~ OLD L5364:   - 7. Mehnat tarbiyasining maqsadi va vazifalari.
+  NEW L5274: - 7. Mehnat tarbiyasining maqsadi va vazifalari.
+~ OLD L5365:   - 8. O'quvchilar mehnat faoliyatining turlari.
+  NEW L5275: - 8. O'quvchilar mehnat faoliyatining turlari.
+~ OLD L5375:   - Sharq mutafakkirlarining ma'naviy-axloqiy g'oyalari, hozir-
+  NEW L5285: - Sharq mutafakkirlarining ma'naviy-axloqiy g'oyalari, hozirgi kunda shaxsni ma'naviy-axloqiy jihatdan shakllantirishda ularning ahamiyatini ko'rsatish;
+~ OLD L5376: 
+  NEW L5286: 
+~ OLD L5377: gi kunda shaxsni ma'naviy-axloqiy jihatdan shakllantirishda ularning ahamiyatini ko'rsatish;
+  NEW L5287: 
+~ OLD L5505: 1. Rasmiy kasbiy oʻyinlar. Bunda ma'naviy-axloqiy tarbiyaga oid ma'lumotlar toʻplanadi va ayniqsa, buyuk allomalarning faoliyati hamda qarashlari, asarlari asosidagi axloq kategoriyalari va ularning
+  NEW L5407: 1. Rasmiy kasbiy oʻyinlar. Bunda ma'naviy-axloqiy tarbiyaga oid ma'lumotlar toʻplanadi va ayniqsa, buyuk allomalarning faoliyati hamda qarashlari, asarlari asosidagi axloq kategoriyalari va ularning mazmun-mohiyatini ochib berishga oid oʻyinlarni («Aql-zakovat», «Oltin toj», «Oʻyla, izla, top», «Yangi fikr», «Pedagog kim», «Tarbiyachilarmi yoki murabbiy» va shu kabi oʻyinlarni uyushtirish.
+~ OLD L5506: 
+  NEW L5408: 
+~ OLD L5507: mazmun-mohiyatini ochib berishga oid oʻyinlarni («Aql-zakovat», «Oltin toj», «Oʻyla, izla, top», «Yangi fikr», «Pedagog kim», «Tarbiyachilarmi yoki murabbiy» va shu kabi oʻyinlarni uyushtirish.
+  NEW L5409: 
+~ OLD L5527:   - turli manbaalarda axloq toʻgʻrisida olingan bilimlarni sinaydi;
+  NEW L5427: - turli manbaalarda axloq toʻgʻrisida olingan bilimlarni sinaydi;
+~ OLD L5528:   - shaxsning oʻzini axloqiy tarbiyalashga zamin yaratadi.
+  NEW L5428: - shaxsning oʻzini axloqiy tarbiyalashga zamin yaratadi.
+~ OLD L5645:   - 15. Mehnat taʼlimini tushuntirib bering.
+  NEW L5543: - 15. Mehnat taʼlimini tushuntirib bering.
+~ OLD L5646:   - 16. «Ijtimoiy mehnat tarbiyasi» deganda nimani tushunasiz?
+  NEW L5544: - 16. «Ijtimoiy mehnat tarbiyasi» deganda nimani tushunasiz?
+~ OLD L5647:   - 17. Oʻquvchilar mehnat faoliyatining turlarini aytib bering.
+  NEW L5545: - 17. Oʻquvchilar mehnat faoliyatining turlarini aytib bering.
+~ OLD L5669:   - A) Aqliy tarbiya
+  NEW L5567: - A) Aqliy tarbiya
+~ OLD L5670:   - B) Axloqiy tarbiya
+  NEW L5568: - B) Axloqiy tarbiya
+~ OLD L5671:   - D) Huquqiy tarbiya
+  NEW L5569: - D) Huquqiy tarbiya
+~ OLD L5672:   - E) Estetik tarbiya
+  NEW L5570: - E) Estetik tarbiya
+~ OLD L5681:   - A) Maishiy mehnat, oʻquv mehnat, oʻquv-ishlab chiqarish mehnati, ijtimoiy-foydali mehnat
+  NEW L5579: - A) Maishiy mehnat, oʻquv mehnat, oʻquv-ishlab chiqarish mehnati, ijtimoiy-foydali mehnat
+~ OLD L5682:   - B) Oʻquv-ishlab chiqarish mehnati, ijtimoiy-foydali mehnat
+  NEW L5580: - B) Oʻquv-ishlab chiqarish mehnati, ijtimoiy-foydali mehnat
+~ OLD L5683:   - D) Oʻquv amaliyoti, oʻquv-ishlab chiqarish
+  NEW L5581: - D) Oʻquv amaliyoti, oʻquv-ishlab chiqarish
+~ OLD L5684:   - E) Maishiy mehnat, oʻquv amaliyoti, ijtimoiy-foydali mehnat
+  NEW L5582: - E) Maishiy mehnat, oʻquv amaliyoti, ijtimoiy-foydali mehnat
+~ OLD L5709: Tayanch ibora va atamalar: estetik tarbiya, nafosat, estetik tarbiyaning mazmun-mohiyati, estetik tarbiya kategoriyalari, badiiy ijod, goʻzallik kategoriyasi, san'at asarlari, tasviriy san'at, musiqa, rasm,
+  NEW L5607: Tayanch ibora va atamalar: estetik tarbiya, nafosat, estetik tarbiyaning mazmun-mohiyati, estetik tarbiya kategoriyalari, badiiy ijod, goʻzallik kategoriyasi, san'at asarlari, tasviriy san'at, musiqa, rasm, jismoniy tarbiya, jismoniy tarbiyaning mohiyati, jismoniy tarbiyaning maqsadi, jismoniy madaniyat, "Umid nihollari", "Barkamol avlod", Sogʻlom avlod, badantarbiya, jismoniy mashqlar, "Universiada" sport musobaqalari, jismoniy tarbiya vositalari.
+~ OLD L5710: 
+  NEW L5608: 
+~ OLD L5711: jismoniy tarbiya, jismoniy tarbiyaning mohiyati, jismoniy tarbiyaning maqsadi, jismoniy madaniyat, "Umid nihollari", "Barkamol avlod", Sogʻlom avlod, badantarbiya, jismoniy mashqlar, "Universiada" sport musobaqalari, jismoniy tarbiya vositalari.
+  NEW L5609: 
+~ OLD L5846: ## 13.6. Jismoniy tarbiya ma'naviyati<sup>1</sup>Vujudning jismoniy tarbiyasi toʻgʻrisida juda koʻp gapirish mumkin, bu sohada maxsus adabiyotlarda qayd etilgan. Unda jismoniy tarbiyaning metodologik asoslarini, ya'ni asosiy tamoyillarini qayd qilib oʻtamiz, xolos.
+  NEW L5736: ## 13.6. Jismoniy tarbiya ma'naviyati Vujudning jismoniy tarbiyasi toʻgʻrisida juda koʻp gapirish mumkin, bu sohada maxsus adabiyotlarda qayd etilgan. Unda jismoniy tarbiyaning metodologik asoslarini, ya'ni asosiy tamoyillarini qayd qilib oʻtamiz, xolos.
+~ OLD L5852: <sup>1</sup> Ushbu paragraf Boʻri Ziyomuhammedovning «Komillikka eltuvchi» nomli kitobi (343–345-betlar)dan olindi.
+  NEW L5742: Ushbu paragraf Boʻri Ziyomuhammedovning «Komillikka eltuvchi» nomli kitobi (343–345-betlar)dan olindi.
+~ OLD L5866:   - ta'lim oluvchilarning asab tarangligini boʻshashtirish;
+  NEW L5756: - ta'lim oluvchilarning asab tarangligini boʻshashtirish;
+~ OLD L5867:   - ta'lim oluvchilarning jismoniy holatini yaxshilash;
+  NEW L5757: - ta'lim oluvchilarning jismoniy holatini yaxshilash;
+~ OLD L5868:   - diqqatini yanada oʻrganilayotgan mavzuga kuchaytirish.
+  NEW L5758: - diqqatini yanada oʻrganilayotgan mavzuga kuchaytirish.
+~ OLD L5896: Bu talablarni bajarish uchun jismoniy ma'naviyat va madaniyatni ogʻishmay amalga oshirish hamda ularga mos jismoniy tarbiya vositalarini jamul-jam qilmoq lozim. Zero yetuklik va komillik oʻz mazmun-mohiyatiga koʻra mustaqil ong va faoliyat zamirida shakllanadi, shuningdek, zamonaviy bilim, koʻnikma va malakalar sohibi boʻlishga
+  NEW L5786: Bu talablarni bajarish uchun jismoniy ma'naviyat va madaniyatni ogʻishmay amalga oshirish hamda ularga mos jismoniy tarbiya vositalarini jamul-jam qilmoq lozim. Zero yetuklik va komillik oʻz mazmun-mohiyatiga koʻra mustaqil ong va faoliyat zamirida shakllanadi, shuningdek, zamonaviy bilim, koʻnikma va malakalar sohibi boʻlishga intilish jismonan sogʻlom, aqlan teran, ruhan tetik boʻlish yoshlarning jamiyatda oʻz oʻrnini topishga zamin yaratadi.
+~ OLD L5897: 
+  NEW L5787: 
+~ OLD L5898: intilish jismonan sogʻlom, aqlan teran, ruhan tetik boʻlish yoshlarning jamiyatda oʻz oʻrnini topishga zamin yaratadi.
+  NEW L5788: 
+~ OLD L5965:   - A) Behbudiyga
+  NEW L5853: - A) Behbudiyga
+~ OLD L5973:   - A) Oʻquvchilarda sportga qiziqishini uygʻotish
+  NEW L5861: - A) Oʻquvchilarda sportga qiziqishini uygʻotish
+~ OLD L5974:   - B) Oʻquvchilarda tezkorlik va chaqqonlik kabi sifatlarni rivojlantirish
+  NEW L5862: - B) Oʻquvchilarda tezkorlik va chaqqonlik kabi sifatlarni rivojlantirish
+~ OLD L5975:   - D) Oʻquvchilarni jismoniy baquvvat boʻlishiga xizmat qiladi
+  NEW L5863: - D) Oʻquvchilarni jismoniy baquvvat boʻlishiga xizmat qiladi
+~ OLD L5976:   - E) Oʻquvchilarning yoshiga, jinsiga muvofiq keladigan asosiy harakat sifatlarini rivojlantirish
+  NEW L5864: - E) Oʻquvchilarning yoshiga, jinsiga muvofiq keladigan asosiy harakat sifatlarini rivojlantirish
+~ OLD L5979:   - A) Mehnat tarbiyasi
+  NEW L5867: - A) Mehnat tarbiyasi
+~ OLD L5984:   - A) 2003-yil
+  NEW L5872: - A) 2003-yil
+~ OLD L5992:   - A) Axloqiy did va ongni, xulq-atvor koʻnikmalari va odatlarini rivojlantirish umumiy madaniyat va milliy qadriyatlarga hurmatni tarbiyalash
+  NEW L5880: - A) Axloqiy did va ongni, xulq-atvor koʻnikmalari va odatlarini rivojlantirish umumiy madaniyat va milliy qadriyatlarga hurmatni tarbiyalash
+~ OLD L5993:   - B) Jismoniy rivojlantirish, sogʻliqni saqlash, tozalik-sogʻlik tarbiyasi
+  NEW L5881: - B) Jismoniy rivojlantirish, sogʻliqni saqlash, tozalik-sogʻlik tarbiyasi
+~ OLD L5994:   - D) Estetik ehtiyojni tarbiyalash, estetik tushuncha did va badiiy qobiliyatlarini rivojlantirish
+  NEW L5882: - D) Estetik ehtiyojni tarbiyalash, estetik tushuncha did va badiiy qobiliyatlarini rivojlantirish
+~ OLD L5995:   - E) Intizomlik, sofdillik, mehr oqibat va insonparvarlikni tarbiyalash
+  NEW L5883: - E) Intizomlik, sofdillik, mehr oqibat va insonparvarlikni tarbiyalash
+~ OLD L5997:   - A) Huquqiy tarbiya
+  NEW L5885: - A) Huquqiy tarbiya
+~ OLD L5998:   - B) Axloqiy tarbiya
+  NEW L5886: - B) Axloqiy tarbiya
+~ OLD L5999:   - D) Ekologik tarbiya
+  NEW L5887: - D) Ekologik tarbiya
+~ OLD L6000:   - E) Estetik tarbiya
+  NEW L5888: - E) Estetik tarbiya
+~ OLD L6002:   - A) Abu Rayhon Beruniy
+  NEW L5890: - A) Abu Rayhon Beruniy
+~ OLD L6003:   - B) Abu Nasr Forobiy
+  NEW L5891: - B) Abu Nasr Forobiy
+~ OLD L6004:   - D) Abu Ali ibn Sino
+  NEW L5892: - D) Abu Ali ibn Sino
+~ OLD L6005:   - E) Mirzo Ulugʻbek
+  NEW L5893: - E) Mirzo Ulugʻbek
+~ OLD L6006:   - 8. Jismoniy tarbiyaning vazifasi nima?
+  NEW L5894: - 8. Jismoniy tarbiyaning vazifasi nima?
+~ OLD L6007:     - A) Oʻquvchilarning jismoniy baquvvatligini ta'minlash
+  NEW L5895: - A) Oʻquvchilarning jismoniy baquvvatligini ta'minlash
+~ OLD L6008:     - B) Tetik va xushchaqchaqlikni ta'minlash
+  NEW L5896: - B) Tetik va xushchaqchaqlikni ta'minlash
+~ OLD L6009:     - D) Mehnatga qobiliyatli qilib tarbiyalash
+  NEW L5897: - D) Mehnatga qobiliyatli qilib tarbiyalash
+~ OLD L6010:     - E) Hamma javob toʻgʻri
+  NEW L5898: - E) Hamma javob toʻgʻri
+~ OLD L6070: Oilada tashkil etilayotgan estetik tarbiya bolalarda goʻzallikni
+  NEW L5958: Oilada tashkil etilayotgan estetik tarbiya bolalarda goʻzallikni his qilish, undan zavqlanish, tabiat goʻzalliklaridan bahra olish asosida his-tuygʻu, idrok, tasavvur hamda qarashlarni yuzaga keltirish va ularni hayotni sevishga oʻrgatishdek vazifalarning ijobiy hal etilishini nazarda tutadi.
+~ OLD L6071: 
+  NEW L5959: 
+~ OLD L6072: his qilish, undan zavqlanish, tabiat goʻzalliklaridan bahra olish asosida his-tuygʻu, idrok, tasavvur hamda qarashlarni yuzaga keltirish va ularni hayotni sevishga oʻrgatishdek vazifalarning ijobiy hal etilishini nazarda tutadi.
+  NEW L5960: 
+~ OLD L6096:   - 3. Farzandingizning fanlarga boʻlgan munosabati qanday?
+  NEW L5980: - 3. Farzandingizning fanlarga boʻlgan munosabati qanday?
+~ OLD L6097:   - 4. Uning fanlarga boʻlgan qiziqishini baholay olasizmi?
+  NEW L5981: - 4. Uning fanlarga boʻlgan qiziqishini baholay olasizmi?
+~ OLD L6102:   - 8. Uning oilada tutgan o'rni qanday?
+  NEW L5986: - 8. Uning oilada tutgan o'rni qanday?
+~ OLD L6199:   - A) Oʻqish, mehnat
+  NEW L6081: - A) Oʻqish, mehnat
+~ OLD L6207:   - A) Maktabdan tashqari, oliy oʻquv yurtlaridan keyingi, malaka oshirish va qayta tayyorlash turlari uchun
+  NEW L6089: - A) Maktabdan tashqari, oliy oʻquv yurtlaridan keyingi, malaka oshirish va qayta tayyorlash turlari uchun
+~ OLD L6208:   - B) Ta'lim turlarining barchasi uchun
+  NEW L6090: - B) Ta'lim turlarining barchasi uchun
+~ OLD L6209:   - D) Maktabgacha, malaka oshirish va qayta tayyorlash turlari uchun
+  NEW L6091: - D) Maktabgacha, malaka oshirish va qayta tayyorlash turlari uchun
+~ OLD L6210:   - E) Faqat malaka oshirish va qayta tayyorlash turlari uchun
+  NEW L6092: - E) Faqat malaka oshirish va qayta tayyorlash turlari uchun
+~ OLD L6211:   - 4. Mamlakatimizda «Oila yili» qachon e'lon qilindi?
+  NEW L6093: - 4. Mamlakatimizda «Oila yili» qachon e'lon qilindi?
+~ OLD L6212:     - A) 1996-yil
+  NEW L6094: - A) 1996-yil
+~ OLD L6217:   - A) Aqliy, axloqiy, estetik va mehnat tarbiyasi hisoblanadi
+  NEW L6099: - A) Aqliy, axloqiy, estetik va mehnat tarbiyasi hisoblanadi
+~ OLD L6218:   - B) Axloqiy fazilat, vatanparvarlik his-tuygʻularini shakllantirish hisoblanadi
+  NEW L6100: - B) Axloqiy fazilat, vatanparvarlik his-tuygʻularini shakllantirish hisoblanadi
+~ OLD L6219:   - D) Bolalarni insonparvarlik, umuminsoniy qadriyatlar ruhida tarbiyalashdan iborat
+  NEW L6101: - D) Bolalarni insonparvarlik, umuminsoniy qadriyatlar ruhida tarbiyalashdan iborat
+~ OLD L6220:   - E) Aqliy zakovat, insoniy fazilat,
+  NEW L6102: - E) Aqliy zakovat, insoniy fazilat,
+~ OLD L6242:   - 6. Hozirgi davr didaktikasi tizimlari.
+  NEW L6124: - 6. Hozirgi davr didaktikasi tizimlari.
+~ OLD L6353: Nazariy bilim - empirik holatlarni tushuntirish, ya'ni narsa va
+  NEW L6235: Nazariy bilim - empirik holatlarni tushuntirish, ya'ni narsa va hodisalar mohiyatini bilish imkonini beradigan qonuniyatlarni ochishni nazarda tutadi.
+~ OLD L6354: 
+  NEW L6236: 
+~ OLD L6355: hodisalar mohiyatini bilish imkonini beradigan qonuniyatlarni ochishni nazarda tutadi.
+  NEW L6237: 
+~ OLD L6365: Koʻnikma – bu oʻzlashtirib olingan bilimlar asosida amalga oshiriladigan va amaliy jihatdan maqsadga muvofiq harakatlarga tayyorlikda ifodalangan ongli faoliyat. U malakaning tarkibiy qismi boʻlib, harakatning ayrim qismlarini nihoyatda tez, aniq va maqsadga muvofiq ravishda oʻz-oʻzidan bajarilish qobiliyatini ifodalaydi va u talabalarda koʻp marta takrorlanadigan mashqlar natijasida yuzaga keladi» [4]. Koʻnikma – ongli faoliyat (harakat) ni tez, tejamli, toʻgʻri, kam jismoniy va aqliy kuch sarflangan holda bajarish jarayoni natijasi. U shaxsning bilimlari asosida tarkib topadi. Dastlabki shakllanish bosqichlarida bunday harakatlar jiddiy diqqat bilan bajariladi, keyingi
+  NEW L6245: Koʻnikma – bu oʻzlashtirib olingan bilimlar asosida amalga oshiriladigan va amaliy jihatdan maqsadga muvofiq harakatlarga tayyorlikda ifodalangan ongli faoliyat. U malakaning tarkibiy qismi boʻlib, harakatning ayrim qismlarini nihoyatda tez, aniq va maqsadga muvofiq ravishda oʻz-oʻzidan bajarilish qobiliyatini ifodalaydi va u talabalarda koʻp marta takrorlanadigan mashqlar natijasida yuzaga keladi» [4]. Koʻnikma – ongli faoliyat (harakat) ni tez, tejamli, toʻgʻri, kam jismoniy va aqliy kuch sarflangan holda bajarish jarayoni natijasi. U shaxsning bilimlari asosida tarkib topadi. Dastlabki shakllanish bosqichlarida bunday harakatlar jiddiy diqqat bilan bajariladi, keyingi bosqichda diqqat bilan nazorat qilish kamayib boradi va natijada avtomatlashgan harakatga aylanadi.
+~ OLD L6366: 
+  NEW L6246: 
+~ OLD L6367: bosqichda diqqat bilan nazorat qilish kamayib boradi va natijada avtomatlashgan harakatga aylanadi.
+  NEW L6247: 
+~ OLD L6519:   - A) Tarbiya, ma'lumot, ta'lim
+  NEW L6397: - A) Tarbiya, ma'lumot, ta'lim
+~ OLD L6520:   - B) Irsiyat, muhit, tarbiya
+  NEW L6398: - B) Irsiyat, muhit, tarbiya
+~ OLD L6521:   - D) Ma'lumot, ta'lim (o'qitish) jarayoni, ta'lim prinsiplari, ta'lim mazmuni, metodlari
+  NEW L6399: - D) Ma'lumot, ta'lim (o'qitish) jarayoni, ta'lim prinsiplari, ta'lim mazmuni, metodlari
+~ OLD L6522:   - E) Idrok qilish, fahmlab (anglab) olish, mustahkamlash, koʻnikma va malakalar| 4. «Buyuk didaktika» asarining | muallifi kim? |
+  NEW L6400: - E) Idrok qilish, fahmlab (anglab) olish, mustahkamlash, koʻnikma va malakalar| 4. «Buyuk didaktika» asarining | muallifi kim? |
+~ OLD L6860:   - A) Al-Xorazmiy
+  NEW L6730: - A) Al-Xorazmiy
+~ OLD L6861:   - B) Ibn Sino
+  NEW L6731: - B) Ibn Sino
+~ OLD L6862:   - D) Forobiy
+  NEW L6732: - D) Forobiy
+~ OLD L6863:   - E) Beruniy
+  NEW L6733: - E) Beruniy
+~ OLD L6865:   - A) Oʻzbekiston Respublikasining 1997-yilda chiqqan qonuni
+  NEW L6735: - A) Oʻzbekiston Respublikasining 1997-yilda chiqqan qonuni
+~ OLD L6866:   - B) Oʻzbekiston Respublikasi Vazirlar Mahkamasining 1998-yil 13-maydagi 203-qarori
+  NEW L6736: - B) Oʻzbekiston Respublikasi Vazirlar Mahkamasining 1998-yil 13-maydagi 203-qarori
+~ OLD L6867:   - D) O'zbekiston Respublikasi Oliy Majlisining Qarori
+  NEW L6737: - D) O'zbekiston Respublikasi Oliy Majlisining Qarori
+~ OLD L6868:   - E) O'zbekiston Respublikasi Konstitutsiyasi
+  NEW L6738: - E) O'zbekiston Respublikasi Konstitutsiyasi
+~ OLD L6870:   - A) Ta'lim natijasi
+  NEW L6740: - A) Ta'lim natijasi
+~ OLD L6875:   - A) Davlat ta'lim standartlari va davlat talablari asosida
+  NEW L6745: - A) Davlat ta'lim standartlari va davlat talablari asosida
+~ OLD L6876:   - B) Umumiy oʻrta ta'lim standartlari asosida
+  NEW L6746: - B) Umumiy oʻrta ta'lim standartlari asosida
+~ OLD L6877:   - D) Ilgʻor pedagogik texnologiyalar va axborot texnologiyalari asosida
+  NEW L6747: - D) Ilgʻor pedagogik texnologiyalar va axborot texnologiyalari asosida
+~ OLD L6878:   - E) Kadrlar tayyorlash milliy modelini amalga oshirish jarayonida
+  NEW L6748: - E) Kadrlar tayyorlash milliy modelini amalga oshirish jarayonida
+~ OLD L6880:   - A) O'qish, mehnat
+  NEW L6750: - A) O'qish, mehnat
+~ OLD L6885:   - A) 1630-yil
+  NEW L6755: - A) 1630-yil
+~ OLD L6890:   - A) Said Rasul Said Azizov
+  NEW L6760: - A) Said Rasul Said Azizov
+~ OLD L6891:   - B) Behbudiy
+  NEW L6761: - B) Behbudiy
+~ OLD L6892:   - D) Hamza
+  NEW L6762: - D) Hamza
+~ OLD L6893:   - E) Shakuriy
+  NEW L6763: - E) Shakuriy
+~ OLD L6894:   - 8. Malaka bu ...
+  NEW L6764: - 8. Malaka bu ...
+~ OLD L6895:     - A) Bilimlarni amalda bir necha bor qoʻllanilishi orqali sodir boʻladi
+  NEW L6765: - A) Bilimlarni amalda bir necha bor qoʻllanilishi orqali sodir boʻladi
+~ OLD L6896:     - B) Mehnat qilish jarayonida hosil boʻlgan koʻnikmalar natijasi hisoblanadi
+  NEW L6766: - B) Mehnat qilish jarayonida hosil boʻlgan koʻnikmalar natijasi hisoblanadi
+~ OLD L6897:     - D) Ongli xatti-harakatning avtomatlashtirilgan, behato bajariladigan harakati
+  NEW L6767: - D) Ongli xatti-harakatning avtomatlashtirilgan, behato bajariladigan harakati
+~ OLD L6898:     - E) Insonning uzoq yillar davomida oʻzlashtira olgan bilimlar majmuasi
+  NEW L6768: - E) Insonning uzoq yillar davomida oʻzlashtira olgan bilimlar majmuasi
+~ OLD L6900:   - A) Ta'lim jarayonining mohiyati, ta'lim mazmuni, ta'lim tamoyillari, metodlari, shakllari va vositalari
+  NEW L6770: - A) Ta'lim jarayonining mohiyati, ta'lim mazmuni, ta'lim tamoyillari, metodlari, shakllari va vositalari
+~ OLD L6901:   - B) Bilim, koʻnikma, malaka, iroda, faoliyat turlari
+  NEW L6771: - B) Bilim, koʻnikma, malaka, iroda, faoliyat turlari
+~ OLD L6902:   - D) Ta'lim mazmuni, dars janri
+  NEW L6772: - D) Ta'lim mazmuni, dars janri
+~ OLD L6903:   - E) Ta'lim-tarbiya mazmunini ifodalovchi barcha qonun qoidalar
+  NEW L6773: - E) Ta'lim-tarbiya mazmunini ifodalovchi barcha qonun qoidalar
+~ OLD L6905:   - A) Andijonda
+  NEW L6775: - A) Andijonda
+~ OLD L6906:   - B) Marg'ilonda
+  NEW L6776: - B) Marg'ilonda
+~ OLD L6907:   - D) Toshkentda
+  NEW L6777: - D) Toshkentda
+~ OLD L6908:   - E) Chimkentda
+  NEW L6778: - E) Chimkentda
+~ OLD L6918:   - 5. Ta'lim mazmuni shakllantirish tamoyillari.
+  NEW L6788: - 5. Ta'lim mazmuni shakllantirish tamoyillari.
+~ OLD L7075:   - e) axloqiy-etik tajriba;
+  NEW L6945: - e) axloqiy-etik tajriba;
+~ OLD L7076:   - f) ma'naviy-madaniy tajriba va shu kabilar.
+  NEW L6946: - f) ma'naviy-madaniy tajriba va shu kabilar.
+~ OLD L7146:   - 5. Dastur mazmunining muayyan tizimga ega boʻlishi.
+  NEW L7016: - 5. Dastur mazmunining muayyan tizimga ega boʻlishi.
+~ OLD L7173:   - ta'lim oluvchilarni bilim olishga qiziqtirishni rivojlantirish:
+  NEW L7043: - ta'lim oluvchilarni bilim olishga qiziqtirishni rivojlantirish:
+
+INSERTED ROWS
+- none
+
+REVIEW CHECKLIST
+[ ] I have reviewed this file-level change log.

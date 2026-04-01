@@ -1,0 +1,358 @@
+DETAILED CHANGE LOG
+generated_at: 2026-03-28T23:15:40
+source_file: C:\Users\User\Desktop\Python_Projects\project33\inputs\1890197a-a184-4ace-aa83-02a694d633d9.md
+output_file: C:\Users\User\Desktop\Python_Projects\project33\outputs\1890197a-a184-4ace-aa83-02a694d633d9.md
+status: cleaned
+confirmation: PENDING_REVIEW
+
+SUMMARY
+deleted_rows: 0
+changed_rows: 168
+inserted_rows: 0
+
+DELETED ROWS
+- none
+
+CHANGED ROWS
+~ OLD L170: Soat o'n birga jom urguncha shu xil achchiq alamli o'ylar bilan band bo'ldim. Nihoyat,
+  NEW L170: Soat o'n birga jom urguncha shu xil achchiq alamli o'ylar bilan band bo'ldim. Nihoyat, doktor kitobini stolga qo'yib, kerishdi, esnadi, keyin:
+~ OLD L171: 
+  NEW L171: 
+~ OLD L172: doktor kitobini stolga qo'yib, kerishdi, esnadi, keyin:
+  NEW L172: 
+~ OLD L413: <sup>\*</sup> *So'r* (Soeur) — opa (frantsuzcha). Bu yerda frantsuz katolik tarbiyaxona murabbiyasi.
+  NEW L411: \* *So'r* (Soeur) — opa (frantsuzcha). Bu yerda frantsuz katolik tarbiyaxona murabbiyasi.
+~ OLD L414: 
+  NEW L412: 
+~ OLD L415: <sup>\*</sup> *Diyorbakir* — Turkiya shaharlaridan biri. *Musul, Bag'dod* va *Karbalo* — Iroq shaharlari; birinchi jahon urushigacha Iroq Usmonli imperiyasida edi.
+  NEW L413: \* *Diyorbakir* — Turkiya shaharlaridan biri. *Musul, Bag'dod* va *Karbalo* — Iroq shaharlari; birinchi jahon urushigacha Iroq Usmonli imperiyasida edi.
+~ OLD L416: 
+  NEW L414: 
+~ OLD L417: <sup>\*</sup> *Chorshaf* — arab, turk, eron xotinlari yopinadigan chodira, paranjining bir xili.
+  NEW L415: \* *Chorshaf* — arab, turk, eron xotinlari yopinadigan chodira, paranjining bir xili.
+~ OLD L418: 
+  NEW L416: 
+~ OLD L419: <sup>\*</sup> Husayn yomon, Husayn yaramas, adabsiz... oo.
+  NEW L417: \* Husayn yomon, Husayn yaramas, adabsiz... oo.
+~ OLD L420: 
+  NEW L418: 
+~ OLD L421: <sup>\*</sup> *Choliqushi* — butazor qushi, chittak.
+  NEW L419: \* *Choliqushi* — butazor qushi, chittak.
+~ OLD L422: 
+  NEW L420: 
+~ OLD L423: <sup>\*</sup> *Ma soeur* (frantsuzcha) — mening opam, opa.
+  NEW L421: \* *Ma soeur* (frantsuzcha) — mening opam, opa.
+~ OLD L424: 
+  NEW L422: 
+~ OLD L425: <sup>\*</sup> *Hazrati Ayyub qudug'i* — Istambulda Muhammad payg'ambar sahobalaridan Abu Ayyub Ansoriy dafn etilgan mashhur qabriston.
+  NEW L423: \* *Hazrati Ayyub qudug'i* — Istambulda Muhammad payg'ambar sahobalaridan Abu Ayyub Ansoriy dafn etilgan mashhur qabriston.
+~ OLD L426: 
+  NEW L424: 
+~ OLD L427: <sup>\*</sup> *Pardon* (*pardon*) — kechirasiz (frantsuzcha).
+  NEW L425: \* *Pardon* (*pardon*) — kechirasiz (frantsuzcha).
+~ OLD L428: 
+  NEW L426: 
+~ OLD L429: <sup>\*</sup> *Qyag'itxona* — Istambul atrofidagi bir tuman va soy nomi.
+  NEW L427: \* *Qyag'itxona* — Istambul atrofidagi bir tuman va soy nomi.
+~ OLD L430: 
+  NEW L428: 
+~ OLD L431: <sup>\*</sup> *Mersi* (*mersi*) — rahmat (frantsuzcha).- \* *Grand* (*grande*) katta (frantsuzcha).
+  NEW L429: \* *Mersi* (*mersi*) — rahmat (frantsuzcha).- \* *Grand* (*grande*) katta (frantsuzcha).
+~ OLD L438:   - \* *Nozir* ministr.
+  NEW L436: - \* *Nozir* ministr.
+~ OLD L439:   - \* *Istido* ariza, iltimosnoma (arabcha).
+  NEW L437: - \* *Istido* ariza, iltimosnoma (arabcha).
+~ OLD L440:   - \* *Xo'jonim* muallima, ayol o'qituvchi.
+  NEW L438: - \* *Xo'jonim* muallima, ayol o'qituvchi.
+~ OLD L441:   - \* *Dorulmuallimot* xotin-qizlar bilim yurti.
+  NEW L439: - \* *Dorulmuallimot* xotin-qizlar bilim yurti.
+~ OLD L443:   - \* *Rushdiya* Turkiyada to'rt sinfli boshlang'ich maktab.
+  NEW L441: - \* *Rushdiya* Turkiyada to'rt sinfli boshlang'ich maktab.
+~ OLD L444:   - \* *Hamshira* opa yo singil (forscha).
+  NEW L442: - \* *Hamshira* opa yo singil (forscha).
+~ OLD L445:   - \* *Fondan* ichiga likyor joylangan shokoladli konfet.
+  NEW L443: - \* *Fondan* ichiga likyor joylangan shokoladli konfet.
+~ OLD L446:   - \* *Nagila* qalyon, chilimning bir turi.
+  NEW L444: - \* *Nagila* qalyon, chilimning bir turi.
+~ OLD L447:   - \* *Valiul-ne'mat* ne'matini beruvchi (arabcha).
+  NEW L445: - \* *Valiul-ne'mat* ne'matini beruvchi (arabcha).
+~ OLD L448:   - \* *Idodiya* Otaturk islohotigacha Turkiyada mavjud bo'lgan yuqori sinfli maktab.
+  NEW L446: - \* *Idodiya* Otaturk islohotigacha Turkiyada mavjud bo'lgan yuqori sinfli maktab.
+~ OLD L450:   - \* Majidiya yigirma qurushli tanga.
+  NEW L448: - \* Majidiya yigirma qurushli tanga.
+~ OLD L451:   - \* Rumeli Usmonli Turkiyaning Yevropa qismi.
+  NEW L449: - \* Rumeli Usmonli Turkiyaning Yevropa qismi.
+~ OLD L452:   - \* *Samatiya* Istambul tumani.
+  NEW L450: - \* *Samatiya* Istambul tumani.
+~ OLD L453:   - \* *Meret* lapashang, anqov (turkcha).
+  NEW L451: - \* *Meret* lapashang, anqov (turkcha).
+~ OLD L454:   - \* *Abo* dag'al mato yoki kigizdan tikilgan uzun kiyim, chopon.
+  NEW L452: - \* *Abo* dag'al mato yoki kigizdan tikilgan uzun kiyim, chopon.
+~ OLD L455:   - \* *Fili Mahmud* mamont.
+  NEW L453: - \* *Fili Mahmud* mamont.
+~ OLD L456:   - \* Oldi qisqa, orqasida uzun yirmoch etakli, smokingga o'xshash erkak pidjagi.
+  NEW L454: - \* Oldi qisqa, orqasida uzun yirmoch etakli, smokingga o'xshash erkak pidjagi.
+~ OLD L458:   - \* *Toliba* o'quvchi qiz (arabcha).
+  NEW L456: - \* *Toliba* o'quvchi qiz (arabcha).
+~ OLD L459:   - \* *Organ* cholg'u asbobi.
+  NEW L457: - \* *Organ* cholg'u asbobi.
+~ OLD L461:   - \* *Beyo'g'li* Istambulning bir rayoni.
+  NEW L459: - \* *Beyo'g'li* Istambulning bir rayoni.
+~ OLD L462:   - \* *Nishonli* unashilgan kishi.
+  NEW L460: - \* *Nishonli* unashilgan kishi.
+~ OLD L463:   - \* *Katta xalfa* xizmatkor xotinlar boshlig'i, oqsoch.
+  NEW L461: - \* *Katta xalfa* xizmatkor xotinlar boshlig'i, oqsoch.
+~ OLD L464:   - \* Qaymaqom uezd, shaharcha boshlig'i.![](_page_0_Picture_1.jpeg)
+  NEW L462: - \* Qaymaqom uezd, shaharcha boshlig'i.*Чолиқуши (роман).*
+~ OLD L465: 
+  NEW L463: 
+~ OLD L466: *Чолиқуши (роман).*
+  NEW L464: 
+~ OLD L785: — Farida bolam... Senga bir xabar aytmoqchiman... Og'ir xabar... Otang picha betob
+  NEW L781: — Farida bolam... Senga bir xabar aytmoqchiman... Og'ir xabar... Otang picha betob emish... Picha deyapman, lekin anchagina bo'lsa ham ehtimol....
+~ OLD L786: 
+  NEW L782: 
+~ OLD L787: emish... Picha deyapman, lekin anchagina bo'lsa ham ehtimol....
+  NEW L783: 
+~ OLD L925: Taxminimda yanglishmadim. Qo'shnim bu riyokor so'zlarimga, ovozimdagi qaltiroqqa
+  NEW L919: Taxminimda yanglishmadim. Qo'shnim bu riyokor so'zlarimga, ovozimdagi qaltiroqqa aldandi, yumshaldi. Nimagadir, menga biron yaxshi narsa aytish zarurligini sezganday:
+~ OLD L926: 
+  NEW L920: 
+~ OLD L927: aldandi, yumshaldi. Nimagadir, menga biron yaxshi narsa aytish zarurligini sezganday:
+  NEW L921: 
+~ OLD L930:   - Nega endi, afandim? deb so'radim.
+  NEW L922: - Nega endi, afandim? deb so'radim.
+~ OLD L953:   - Choliqushi.
+  NEW L945: - Choliqushi.
+~ OLD L954:   - Ie, bu qanday ot bo'ldi?
+  NEW L946: - Ie, bu qanday ot bo'ldi?
+~ OLD L971:   - Hay-hay, qizim... Yiqilasiz...
+  NEW L963: - Hay-hay, qizim... Yiqilasiz...
+~ OLD L981:   - Hechqisi yo'q... Sizga mendan hadya bo'la qolsin..
+  NEW L973: - Hechqisi yo'q... Sizga mendan hadya bo'la qolsin..
+~ OLD L982:   - Nega endi?
+  NEW L974: - Nega endi?
+~ OLD L984:   - Qanday yolg'on?
+  NEW L976: - Qanday yolg'on?
+~ OLD L1795:   - Bo'lmagan gap. Qo'y-e, bu yerda u nima qiladi? dedim.
+  NEW L1787: - Bo'lmagan gap. Qo'y-e, bu yerda u nima qiladi? dedim.
+~ OLD L1796:   - Voy xudo, xuddi o'zi!
+  NEW L1788: - Voy xudo, xuddi o'zi!
+~ OLD L1811:   - Ko'zlaringdan o'pib qolishdi, Farida.
+  NEW L1803: - Ko'zlaringdan o'pib qolishdi, Farida.
+~ OLD L1812:   - Mersi.
+  NEW L1804: - Mersi.
+~ OLD L1813:   - Naqadar kuyibsan, Farida... Terilaring ko'chib tushibdi...
+  NEW L1805: - Naqadar kuyibsan, Farida... Terilaring ko'chib tushibdi...
+~ OLD L1814:   - Quyoshdan.
+  NEW L1806: - Quyoshdan.
+~ OLD L2571:   - Unday bo'lsa keta berasan.
+  NEW L2563: - Unday bo'lsa keta berasan.
+~ OLD L2572:   - Demak, Istambuldan ketishimga rozisan, a, Farida?
+  NEW L2564: - Demak, Istambuldan ketishimga rozisan, a, Farida?
+~ OLD L2573:   - Demak, erkak kishi uchun biron maslak zarur bo'lsa...
+  NEW L2565: - Demak, erkak kishi uchun biron maslak zarur bo'lsa...
+~ OLD L2574:   - Mening o'rnimda bo'lsang sen ketarmiding?
+  NEW L2566: - Mening o'rnimda bo'lsang sen ketarmiding?
+~ OLD L2593:   - Amal degan narsa qisqa bo'ladimi, Farida?
+  NEW L2585: - Amal degan narsa qisqa bo'ladimi, Farida?
+~ OLD L2720:   - Xo'p, lekin bu yerdan shu zamon chiqib ketasan.
+  NEW L2712: - Xo'p, lekin bu yerdan shu zamon chiqib ketasan.
+~ OLD L2787:   - Komronbeyni taniydimi?
+  NEW L2779: - Komronbeyni taniydimi?
+~ OLD L3419:   - Bonjur, Hoji xalfa, dedim. Shunaqa bo'ldi. Uyg'onganimni qaerdan bildingiz? Hoji xalfa kuldi.
+  NEW L3411: - Bonjur, Hoji xalfa, dedim. Shunaqa bo'ldi. Uyg'onganimni qaerdan bildingiz? Hoji xalfa kuldi.
+~ OLD L3420:   - Hayronman, qushga o'xshash chirqillab turasan.
+  NEW L3412: - Hayronman, qushga o'xshash chirqillab turasan.
+~ OLD L3500:   - Huriya xonim kim, afandim?
+  NEW L3492: - Huriya xonim kim, afandim?
+~ OLD L3502:   - Faqat u emas, men ham yomon ahvoldaman, afandim, dedim.
+  NEW L3494: - Faqat u emas, men ham yomon ahvoldaman, afandim, dedim.
+~ OLD L3636:   - Hozir shunaqasi ham uchrab qoladi, afandim, dedim.
+  NEW L3628: - Hozir shunaqasi ham uchrab qoladi, afandim, dedim.
+~ OLD L3767: Endi hech mahal esimga kelmaydigan Komronning men nafrat bilan qaraydigan
+  NEW L3759: Endi hech mahal esimga kelmaydigan Komronning men nafrat bilan qaraydigan ko'zlari yashil rangni menga xunuk ko'rsatib qo'ydi.
+~ OLD L3768: 
+  NEW L3760: 
+~ OLD L3769: ko'zlari yashil rangni menga xunuk ko'rsatib qo'ydi.
+  NEW L3761: 
+~ OLD L3816:   - Unday bo'lsa, loaqal bir soatga javob bersangiz, bey afandim, dedim.
+  NEW L3806: - Unday bo'lsa, loaqal bir soatga javob bersangiz, bey afandim, dedim.
+~ OLD L3879: Hoji xalfaning soddaligidan, gumonsirayotganidan kula-kula voqeani so'zlab berdim,
+  NEW L3869: Hoji xalfaning soddaligidan, gumonsirayotganidan kula-kula voqeani so'zlab berdim, keyin portfelimdan buyruqni olib qo'limda silkitdim:
+~ OLD L3880: 
+  NEW L3870: 
+~ OLD L3881: keyin portfelimdan buyruqni olib qo'limda silkitdim:
+  NEW L3871: 
+~ OLD L4123:   - Zayni ota deganingiz kim, Xaticha xonim?
+  NEW L4111: - Zayni ota deganingiz kim, Xaticha xonim?
+~ OLD L4124:   - Xudo rahmat qilsin, tabarruk kishi. Hu, anovi sarvi daraxtining tagida yotadi.
+  NEW L4112: - Xudo rahmat qilsin, tabarruk kishi. Hu, anovi sarvi daraxtining tagida yotadi.
+~ OLD L4217:   - Tarbiyaning ajoyib usuli! Bundan chiqdi, maktabda o'g'il bolalar ham bor ekan-da?
+  NEW L4205: - Tarbiyaning ajoyib usuli! Bundan chiqdi, maktabda o'g'il bolalar ham bor ekan-da?
+~ OLD L4219:   - G'ariblar qishlog'i qaerda?
+  NEW L4207: - G'ariblar qishlog'i qaerda?
+~ OLD L4220:   - Hov anovi tog' orasida. Ko'rdingmi, oqarib turibdi-yu?
+  NEW L4208: - Hov anovi tog' orasida. Ko'rdingmi, oqarib turibdi-yu?
+~ OLD L4221:   - Bolalarga qiyin emasmi? Qorda, qishda u yerga qanday borib-kelishadi?
+  NEW L4209: - Bolalarga qiyin emasmi? Qorda, qishda u yerga qanday borib-kelishadi?
+~ OLD L4223:   - Unday bo'lsa nega ularni ham shu yerda o'qitavermaymiz?
+  NEW L4211: - Unday bo'lsa nega ularni ham shu yerda o'qitavermaymiz?
+~ OLD L4224:   - Hech mahal xotinlar erkaklar bilan qo'shilib o'qiganmi?
+  NEW L4212: - Hech mahal xotinlar erkaklar bilan qo'shilib o'qiganmi?
+~ OLD L4225:   - Voy, ular qanaqasiga erkak bo'lsin?
+  NEW L4213: - Voy, ular qanaqasiga erkak bo'lsin?
+~ OLD L4348: *O't, ey dunyo, o't, ey oxir za-mon-dir, —*
+  NEW L4336: *O't, ey dunyo, o't, ey oxir za-mon-dir, —* qabilida qo'rqinchli she'rlar o'qitgandan so'ng skelet surati solingan qog'ozni ko'rsatadi, "Ertaga, biz o'lganimizdan keyin etlarimiz yo'qolib, suyaklarimiz mana shunday bo'lib qoladi!" deb o'limning dahshatini, go'r azoblarini tushuntira ketadi.
+~ OLD L4349: 
+  NEW L4337: 
+~ OLD L4350: qabilida qo'rqinchli she'rlar o'qitgandan so'ng skelet surati solingan qog'ozni ko'rsatadi, "Ertaga, biz o'lganimizdan keyin etlarimiz yo'qolib, suyaklarimiz mana shunday bo'lib qoladi!" deb o'limning dahshatini, go'r azoblarini tushuntira ketadi.
+  NEW L4338: 
+~ OLD L4484:   - Nega endi?
+  NEW L4470: - Nega endi?
+~ OLD L4486:   - Hay, bu-ku shundaydir, Xaticha xonim, lekin qizda nima ayb? Kampir boshini chayqadi, yuzidan tabassum alomati ko'rindi.
+  NEW L4472: - Hay, bu-ku shundaydir, Xaticha xonim, lekin qizda nima ayb? Kampir boshini chayqadi, yuzidan tabassum alomati ko'rindi.
+~ OLD L4762:   - Voy, bo'larmidi, opajon! dedi.
+  NEW L4748: - Voy, bo'larmidi, opajon! dedi.
+~ OLD L4763:   - Nega bo'lmasin?
+  NEW L4749: - Nega bo'lmasin?
+~ OLD L4764:   - Hali kichkinasiz-ku, opajon, sizni oyi deb bo'ladimi!
+  NEW L4750: - Hali kichkinasiz-ku, opajon, sizni oyi deb bo'ladimi!
+~ OLD L4859:   - Tirmizak, bu qanday gap? deb qichqirdim.
+  NEW L4845: - Tirmizak, bu qanday gap? deb qichqirdim.
+~ OLD L4860:   - Qaydam, opajon. Yaxshi ko'rgan kishingizdan kelmasa, shuncha yig'larmidingiz?
+  NEW L4846: - Qaydam, opajon. Yaxshi ko'rgan kishingizdan kelmasa, shuncha yig'larmidingiz?
+~ OLD L4876: Oldin gapirgisi kelmadi. "Hech... Bir tush ko'ribman", deb qo'ya qoldi. Lekin men
+  NEW L4862: Oldin gapirgisi kelmadi. "Hech... Bir tush ko'ribman", deb qo'ya qoldi. Lekin men qo'ymadim, yalindim, yolvordim, oxiri so'zlashga majbur qildim. Sekin-sekin yig'lab turib shularni aytdi:
+~ OLD L4877: 
+  NEW L4863: 
+~ OLD L4878: qo'ymadim, yalindim, yolvordim, oxiri so'zlashga majbur qildim. Sekin-sekin yig'lab turib shularni aytdi:
+  NEW L4864: 
+~ OLD L4901:   - Kim chaqiryapti?
+  NEW L4885: - Kim chaqiryapti?
+~ OLD L4902:   - Doktor chaqiribdi, otam aytdi.
+  NEW L4886: - Doktor chaqiribdi, otam aytdi.
+~ OLD L5044:   - Mol maydonda, ko'rish nima hojat!
+  NEW L5028: - Mol maydonda, ko'rish nima hojat!
+~ OLD L5066:   - Farida.
+  NEW L5050: - Farida.
+~ OLD L5068:   - Nizomiddin.
+  NEW L5052: - Nizomiddin.
+~ OLD L5110:   - Xudo ko'rsatmasin, opajonim, o'zimni quduqqa tashlayman-a! dedi.
+  NEW L5094: - Xudo ko'rsatmasin, opajonim, o'zimni quduqqa tashlayman-a! dedi.
+~ OLD L5111:   - Aka-ukalaringdan ajralishingga xafamasmisan?
+  NEW L5095: - Aka-ukalaringdan ajralishingga xafamasmisan?
+~ OLD L5112:   - Xafa emasman, opajonim.
+  NEW L5096: - Xafa emasman, opajonim.
+~ OLD L5167:   - Bundan chiqdi, Munisani ko'rib turgan ekansiz-da?
+  NEW L5151: - Bundan chiqdi, Munisani ko'rib turgan ekansiz-da?
+~ OLD L5281:   - Xafa bo'lmang, ota, shu yerdaman.
+  NEW L5265: - Xafa bo'lmang, ota, shu yerdaman.
+~ OLD L5282:   - Yur, kira qol, sening ham hojating chiqsin.
+  NEW L5266: - Yur, kira qol, sening ham hojating chiqsin.
+~ OLD L5287:   - Afandim, o'qituvchi kaminalari bo'ladi, deb javob berdi.
+  NEW L5271: - Afandim, o'qituvchi kaminalari bo'ladi, deb javob berdi.
+~ OLD L5311:   - Juda soz, sarkotibga bering, tekshirib chiqsin.
+  NEW L5295: - Juda soz, sarkotibga bering, tekshirib chiqsin.
+~ OLD L5582:   - Hammollar ikki majidiyatdan kamiga unashmayapti, nima qilamiz?
+  NEW L5566: - Hammollar ikki majidiyatdan kamiga unashmayapti, nima qilamiz?
+~ OLD L5748:   - Bular quloqqa o'tirib qolgan narsalar, afandim, notalarni qaerdan bilay?
+  NEW L5732: - Bular quloqqa o'tirib qolgan narsalar, afandim, notalarni qaerdan bilay?
+~ OLD L5847: Men mushkul ahvolda qolgan edim. "Bormayman", desam, "noz qilyapti" deyishadi,
+  NEW L5831: Men mushkul ahvolda qolgan edim. "Bormayman", desam, "noz qilyapti" deyishadi, masxara qilishadi. Shuning uchun chor-nochor chodramni yopinib birga chiqib ketdim.
+~ OLD L5848: 
+  NEW L5832: 
+~ OLD L5849: masxara qilishadi. Shuning uchun chor-nochor chodramni yopinib birga chiqib ketdim.
+  NEW L5833: 
+~ OLD L5906:   - Nega? deb so'radim.
+  NEW L5888: - Nega? deb so'radim.
+~ OLD L5907:   - U yuzimga diqqat bilan qaradi. Keyin boshini yana yelkamga qo'yib:
+  NEW L5889: - U yuzimga diqqat bilan qaradi. Keyin boshini yana yelkamga qo'yib:
+~ OLD L5908:   - Jim, eshitaylik, dedi.
+  NEW L5890: - Jim, eshitaylik, dedi.
+~ OLD L5926: Ro'molchamni ho'llab kelish uchun toshdan-toshga sakrab soyga tushdim. Bu yengil
+  NEW L5908: Ro'molchamni ho'llab kelish uchun toshdan-toshga sakrab soyga tushdim. Bu yengil bir hushsizlik, balki bosh aylanishidan boshqa narsa emas edi. Ro'molchamni ho'llab kelganimda, Shayx Yusuf afandi ko'zlarini ochgan edi.
+~ OLD L5927: 
+  NEW L5909: 
+~ OLD L5928: bir hushsizlik, balki bosh aylanishidan boshqa narsa emas edi. Ro'molchamni ho'llab kelganimda, Shayx Yusuf afandi ko'zlarini ochgan edi.
+  NEW L5910: 
+~ OLD L6270:   - O'h, sendan gulbashakarning hidi keladi-ya! dedi.
+  NEW L6250: - O'h, sendan gulbashakarning hidi keladi-ya! dedi.
+~ OLD L6304: Uyalganimdan qo'llarim bilan yuzimni bekitdim. Demak, men shunday kattakon bir
+  NEW L6284: Uyalganimdan qo'llarim bilan yuzimni bekitdim. Demak, men shunday kattakon bir shahar og'ziga tushibman. Yo rabbiy, bu qanday sharmandagarchilik!
+~ OLD L6305: 
+  NEW L6285: 
+~ OLD L6306: shahar og'ziga tushibman. Yo rabbiy, bu qanday sharmandagarchilik!
+  NEW L6286: 
+~ OLD L6346:   - Yigirma yosh? Voy, bu ko'p emasmi, opajonim?
+  NEW L6324: - Yigirma yosh? Voy, bu ko'p emasmi, opajonim?
+~ OLD L6377: Odatimga qarshi, bugun juda sodda bo'lsa ham, lekin bashang kiyindim. Xudoga shu-
+  NEW L6355: Odatimga qarshi, bugun juda sodda bo'lsa ham, lekin bashang kiyindim. Xudoga shukur, bir mahallar amakim Parijdan yuborgan bitta ko'k kostyumim bor edi.
+~ OLD L6378: 
+  NEW L6356: 
+~ OLD L6379: kur, bir mahallar amakim Parijdan yuborgan bitta ko'k kostyumim bor edi.
+  NEW L6357: 
+~ OLD L6521:  — Xudo umringga baraka bersin, qizim, mushkulimni oson qilding, — dedi. — Men Ehsonni chaqaloqligidan emizib, o'zim katta qilganman. Farida xonim qizim, yosh qizlar bilan ochiq-ochiq gaplashib bo'lmaydi, lekin siz, xudoga shukur, es-hushi joyida, farosatli qizsiz. Albatta, hamma narsa xudoning irodasi bilan bo'ladi. Men sizni Ehsonga olib bersam, devdim. Sizni juda yoqtirib qolibdi. U ham sizga manzur tushgan bo'lsa, inshoolloh, baxtli bo'lasiz. Ehsonni bir oygina otpuskaga chaqirib olib, to'ylaringizni shu yerda o'tkazamiz, xo'pmi? Keyin Bayrutga birga jo'naysizlar.
+  NEW L6497: — Xudo umringga baraka bersin, qizim, mushkulimni oson qilding, — dedi. — Men Ehsonni chaqaloqligidan emizib, o'zim katta qilganman. Farida xonim qizim, yosh qizlar bilan ochiq-ochiq gaplashib bo'lmaydi, lekin siz, xudoga shukur, es-hushi joyida, farosatli qizsiz. Albatta, hamma narsa xudoning irodasi bilan bo'ladi. Men sizni Ehsonga olib bersam, devdim. Sizni juda yoqtirib qolibdi. U ham sizga manzur tushgan bo'lsa, inshoolloh, baxtli bo'lasiz. Ehsonni bir oygina otpuskaga chaqirib olib, to'ylaringizni shu yerda o'tkazamiz, xo'pmi? Keyin Bayrutga birga jo'naysizlar.
+~ OLD L6525: — Xonim afandi, joriyangiz uchun bu nihoyatda katta sharaf. Sizga ham, Ehsonbeyga
+  NEW L6501: — Xonim afandi, joriyangiz uchun bu nihoyatda katta sharaf. Sizga ham, Ehsonbeyga ham butun qalbimdan tashakkur bildiraman. Lekin buning iloji yo'q, — dedim.
+~ OLD L6526: 
+  NEW L6502: 
+~ OLD L6527: ham butun qalbimdan tashakkur bildiraman. Lekin buning iloji yo'q, — dedim.
+  NEW L6503: 
+~ OLD L6537:   - Yana qaytarib aytaman: Ehsonbey juda chiroyli yigit, xohlaganini ololadi.
+  NEW L6511: - Yana qaytarib aytaman: Ehsonbey juda chiroyli yigit, xohlaganini ololadi.
+~ OLD L6830: — Farida xonim, siz bizni juda xato tushundingiz, — dedi. — Ishoning: hech kimning
+  NEW L6804: — Farida xonim, siz bizni juda xato tushundingiz, — dedi. — Ishoning: hech kimning sizga nisbatan yomon niyati yo'q edi. Shunchaki sizni mehmon qilish, bog' saylida yayratish istagida edik. Istambulda tarbiya olgan, so'ngra, masalan, bir necha kun avval o'rtoqlarimizning biri bilan hamsuhbat bo'lishdan tortinmagan kichik xonimning bu qadar yovvoyi tabiati borligini qaerdan bilibmiz? Yana qaytarib aytaman: sizga nisbatan yomon niyatimiz yo'q edi. Shunday bo'lsa ham, xafa bo'lganingiz uchun sizdan uzr so'rayman.
+~ OLD L6831: 
+  NEW L6805: 
+~ OLD L6832: sizga nisbatan yomon niyati yo'q edi. Shunchaki sizni mehmon qilish, bog' saylida yayratish istagida edik. Istambulda tarbiya olgan, so'ngra, masalan, bir necha kun avval o'rtoqlarimizning biri bilan hamsuhbat bo'lishdan tortinmagan kichik xonimning bu qadar yovvoyi tabiati borligini qaerdan bilibmiz? Yana qaytarib aytaman: sizga nisbatan yomon niyatimiz yo'q edi. Shunday bo'lsa ham, xafa bo'lganingiz uchun sizdan uzr so'rayman.
+  NEW L6806: 
+~ OLD L6926:   - Xotinining jiyani, emizib katta qilgan o'g'li.
+  NEW L6898: - Xotinining jiyani, emizib katta qilgan o'g'li.
+~ OLD L6928:   - Darvoqe, nimaga janjal qilishibdi?
+  NEW L6900: - Darvoqe, nimaga janjal qilishibdi?
+~ OLD L6930:   - Xudo haqqi, menga qolsa, bu yerda xotin janjali bor. Burhonni bilmaysanmi? Ofitserlar o'zaro gaplashishib yonimdan o'tib ketishdi.
+  NEW L6902: - Xudo haqqi, menga qolsa, bu yerda xotin janjali bor. Burhonni bilmaysanmi? Ofitserlar o'zaro gaplashishib yonimdan o'tib ketishdi.
+~ OLD L7596:   - ....
+  NEW L7568: - ....
+~ OLD L7879:   - Lekin, doktorbey, mehmon ham izzati bilan-da.
+  NEW L7851: - Lekin, doktorbey, mehmon ham izzati bilan-da.
+~ OLD L7880:   - Juda soz, kichik xonim hazratlari, ketmoqchisiz, lekin qaerga? Kulimsirab javob qildim:
+  NEW L7852: - Juda soz, kichik xonim hazratlari, ketmoqchisiz, lekin qaerga? Kulimsirab javob qildim:
+~ OLD L7881:   - Doktorbey, qaerga borishimni o'zim ham bilgim keladi. Lekin ketish kerak-da. Bu-
+  NEW L7853: - Doktorbey, qaerga borishimni o'zim ham bilgim keladi. Lekin ketish kerak-da. Butun umr sizning oldingizda qololmayman-ku? Shunday emasmi?.. Eng og'ir kunlarimda menga yordam qildingiz, buni hech mahal unutmayman, lekin...
+~ OLD L7882: 
+  NEW L7854: 
+~ OLD L7883: tun umr sizning oldingizda qololmayman-ku? Shunday emasmi?.. Eng og'ir kunlarimda menga yordam qildingiz, buni hech mahal unutmayman, lekin...
+  NEW L7855: 
+~ OLD L7999:   - Farida qizim, o'zingni yetarli darajada quvvatli sezasanmi?
+  NEW L7969: - Farida qizim, o'zingni yetarli darajada quvvatli sezasanmi?
+~ OLD L8046:   - Nima qilmoqchisan?
+  NEW L8016: - Nima qilmoqchisan?
+~ OLD L8047:   - Yashamoqchiman..
+  NEW L8017: - Yashamoqchiman..
+~ OLD L8048:   - Bu nima deganing?
+  NEW L8018: - Bu nima deganing?
+~ OLD L8082:   - Yo'q, doktorbey. Dunyodan toq o'tishga ahd qilganman.
+  NEW L8052: - Yo'q, doktorbey. Dunyodan toq o'tishga ahd qilganman.
+~ OLD L8085:   - Xo'p, xo'p, kichkina, xo'p.
+  NEW L8055: - Xo'p, xo'p, kichkina, xo'p.
+~ OLD L8086:   - Qulluq, doktorbey.
+  NEW L8056: - Qulluq, doktorbey.
+~ OLD L8265: - Bugun, choshgohda. Lekin Istambulga kelganimga o'n kun bo'ldi. Uyga borsam
+  NEW L8235: - Bugun, choshgohda. Lekin Istambulga kelganimga o'n kun bo'ldi. Uyga borsam hech kim yo'q ekan. Xolalarimni, hammangizni juda ko'rgim keluvdi. Balki sizlarning ichingizda ham meni ko'rgisi kelganlar bordir deb o'yladim. Innaykeyin, sayohatga o'rganib qolgan kishilar uchun Taqirdog'iga kelish nima degan narsa, shunday emasmi, Komronbey?
+~ OLD L8266: 
+  NEW L8236: 
+~ OLD L8267: hech kim yo'q ekan. Xolalarimni, hammangizni juda ko'rgim keluvdi. Balki sizlarning ichingizda ham meni ko'rgisi kelganlar bordir deb o'yladim. Innaykeyin, sayohatga o'rganib qolgan kishilar uchun Taqirdog'iga kelish nima degan narsa, shunday emasmi, Komronbey?
+  NEW L8237: 
+~ OLD L8381:   - Farida, qo'y, iltimos qilaman!
+  NEW L8349: - Farida, qo'y, iltimos qilaman!
+~ OLD L8395:   - Hech, esimga bir narsa tushdi-da...
+  NEW L8363: - Hech, esimga bir narsa tushdi-da...
+
+INSERTED ROWS
+- none
+
+REVIEW CHECKLIST
+[ ] I have reviewed this file-level change log.

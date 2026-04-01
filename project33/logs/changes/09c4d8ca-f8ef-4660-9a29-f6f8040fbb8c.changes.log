@@ -1,0 +1,41 @@
+DETAILED CHANGE LOG
+generated_at: 2026-03-31T11:28:37
+source_file: C:\project\last\project33\inputs\09c4d8ca-f8ef-4660-9a29-f6f8040fbb8c.md
+output_file: C:\project\last\project33\outputs\09c4d8ca-f8ef-4660-9a29-f6f8040fbb8c.md
+status: cleaned
+confirmation: PENDING_REVIEW
+
+SUMMARY
+deleted_rows: 8
+changed_rows: 6
+inserted_rows: 0
+
+DELETED ROWS
+- L11: ![](_page_1_Picture_0.jpeg)
+- L12: 
+- L27: ![](_page_2_Picture_1.jpeg)
+- L28: 
+- L29: ![](_page_3_Picture_0.jpeg)
+- L30: 
+- L31: ![](_page_4_Picture_0.jpeg)
+- L32: 
+
+CHANGED ROWS
+~ OLD L3: # ГЕРМАНИЯ ҚИШ ЭРТАГИ
+  NEW L3: # ГЕРМАНИЯ ҚИШ ЭРТАГИ достон
+~ OLD L4: 
+  NEW L4: 
+~ OLD L5: достон
+  NEW L5: 
+~ OLD L39: Ҳовлиқманг! Мен ҳатто энг жўн — Рейн меники, деган сабаб билан ҳам уни французларга ҳеч қачон
+  NEW L29: Ҳовлиқманг! Мен ҳатто энг жўн — Рейн меники, деган сабаб билан ҳам уни французларга ҳеч қачон бермайман. Ҳа, у дахлсиз туғилиш қонуниятига биноан ҳам меники—мен озод Рейн фарзандиман, лекин мен ундан кўра озодроқдирман; менинг беланчагим унинг соҳилида тебранган ва мен ҳеч қачон Рейнни ўз қирғоғидаги фарзандлариники эмас, балки ўзгаларники бўлиши керак, деб ҳисобламайман.
+~ OLD L40: 
+  NEW L30: 
+~ OLD L41: бермайман. Ҳа, у дахлсиз туғилиш қонуниятига биноан ҳам меники—мен озод Рейн фарзандиман, лекин мен ундан кўра озодроқдирман; менинг беланчагим унинг соҳилида тебранган ва мен ҳеч қачон Рейнни ўз қирғоғидаги фарзандлариники эмас, балки ўзгаларники бўлиши керак, деб ҳисобламайман.
+  NEW L31: 
+
+INSERTED ROWS
+- none
+
+REVIEW CHECKLIST
+[ ] I have reviewed this file-level change log.

@@ -1,0 +1,1485 @@
+DETAILED CHANGE LOG
+generated_at: 2026-03-28T23:15:37
+source_file: C:\Users\User\Desktop\Python_Projects\project33\inputs\184f5171-58f5-4736-970c-349891bdde99.md
+output_file: C:\Users\User\Desktop\Python_Projects\project33\outputs\184f5171-58f5-4736-970c-349891bdde99.md
+status: cleaned
+confirmation: PENDING_REVIEW
+
+SUMMARY
+deleted_rows: 192
+changed_rows: 636
+inserted_rows: 0
+
+DELETED ROWS
+- L9: ![](_page_0_Picture_4.jpeg)
+- L10: 
+- L43: ![](_page_4_Picture_0.jpeg)
+- L44: 
+- L45: ![](_page_4_Picture_1.jpeg)
+- L46: 
+- L59: ![](_page_5_Picture_0.jpeg)
+- L60: 
+- L75: ![](_page_6_Picture_0.jpeg)
+- L76: 
+- L87: ![](_page_7_Picture_0.jpeg)
+- L88: 
+- L131: ![](_page_10_Picture_0.jpeg)
+- L132: 
+- L137: ![](_page_10_Picture_3.jpeg)
+- L138: 
+- L187: ![](_page_14_Picture_0.jpeg)
+- L188: 
+- L189: ![](_page_14_Picture_1.jpeg)
+- L190: 
+- L211: ![](_page_16_Picture_0.jpeg)
+- L212: 
+- L263: ![](_page_19_Picture_0.jpeg)
+- L264: 
+- L279: ![](_page_20_Picture_4.jpeg)
+- L280: 
+- L301: ![](_page_22_Picture_0.jpeg)
+- L302: 
+- L367: ![](_page_27_Picture_0.jpeg)
+- L368: 
+- L439: ![](_page_32_Picture_0.jpeg)
+- L440: 
+- L464: 
+- L465: ![](_page_33_Picture_7.jpeg)
+- L490: ![](_page_35_Picture_0.jpeg)
+- L491: 
+- L496: ![](_page_35_Picture_3.jpeg)
+- L497: 
+- L540: ![](_page_39_Picture_0.jpeg)
+- L541: 
+- L566: ![](_page_41_Picture_0.jpeg)
+- L567: 
+- L574: ![](_page_41_Picture_4.jpeg)
+- L575: 
+- L708: ![](_page_62_Picture_0.jpeg)
+- L709: 
+- L750: ![](_page_64_Picture_7.jpeg)
+- L751: 
+- L934: ![](_page_77_Picture_6.jpeg)
+- L935: 
+- L1068: ![](_page_82_Picture_7.jpeg)
+- L1069: 
+- L1136: ![](_page_87_Picture_0.jpeg)
+- L1137: 
+- L1164: ![](_page_88_Picture_7.jpeg)
+- L1165: 
+- L1200: ![](_page_91_Picture_0.jpeg)
+- L1201: 
+- L1264: ![](_page_95_Picture_0.jpeg)
+- L1265: 
+- L1327: 
+- L1328: ![](_page_99_Picture_5.jpeg)
+- L1434: ![](_page_107_Picture_0.jpeg)
+- L1435: 
+- L1448: ![](_page_107_Picture_7.jpeg)
+- L1449: 
+- L1452: ![](_page_108_Picture_1.jpeg)
+- L1453: 
+- L1490: ![](_page_110_Picture_0.jpeg)
+- L1491: 
+- L1518: ![](_page_112_Picture_0.jpeg)
+- L1519: 
+- L1582: ![](_page_117_Picture_0.jpeg)
+- L1583: 
+- L1636: ![](_page_121_Picture_0.jpeg)
+- L1637: 
+- L1662: ![](_page_122_Picture_6.jpeg)
+- L1663: 
+- L1722: ![](_page_125_Picture_5.jpeg)
+- L1723: 
+- L1724: ![](_page_126_Picture_0.jpeg)
+- L1725: 
+- L1726: ![](_page_127_Picture_0.jpeg)
+- L1727: 
+- L1734: ![](_page_129_Picture_0.jpeg)
+- L1735: 
+- L1748: ![](_page_130_Picture_0.jpeg)
+- L1749: 
+- L1818: ![](_page_135_Picture_0.jpeg)
+- L1819: 
+- L1876: ![](_page_139_Picture_0.jpeg)
+- L1877: 
+- L1878: ![](_page_139_Picture_1.jpeg)
+- L1879: 
+- L1902: ![](_page_141_Picture_0.jpeg)
+- L1903: 
+- L2050: ![](_page_150_Picture_0.jpeg)
+- L2051: 
+- L2162: ![](_page_155_Picture_1.jpeg)
+- L2163: 
+- L2189: 
+- L2190: ![](_page_156_Picture_7.jpeg)
+- L2213: ![](_page_158_Picture_0.jpeg)
+- L2214: 
+- L2237: ![](_page_160_Picture_0.jpeg)
+- L2238: 
+- L2243: ![](_page_160_Picture_3.jpeg)
+- L2244: 
+- L2261: ![](_page_162_Picture_0.jpeg)
+- L2262: 
+- L2287: ![](_page_164_Picture_0.jpeg)
+- L2288: 
+- L2311: ![](_page_165_Picture_7.jpeg)
+- L2312: 
+- L2323: ![](_page_166_Picture_5.jpeg)
+- L2324: 
+- L2341: ![](_page_167_Picture_8.jpeg)
+- L2342: 
+- L2343: ![](_page_168_Picture_0.jpeg)
+- L2344: 
+- L2365: ![](_page_170_Picture_0.jpeg)
+- L2366: 
+- L2373: ![](_page_170_Picture_4.jpeg)
+- L2374: 
+- L2391: ![](_page_172_Picture_0.jpeg)
+- L2392: 
+- L2395: ![](_page_172_Picture_2.jpeg)
+- L2396: 
+- L2443: ![](_page_175_Picture_6.jpeg)
+- L2444: 
+- L2461: ![](_page_177_Picture_0.jpeg)
+- L2462: 
+- L2497: ![](_page_179_Picture_5.jpeg)
+- L2498: 
+- L2569: ![](_page_185_Picture_0.jpeg)
+- L2570: 
+- L2579: ![](_page_185_Picture_5.jpeg)
+- L2580: 
+- L2615: ![](_page_187_Picture_7.jpeg)
+- L2616: 
+- L2727: ![](_page_195_Picture_6.jpeg)
+- L2728: 
+- L2743: ![](_page_196_Picture_7.jpeg)
+- L2744: 
+- L2937: ![](_page_205_Picture_7.jpeg)
+- L2938: 
+- L2985: ![](_page_208_Picture_7.jpeg)
+- L2986: 
+- L3005: ![](_page_210_Picture_0.jpeg)
+- L3006: 
+- L3067: ![](_page_214_Picture_0.jpeg)
+- L3068: 
+- L3093: ![](_page_215_Picture_7.jpeg)
+- L3094: 
+- L3095: ![](_page_216_Picture_1.jpeg)
+- L3096: 
+- L3137: ![](_page_219_Picture_0.jpeg)
+- L3138: 
+- L3143: ![](_page_219_Picture_3.jpeg)
+- L3144: 
+- L3163: ![](_page_221_Picture_0.jpeg)
+- L3164: 
+- L3259: ![](_page_226_Picture_6.jpeg)
+- L3260: 
+- L3303: ![](_page_229_Picture_7.jpeg)
+- L3304: 
+- L3319: ![](_page_231_Picture_0.jpeg)
+- L3320: 
+- L3333: ![](_page_231_Picture_7.jpeg)
+- L3334: 
+- L3371: ![](_page_234_Picture_0.jpeg)
+- L3372: 
+- L3381: ![](_page_234_Picture_5.jpeg)
+- L3382: 
+- L3401: ![](_page_236_Picture_0.jpeg)
+- L3402: 
+- L3441: ![](_page_239_Picture_0.jpeg)
+- L3442: 
+- L3447: ![](_page_239_Picture_3.jpeg)
+- L3448: 
+- L3467: ![](_page_241_Picture_0.jpeg)
+- L3468: 
+- L3483: ![](_page_241_Picture_7.jpeg)
+- L3484: 
+- L3501: ![](_page_243_Picture_0.jpeg)
+- L3502: 
+- L3523: ![](_page_245_Picture_0.jpeg)
+- L3524: 
+- L3547: ![](_page_246_Picture_5.jpeg)
+- L3548: 
+- L3594: 
+- L3595: ![](_page_249_Picture_8.jpeg)
+
+CHANGED ROWS
+~ OLD L39: <span id="page-3-0"></span>Тақдирига ижодкорлик битилган инсон борки, дард билан яшайди. Буни у яратган бадиий ижодида, жумладан, шоир шеърларида, бастакор куй-қўшиқларида, рассом бўлса ранг-тасвирларида ифодалайди. Демоқчиманки, уларнинг ҳаёлот олами уммонлардек тубсиз, осмон қадар юксак ва бепоён. Аммо кўнгил ойнаси ниҳоятда шаффоф, жуда ҳам нафиски, бошқалар илғамаган жиҳатларни лаҳзада англаб, сониялар ичида нимадир яратади. Шеъриятда исми жисмига монанд сўз айтиш, нозик ташбеҳлар орқали дурдона хулосалар чиқаришга ботир шоир Ботиржон Эргашев ижоди ҳақидаги фикрларимни баён этиш мен учун ҳам осон, ҳам бироз мушкул десам, ишонаверинг. Зеро, унинг шеърлари бир қарашда жуда оддий сўзлардан иборат.
+  NEW L37: Тақдирига ижодкорлик битилган инсон борки, дард билан яшайди. Буни у яратган бадиий ижодида, жумладан, шоир шеърларида, бастакор куй-қўшиқларида, рассом бўлса ранг-тасвирларида ифодалайди. Демоқчиманки, уларнинг ҳаёлот олами уммонлардек тубсиз, осмон қадар юксак ва бепоён. Аммо кўнгил ойнаси ниҳоятда шаффоф, жуда ҳам нафиски, бошқалар илғамаган жиҳатларни лаҳзада англаб, сониялар ичида нимадир яратади. Шеъриятда исми жисмига монанд сўз айтиш, нозик ташбеҳлар орқали дурдона хулосалар чиқаришга ботир шоир Ботиржон Эргашев ижоди ҳақидаги фикрларимни баён этиш мен учун ҳам осон, ҳам бироз мушкул десам, ишонаверинг. Зеро, унинг шеърлари бир қарашда жуда оддий сўзлардан иборат.
+~ OLD L113: #### <span id="page-9-0"></span>*-т»* *<m-*
+  NEW L101: #### *-т»* *<m-*
+~ OLD L169: #### <span id="page-13-0"></span>*«№■*
+  NEW L153: #### *«№■*
+~ OLD L170: 
+  NEW L154: 
+~ OLD L171: ![](_page_13_Picture_1.jpeg)
+  NEW L155: 
+~ OLD L195: ![](_page_14_Picture_4.jpeg)
+  NEW L173: #### **АЙТИБ БЕР!**Суриядаги уруш қурбони бўлган ёш боланинг сўнгги сўзлари бутун жаҳон аҳлини ларзага солди. Шифокорлар оғир яраланган боланинг ҳаётини сақлаб қолишга қанча уринмасин, барча ҳаракатлар беҳуда кетди.
+~ OLD L196: 
+  NEW L174: 
+~ OLD L197: #### <span id="page-15-0"></span>**АЙТИБ БЕР!**Суриядаги уруш қурбони бўлган ёш боланинг сўнгги сўзлари бутун жаҳон аҳлини ларзага солди. Шифокорлар оғир яраланган боланинг ҳаётини сақлаб қолишга қанча уринмасин, барча ҳаракатлар беҳуда кетди.
+  NEW L175: 
+~ OLD L223: ![](_page_16_Picture_6.jpeg)
+  NEW L197: #### --------------------------------------------------------------------------
+~ OLD L224: 
+  NEW L198: 
+~ OLD L225: #### <span id="page-17-0"></span>--------------------------------------------------------------------------
+  NEW L199: 
+~ OLD L247: #### <span id="page-18-0"></span>**МУДҲИШ МАНЗАРА**
+  NEW L219: #### **МУДҲИШ МАНЗАРА**
+~ OLD L269: ![](_page_19_Picture_3.jpeg)
+  NEW L239: #### -------------------------------------------------------------------------- *-т* **УРУШ ВА ҒАЛАБА**
+~ OLD L270: 
+  NEW L240: 
+~ OLD L271: #### <span id="page-20-0"></span>-------------------------------------------------------------------------- *-т* **УРУШ ВА ҒАЛАБА**
+  NEW L241: 
+~ OLD L307: ![](_page_22_Picture_3.jpeg)
+  NEW L271: #### **ДЕҲҚОНЛАРИМ**
+~ OLD L308: 
+  NEW L272: 
+~ OLD L309: #### <span id="page-23-0"></span>**ДЕҲҚОНЛАРИМ**
+  NEW L273: 
+~ OLD L321: ![](_page_23_Picture_6.jpeg)
+  NEW L283: #### *•ф \** ** Томир ёйиб, меҳр бергандай Гўё юрак вужудни ўйлаб, Темир йўллар хизмат учун шай, Бу кун бутун ўлкамиз бўйлаб.
+~ OLD L322: 
+  NEW L284: 
+~ OLD L323: #### *•ф \** **<\*► ТЕМИРЙЎЛЧИЛАР**<span id="page-24-0"></span>Томир ёйиб, меҳр бергандай Гўё юрак вужудни ўйлаб, Темир йўллар хизмат учун шай, Бу кун бутун ўлкамиз бўйлаб.
+  NEW L285: 
+~ OLD L335: ![](_page_24_Picture_7.jpeg)
+  NEW L295: #### *—---------------------------------------------------------------------***ФАВВОРАЛАР**
+~ OLD L336: 
+  NEW L296: 
+~ OLD L337: #### <span id="page-25-0"></span>*—---------------------------------------------------------------------***ФАВВОРАЛАР**
+  NEW L297: 
+~ OLD L351: ![](_page_25_Picture_7.jpeg)
+  NEW L309: #### **БОЛАЛАР УЙИ**
+~ OLD L352: 
+  NEW L310: 
+~ OLD L353: #### <span id="page-26-0"></span>**БОЛАЛАР УЙИ**
+  NEW L311: 
+~ OLD L373: ![](_page_27_Picture_3.jpeg)
+  NEW L327: #### -------------------------------------------------------------------------- **КИТОБГА БЕГОНА БЎЛГАНЛАР...**
+~ OLD L374: 
+  NEW L328: 
+~ OLD L375: #### <span id="page-28-0"></span>-------------------------------------------------------------------------- **КИТОБГА БЕГОНА БЎЛГАНЛАР...**
+  NEW L329: 
+~ OLD L383: ![](_page_28_Picture_4.jpeg)
+  NEW L335: #### --------------------------------------------------------------------------
+~ OLD L384: 
+  NEW L336: 
+~ OLD L385: #### <span id="page-29-0"></span>--------------------------------------------------------------------------
+  NEW L337: 
+~ OLD L386: 
+  NEW L338: 
+~ OLD L387: ![](_page_29_Picture_1.jpeg)
+  NEW L339: 
+~ OLD L407: #### <span id="page-30-0"></span>**СЎНГГИ ҚЎНҒИРОҚ**
+  NEW L355: #### **СЎНГГИ ҚЎНҒИРОҚ**
+~ OLD L421: ![](_page_30_Picture_7.jpeg)
+  NEW L369: #### **ОНА ЕР**
+~ OLD L422: 
+  NEW L370: 
+~ OLD L423: #### <span id="page-31-0"></span>**ОНА ЕР**
+  NEW L371: 
+~ OLD L451: ![](_page_32_Picture_6.jpeg)
+  NEW L395: #### **БОЛАЛИК**Уттиз саккиз йилим - уттиз саккиз тоғ, Ортимда қолмоқда оқлик, қоралик. Кеча энг яқиним бугун энг узоқ, Йилларим болалик, йўлим - болалик.
+~ OLD L452: 
+  NEW L396: 
+~ OLD L453: #### <span id="page-33-0"></span>**БОЛАЛИК**Уттиз саккиз йилим - уттиз саккиз тоғ, Ортимда қолмоқда оқлик, қоралик. Кеча энг яқиним бугун энг узоқ, Йилларим болалик, йўлим - болалик.
+  NEW L397: 
+~ OLD L522: ![](_page_37_Picture_3.jpeg)
+  NEW L458: #### нм»--------------------------------------------------------------------------*« в -* **ЁШЛИГИМ**
+~ OLD L523: 
+  NEW L459: 
+~ OLD L524: #### <span id="page-38-0"></span>нм»--------------------------------------------------------------------------*« в -* **ЁШЛИГИМ**
+  NEW L460: 
+~ OLD L544: ![](_page_39_Picture_2.jpeg)
+  NEW L476: #### **ГАР НОЛИСАК**
+~ OLD L545: 
+  NEW L477: 
+~ OLD L546: #### <span id="page-40-0"></span>**ГАР НОЛИСАК**
+  NEW L478: 
+~ OLD L592: ![](_page_42_Picture_8.jpeg)
+  NEW L518: #### **БИЛГАНЛАР**
+~ OLD L593: 
+  NEW L519: 
+~ OLD L594: #### <span id="page-43-0"></span>**БИЛГАНЛАР**
+  NEW L520: 
+~ OLD L604: ![](_page_43_Picture_5.jpeg)
+  NEW L528: #### **БАХТ**Она, кўпдир сизни ранжитган пайтим, Мен каби нотавон, саркашдан узр. Гоҳо сиздан азиз бўлди бир байтим, Гоҳ сизни унутиб, изладим ҳузур.
+~ OLD L605: 
+  NEW L529: 
+~ OLD L606: #### <span id="page-44-0"></span>**БАХТ**Она, кўпдир сизни ранжитган пайтим, Мен каби нотавон, саркашдан узр. Гоҳо сиздан азиз бўлди бир байтим, Гоҳ сизни унутиб, изладим ҳузур.
+  NEW L530: 
+~ OLD L620: #### <span id="page-56-0"></span>ЭЙ ТОНГ!
+  NEW L542: #### ЭЙ ТОНГ!
+~ OLD L630: ![](_page_56_Picture_5.jpeg)
+  NEW L552: #### ***----------------------------------------------------------------------***
+~ OLD L631: 
+  NEW L553: 
+~ OLD L632: #### <span id="page-57-0"></span>***----------------------------------------------------------------------***
+  NEW L554: 
+~ OLD L648: #### <span id="page-58-0"></span>***----------------------------------------------------------------------***
+  NEW L568: #### ***----------------------------------------------------------------------***
+~ OLD L656: ![](_page_58_Picture_3.jpeg)
+  NEW L576: #### ***-----------------------------------------------------------------------------*** ТОҒЛАР
+~ OLD L657: 
+  NEW L577: 
+~ OLD L658: #### <span id="page-59-0"></span>***-----------------------------------------------------------------------------*** ТОҒЛАР
+  NEW L578: 
+~ OLD L672: ![](_page_59_Picture_7.jpeg)
+  NEW L590: #### МУҲАББАТ ВА АҚЛ
+~ OLD L673: 
+  NEW L591: 
+~ OLD L674: #### <span id="page-60-0"></span>МУҲАББАТ ВА АҚЛ
+  NEW L592: 
+~ OLD L690: ![](_page_60_Picture_8.jpeg)
+  NEW L606: ## КИМ БЎЛДИМ?
+~ OLD L691: 
+  NEW L607: 
+~ OLD L692: ## <span id="page-61-0"></span>КИМ БЎЛДИМ?
+  NEW L608: 
+~ OLD L718: ![](_page_62_Picture_5.jpeg)
+  NEW L630: #### АЁЛИНГИЗ
+~ OLD L719: 
+  NEW L631: 
+~ OLD L720: #### <span id="page-63-0"></span>АЁЛИНГИЗ
+  NEW L632: 
+~ OLD L736: # <span id="page-64-0"></span>ХАБАРИНГ ЙЎҚ*т*
+  NEW L646: # ХАБАРИНГ ЙЎҚ*т*
+~ OLD L754: <span id="page-65-0"></span>Соҳибини суйгувчи қул – фидойилик, Ўчоғидан учмаган кул – фидойилик.
+  NEW L662: Соҳибини суйгувчи қул – фидойилик, Ўчоғидан учмаган кул – фидойилик.
+~ OLD L762: ![](_page_65_Picture_5.jpeg)
+  NEW L670: #### БОР БЎЛСАНГ...
+~ OLD L763: 
+  NEW L671: 
+~ OLD L764: #### <span id="page-66-0"></span>БОР БЎЛСАНГ...
+  NEW L672: 
+~ OLD L774: ![](_page_66_Picture_5.jpeg)
+  NEW L680: #### ХОТИРА
+~ OLD L775: 
+  NEW L681: 
+~ OLD L776: #### <span id="page-67-0"></span>ХОТИРА
+  NEW L682: 
+~ OLD L786: ![](_page_67_Picture_5.jpeg)
+  NEW L690: #### МАҚТАНАМАН...
+~ OLD L787: 
+  NEW L691: 
+~ OLD L788: #### <span id="page-68-0"></span>МАҚТАНАМАН...
+  NEW L692: 
+~ OLD L798: ![](_page_68_Picture_5.jpeg)
+  NEW L700: #### НАВРЎЗДА
+~ OLD L799: 
+  NEW L701: 
+~ OLD L800: #### <span id="page-69-0"></span>НАВРЎЗДА
+  NEW L702: 
+~ OLD L814: ![](_page_69_Picture_7.jpeg)
+  NEW L714: #### ЎРТАСИДА
+~ OLD L815: 
+  NEW L715: 
+~ OLD L816: #### <span id="page-70-0"></span>ЎРТАСИДА
+  NEW L716: 
+~ OLD L830: ![](_page_70_Picture_7.jpeg)
+  NEW L728: #### АЁЛ
+~ OLD L831: 
+  NEW L729: 
+~ OLD L832: #### <span id="page-71-0"></span>АЁЛ
+  NEW L730: 
+~ OLD L842: ![](_page_71_Picture_5.jpeg)
+  NEW L738: #### МЕНДАН КЕЙИН
+~ OLD L843: 
+  NEW L739: 
+~ OLD L844: #### <span id="page-72-0"></span>МЕНДАН КЕЙИН
+  NEW L740: 
+~ OLD L856: ![](_page_72_Picture_6.jpeg)
+  NEW L750: #### КЕЛУР
+~ OLD L857: 
+  NEW L751: 
+~ OLD L858: #### <span id="page-73-0"></span>КЕЛУР
+  NEW L752: 
+~ OLD L872: ![](_page_73_Picture_7.jpeg)
+  NEW L764: #### УҚУБАТ
+~ OLD L873: 
+  NEW L765: 
+~ OLD L874: #### <span id="page-74-0"></span>УҚУБАТ
+  NEW L766: 
+~ OLD L888: #### <span id="page-75-0"></span>АЁЛЛАР ЁМОНШирин хаёлимни тузғитар шамол, шамоллар ёмон, Билмам ёрим кимни сўради хаёл, хаёллар ёмон.
+  NEW L778: #### АЁЛЛАР ЁМОНШирин хаёлимни тузғитар шамол, шамоллар ёмон, Билмам ёрим кимни сўради хаёл, хаёллар ёмон.
+~ OLD L900: ![](_page_75_Picture_7.jpeg)
+  NEW L790: #### ЭЙ ГУЛДАҲАНИМ
+~ OLD L901: 
+  NEW L791: 
+~ OLD L902: #### <span id="page-76-0"></span>ЭЙ ГУЛДАҲАНИМ
+  NEW L792: 
+~ OLD L922: #### <span id="page-77-0"></span>СЕВГИ НИМА?
+  NEW L810: #### СЕВГИ НИМА?
+~ OLD L938: <span id="page-78-0"></span>---------------------------------------------------------------------- *ф -*
+  NEW L824: ---------------------------------------------------------------------- *ф -*
+~ OLD L944: ![](_page_78_Picture_3.jpeg)
+  NEW L830: #### МАЛИКАЛАРГА ХОС
+~ OLD L945: 
+  NEW L831: 
+~ OLD L946: #### <span id="page-79-0"></span>МАЛИКАЛАРГА ХОС
+  NEW L832: 
+~ OLD L966: <span id="page-80-0"></span>*-т>-*----------------------------------------------------------
+  NEW L850: *-т>-*---------------------------------------------------------- имкон ахтарармиш,
+~ OLD L967: 
+  NEW L851: 
+~ OLD L968: имкон ахтарармиш,
+  NEW L852: Гўёки ойини осмон ахтарармиш.
+~ OLD L969: 
+  NEW L853: 
+~ OLD L970: Гўёки ойини
+  NEW L854: Жайроннинг йўлини сайёд пойлагандай,
+~ OLD L971: 
+  NEW L855: 
+~ OLD L972: осмон ахтарармиш.
+  NEW L856: Ҳар ошиқ кўнгилни ҳижрон ахтарармиш.
+~ OLD L973: 
+  NEW L857: 
+~ OLD L974: Жайроннинг йўлини
+  NEW L858: Ҳижрондан бу жонни бардош асрагайдир,
+~ OLD L975: 
+  NEW L859: 
+~ OLD L976: сайёд пойлагандай,
+  NEW L860: Сабри йўқ ошиқни гумон ахтарармиш.
+~ OLD L977: 
+  NEW L861: 
+~ OLD L978: Ҳар ошиқ кўнгилни
+  NEW L862: Гумонлар юракка солар ўз ғуборин,
+~ OLD L979: 
+  NEW L863: 
+~ OLD L980: ҳижрон ахтарармиш.
+  NEW L864: Гард ҳам ўз-ўзига макон ахтарармиш.
+~ OLD L981: 
+  NEW L865: 
+~ OLD L982: Ҳижрондан бу жонни
+  NEW L866: 
+~ OLD L983: 
+  NEW L867: 
+~ OLD L984: бардош асрагайдир,
+  NEW L868: 
+~ OLD L985: 
+  NEW L869: 
+~ OLD L986: Сабри йўқ ошиқни
+  NEW L870: 
+~ OLD L987: 
+  NEW L871: 
+~ OLD L988: гумон ахтарармиш.
+  NEW L872: 
+~ OLD L989: 
+  NEW L873: 
+~ OLD L990: Гумонлар юракка
+  NEW L874: 
+~ OLD L991: 
+  NEW L875: 
+~ OLD L992: солар ўз ғуборин,
+  NEW L876: 
+~ OLD L993: 
+  NEW L877: 
+~ OLD L994: Гард ҳам ўз-ўзига
+  NEW L878: 
+~ OLD L995: 
+  NEW L879: 
+~ OLD L996: макон ахтарармиш.
+  NEW L880: 
+~ OLD L1002: Шундан ошиқ ёрин
+  NEW L870: Шундан ошиқ ёрин ҳамон ахтарармиш.
+~ OLD L1003: 
+  NEW L871: 
+~ OLD L1004: ҳамон ахтарармиш.
+  NEW L872: Дардга нишон бўлдим, ўқдир қоши камон,
+~ OLD L1005: 
+  NEW L873: 
+~ OLD L1006: Дардга нишон бўлдим,
+  NEW L874: Ҳануз нишонини камон ахтарармиш.
+~ OLD L1007: 
+  NEW L875: 
+~ OLD L1008: ўқдир қоши камон,
+  NEW L876: Жонлар жононини истармиш ҳар маҳал,
+~ OLD L1009: 
+  NEW L877: 
+~ OLD L1010: Ҳануз нишонини
+  NEW L878: Жонларни ҳам ҳар он жонон ахтарармиш.
+~ OLD L1011: 
+  NEW L879: 
+~ OLD L1012: камон ахтарармиш.
+  NEW L880: Ҳижронлар ваҳмига ўтмас Ботирлигинг,
+~ OLD L1013: 
+  NEW L881: 
+~ OLD L1014: Жонлар жононини
+  NEW L882: Улар ишқ йўлида қурбон ахтарармиш.
+~ OLD L1015: 
+  NEW L883: 
+~ OLD L1016: истармиш ҳар маҳал,
+  NEW L884: #### КОКИЛЛАРИ **толим-толим**
+~ OLD L1017: 
+  NEW L885: 
+~ OLD L1018: Жонларни ҳам ҳар он
+  NEW L886: 
+~ OLD L1019: 
+  NEW L887: 
+~ OLD L1020: жонон ахтарармиш.
+  NEW L888: 
+~ OLD L1021: 
+  NEW L889: 
+~ OLD L1022: Ҳижронлар ваҳмига
+  NEW L890: 
+~ OLD L1023: 
+  NEW L891: 
+~ OLD L1024: ўтмас Ботирлигинг,
+  NEW L892: 
+~ OLD L1025: 
+  NEW L893: 
+~ OLD L1026: Улар ишқ йўлида
+  NEW L894: 
+~ OLD L1027: 
+  NEW L895: 
+~ OLD L1028: қурбон ахтарармиш.
+  NEW L896: 
+~ OLD L1029: 
+  NEW L897: 
+~ OLD L1030: #### <span id="page-81-0"></span>КОКИЛЛАРИ **толим-толим**
+  NEW L898: 
+~ OLD L1054: #### <span id="page-82-0"></span>*■Ф*---------------------------------------------------------------------- *=<№•* БОШҚАСИ БЕКОР
+  NEW L908: #### *■Ф*---------------------------------------------------------------------- *=<№•* БОШҚАСИ БЕКОР
+~ OLD L1080: ![](_page_83_Picture_4.jpeg)
+  NEW L932: #### СОҒИНЧ НИМА ЎЗИ?
+~ OLD L1081: 
+  NEW L933: 
+~ OLD L1082: #### <span id="page-83-0"></span>СОҒИНЧ НИМА ЎЗИ?
+  NEW L934: 
+~ OLD L1090: #### <span id="page-84-0"></span>АТАЙЛАБ
+  NEW L940: #### АТАЙЛАБ
+~ OLD L1104: ![](_page_84_Picture_7.jpeg)
+  NEW L954: #### **қоши** КАМОНЛАРДАН
+~ OLD L1105: 
+  NEW L955: 
+~ OLD L1106: #### <span id="page-85-0"></span>**қоши** КАМОНЛАРДАН
+  NEW L956: 
+~ OLD L1120: ![](_page_85_Picture_7.jpeg)
+  NEW L968: # **қийноқ**Хайр, орзу, хайр, мақсадлар, Хайр, майли, эй ишқий туғён. Бизлар бўлдик тирик жасадлар, Кел, лоқайдлик, келақол, армон.
+~ OLD L1121: 
+  NEW L969: 
+~ OLD L1122: # <span id="page-86-0"></span>**қийноқ**Хайр, орзу, хайр, мақсадлар, Хайр, майли, эй ишқий туғён. Бизлар бўлдик тирик жасадлар, Кел, лоқайдлик, келақол, армон.
+  NEW L970: 
+~ OLD L1146: ![](_page_87_Picture_4.jpeg)
+  NEW L990: #### ЎХШАТМАСА, УЧРАТМАС...
+~ OLD L1147: 
+  NEW L991: 
+~ OLD L1148: #### <span id="page-88-0"></span>ЎХШАТМАСА, УЧРАТМАС...
+  NEW L992: 
+~ OLD L1180: ![](_page_89_Picture_7.jpeg)
+  NEW L1020: #### *•т\**---------------------------------------------------------------------- *<т-*
+~ OLD L1181: 
+  NEW L1021: 
+~ OLD L1182: #### <span id="page-90-0"></span>*•т\**---------------------------------------------------------------------- *<т-*
+  NEW L1022: 
+~ OLD L1212: ![](_page_91_Picture_5.jpeg)
+  NEW L1048: #### *•Ф* ---------------------------------------------------------------------- *№■* СЎНГГИ СЎЗИНГ
+~ OLD L1213: 
+  NEW L1049: 
+~ OLD L1214: #### <span id="page-92-0"></span>*•Ф* ---------------------------------------------------------------------- *№■* СЎНГГИ СЎЗИНГ
+  NEW L1050: 
+~ OLD L1232: # <span id="page-93-0"></span>УЧРАГАЙДИР
+  NEW L1066: # УЧРАГАЙДИР
+~ OLD L1248: #### <span id="page-94-0"></span>АБАДИЙ АРМОН
+  NEW L1082: #### АБАДИЙ АРМОН
+~ OLD L1270: ![](_page_95_Picture_3.jpeg)
+  NEW L1102: #### САМИМИЙ ИСТАКБир даврада менга қадаҳ узатилди. Мен умуман ичмаслигимни айтдим. У инсон ҳайратдан ёқасини ушлагудек бўлиб, «Ие, ичмасдан қандай ёзасиз, шоир, илҳом ичганда зўр келади, дейишади-ку?», деб қолди... «Бўлмаган гап», дедим ранжиб. Озгина ширакайф бўлиб олган даврадошимиз, «Ботиржон, хафа бўлманг-у, ичмаслигингизга, тўғриси, ҳайрон қолдим. Чунки шоир деса, хаёлимга шиша, шиша деса, шоир келадиган бўлиб қолган», деди. Мен у инсонга ҳаддидан ошаётганлигини айтиб, чегарадан чиқмаслигини эслатдим. У узр сўради, аммо дилим ғашлигича қолди.
+~ OLD L1271: 
+  NEW L1103: 
+~ OLD L1272: #### <span id="page-96-0"></span>САМИМИЙ ИСТАКБир даврада менга қадаҳ узатилди. Мен умуман ичмаслигимни айтдим. У инсон ҳайратдан ёқасини ушлагудек бўлиб, «Ие, ичмасдан қандай ёзасиз, шоир, илҳом ичганда зўр келади, дейишади-ку?», деб қолди... «Бўлмаган гап», дедим ранжиб. Озгина ширакайф бўлиб олган даврадошимиз, «Ботиржон, хафа бўлманг-у, ичмаслигингизга, тўғриси, ҳайрон қолдим. Чунки шоир деса, хаёлимга шиша, шиша деса, шоир келадиган бўлиб қолган», деди. Мен у инсонга ҳаддидан ошаётганлигини айтиб, чегарадан чиқмаслигини эслатдим. У узр сўради, аммо дилим ғашлигича қолди.
+  NEW L1104: 
+~ OLD L1316: ![](_page_98_Picture_7.jpeg)
+  NEW L1146: #### ЗАҲМАТ ТУҒИЛАДИ...
+~ OLD L1317: 
+  NEW L1147: 
+~ OLD L1318: #### <span id="page-99-0"></span>ЗАҲМАТ ТУҒИЛАДИ...
+  NEW L1148: 
+~ OLD L1370: <span id="page-102-0"></span>Куртаккўзлар билан боқар ширин хаёлли, Қиш бағридан омон чиққан омоним баҳор. Астагина нозлар билан булутрумолли - Қуёш бўлиб юзин очар жононим баҳор, Қиш бағридан омон чиққан омоним баҳор.
+  NEW L1196: Куртаккўзлар билан боқар ширин хаёлли, Қиш бағридан омон чиққан омоним баҳор. Астагина нозлар билан булутрумолли - Қуёш бўлиб юзин очар жононим баҳор, Қиш бағридан омон чиққан омоним баҳор.
+~ OLD L1380: ![](_page_102_Picture_6.jpeg)
+  NEW L1206: #### **УМРИМ КИТОБИ**
+~ OLD L1381: 
+  NEW L1207: 
+~ OLD L1382: #### <span id="page-103-0"></span>**УМРИМ КИТОБИ**
+  NEW L1208: 
+~ OLD L1390: ![](_page_103_Picture_4.jpeg)
+  NEW L1214: # **ЎЗИМ ҲАҚИМДА..**Заҳматларда шаънимни, Йиллаб йиққан Одамман. Гапи ростдир ғанимнинг - Чангдан чиққан Одамман.
+~ OLD L1391: 
+  NEW L1215: 
+~ OLD L1392: # <span id="page-104-0"></span>**ЎЗИМ ҲАҚИМДА..**Заҳматларда шаънимни, Йиллаб йиққан Одамман. Гапи ростдир ғанимнинг - Чангдан чиққан Одамман.
+  NEW L1216: 
+~ OLD L1404: ![](_page_104_Picture_7.jpeg)
+  NEW L1226: #### **ТИЛАГИМ ШУДИР**
+~ OLD L1405: 
+  NEW L1227: 
+~ OLD L1406: #### <span id="page-105-0"></span>**ТИЛАГИМ ШУДИР**
+  NEW L1228: 
+~ OLD L1418: ![](_page_105_Picture_7.jpeg)
+  NEW L1238: #### **ЁЛҒИЗ АЁЛЛАР**
+~ OLD L1419: 
+  NEW L1239: 
+~ OLD L1420: #### <span id="page-106-0"></span>**ЁЛҒИЗ АЁЛЛАР**
+  NEW L1240: 
+~ OLD L1472: ![](_page_108_Picture_11.jpeg)
+  NEW L1284: #### *-т?*--------------------- ------------------------------------------------ *«ш-***ШИФОКОРЛАРГА...**
+~ OLD L1473: 
+  NEW L1285: 
+~ OLD L1474: #### <span id="page-109-0"></span>*-т?*--------------------- ------------------------------------------------ *«ш-***ШИФОКОРЛАРГА...**
+  NEW L1286: 
+~ OLD L1500: ![](_page_110_Picture_5.jpeg)
+  NEW L1308: #### **БИЗЛАРНИ АФВ ЭТ!**
+~ OLD L1501: 
+  NEW L1309: 
+~ OLD L1502: #### <span id="page-111-0"></span>**БИЗЛАРНИ АФВ ЭТ!**
+  NEW L1310: 
+~ OLD L1524: ![](_page_112_Picture_3.jpeg)
+  NEW L1328: #### **РАҲМАТ АЙТИБ ЯШАГИН, БОЛАМ!** НИ»
+~ OLD L1525: 
+  NEW L1329: 
+~ OLD L1526: #### **РАҲМАТ АЙТИБ ЯШАГИН, БОЛАМ!**<span id="page-113-0"></span>НИ»
+  NEW L1330: 
+~ OLD L1536: Бу воқеаларни ота-онамга билдирмадик. Иложи бўлса, телевизорни тагида ўтир, «Ахборот»ни вақтинча қўйсат-
+  NEW L1338: Бу воқеаларни ота-онамга билдирмадик. Иложи бўлса, телевизорни тагида ўтир, «Ахборот»ни вақтинча қўйсатмай, бошқа каналларга қўйиб тур, Сардоба ҳақида эшитиб, кенжатойининг ороми бузилганини билиб қолишмасин, деб қишлоқдаги укамга ва унинг тўнғич ўғлига қаттиқ тайинладик.
+~ OLD L1537: 
+  NEW L1339: 
+~ OLD L1538: ![](_page_114_Picture_1.jpeg)
+  NEW L1340: 
+~ OLD L1539: 
+  NEW L1341: 
+~ OLD L1540: май, бошқа каналларга қўйиб тур, Сардоба ҳақида эшитиб, кенжатойининг ороми бузилганини билиб қолишмасин, деб қишлоқдаги укамга ва унинг тўнғич ўғлига қаттиқ тайинладик.
+  NEW L1342: 
+~ OLD L1562: ![](_page_115_Picture_2.jpeg)
+  NEW L1360: #### НИ.
+~ OLD L1563: 
+  NEW L1361: 
+~ OLD L1564: #### <span id="page-116-0"></span>НИ.
+  NEW L1362: 
+~ OLD L1596: ![](_page-117_Picture_7.jpeg)
+  NEW L1390: _page-117_Picture_7.jpeg)
+~ OLD L1597: 
+  NEW L1391: 
+~ OLD L1598: #### <span id="page-118-0"></span>**ГЎЗАЛ ҲАЁТ**
+  NEW L1392: #### **ГЎЗАЛ ҲАЁТ**
+~ OLD L1614: ![](_page-119_Picture_0.jpeg)
+  NEW L1408: _page-119_Picture_0.jpeg)
+~ OLD L1622: ![](_page-119_Picture_4.jpeg)
+  NEW L1416: _page-119_Picture_4.jpeg)
+~ OLD L1623: 
+  NEW L1417: 
+~ OLD L1624: #### <span id="page-120-0"></span>УЙҒОН, ЎҒЛИМ, ТУР, ЎҒЛИМ!Озод ўғлим, ҳур ўғлим, Ҳар онинг ҳузур, ўғлим. Шаҳдингдан кун ёришсин, Юзи ёруғ, нур, ўғлим, Уйғон, ўғлим, тур, ўғлим!
+  NEW L1418: #### УЙҒОН, ЎҒЛИМ, ТУР, ЎҒЛИМ!Озод ўғлим, ҳур ўғлим, Ҳар онинг ҳузур, ўғлим. Шаҳдингдан кун ёришсин, Юзи ёруғ, нур, ўғлим, Уйғон, ўғлим, тур, ўғлим!
+~ OLD L1652: #### <span id="page-122-0"></span>ИНСОН ҲИССИЁТИ
+  NEW L1444: #### ИНСОН ҲИССИЁТИ
+~ OLD L1666: <span id="page-123-0"></span>-*-*------------------------------------------------------
+  NEW L1456: -*-*------------------------------------------------------
+~ OLD L1680: ![](_page_123_Picture_8.jpeg)
+  NEW L1470: ### **ТЎРТЛИКЛАР**
+~ OLD L1681: 
+  NEW L1471: 
+~ OLD L1682: ### <span id="page-124-0"></span>**ТЎРТЛИКЛАР**
+  NEW L1472: 
+~ OLD L1730: <span id="page-128-0"></span>Taqdiriga ijodkorlik bitilgan inson borki, dard bilan yashaydi. Buni u yaratgan badiiy ijodida, jumladan, shoir she'rlarida, bastakor kuy-qo'shiqlarida, rassom bo'lsa rangtasvirlarida ifodalaydi. Demoqchimanki, ularning xayolot olami ummonlardek tubsiz, osmon qadar yuksak va bepoyon. Ammo ko'ngil oynasi nihoyatda shaffof, juda ham nafiski, boshqalar ilg'amagan jihatlarni lahzada anglab, soniyalar ichida nimadir yaratadi. She'riyatda ismi jismiga monand so'z aytish, nozik tashbehlar orqali durdona xulosalar chiqarishga botir shoir Botirjon Ergashev ijodi haqidagi fikrlarimni bayon etish men uchun ham oson, ham biroz mushkul desam, ishonavering. Zero, uning she'rlari bir qarashda juda oddiy so'zlardan iborat.
+  NEW L1512: Taqdiriga ijodkorlik bitilgan inson borki, dard bilan yashaydi. Buni u yaratgan badiiy ijodida, jumladan, shoir she'rlarida, bastakor kuy-qo'shiqlarida, rassom bo'lsa rangtasvirlarida ifodalaydi. Demoqchimanki, ularning xayolot olami ummonlardek tubsiz, osmon qadar yuksak va bepoyon. Ammo ko'ngil oynasi nihoyatda shaffof, juda ham nafiski, boshqalar ilg'amagan jihatlarni lahzada anglab, soniyalar ichida nimadir yaratadi. She'riyatda ismi jismiga monand so'z aytish, nozik tashbehlar orqali durdona xulosalar chiqarishga botir shoir Botirjon Ergashev ijodi haqidagi fikrlarimni bayon etish men uchun ham oson, ham biroz mushkul desam, ishonavering. Zero, uning she'rlari bir qarashda juda oddiy so'zlardan iborat.
+~ OLD L1772: > *Vatan uchun ko'ksim tog', qalqondir sha'nim, Uni desa shamolday uchqur samanim. Bor bo'lsam chamanimdir, o'lsam kafanim, Manguberdilik menga taqdiri azal. Kim yurtiga sodiq tursa, mendirman o'sha...*
+  NEW L1550: > *Vatan uchun ko'ksim tog', qalqondir sha'nim, Uni desa shamolday uchqur samanim. Bor bo'lsam chamanimdir, o'lsam kafanim, Manguberdilik menga taqdiri azal. Kim yurtiga sodiq tursa, mendirman o'sha...* н№----------------------------------------------------------------------*-<№■* Bu she'rni yoshlarimiz yoddan bilishadi, hatto 6-7 yoshlardagi bolakaylar ham xirgoyi qilib yurishganini eshitib qolaman. Shoir uchun, san'atkor uchun bundan ortiq baxt bo'lmasa kerak. Balki, yurakka yaqin satrlar, diltortar ohanglar, degani shudir. Beixtiyor yana kuylay boshlaysiz:
+~ OLD L1773: 
+  NEW L1551: 
+~ OLD L1774: ![](_page_132_Picture_0.jpeg)
+  NEW L1552: 
+~ OLD L1775: 
+  NEW L1553: 
+~ OLD L1776: н№----------------------------------------------------------------------*-<№■* Bu she'rni yoshlarimiz yoddan bilishadi, hatto 6-7 yoshlardagi bolakaylar ham xirgoyi qilib yurishganini eshitib qolaman. Shoir uchun, san'atkor uchun bundan ortiq baxt bo'lmasa kerak. Balki, yurakka yaqin satrlar, diltortar ohanglar, degani shudir. Beixtiyor yana kuylay boshlaysiz:
+  NEW L1554: 
+~ OLD L1786: # <span id="page-133-0"></span>**MENDIRMAN O'SHAL**![](_page_133_Picture_1.jpeg)
+  NEW L1560: # **MENDIRMAN O'SHAL***Maqsud SHAYXZODA*
+~ OLD L1787: 
+  NEW L1561: 
+~ OLD L1788: *Maqsud SHAYXZODA*
+  NEW L1562: 
+~ OLD L1800: #### <span id="page-134-0"></span>*—т*---------------------------------------------------------------------- *—Ф—*
+  NEW L1572: #### *—т*---------------------------------------------------------------------- *—Ф—*
+~ OLD L1824: ![](_page_135_Picture_3.jpeg)
+  NEW L1594: #### **ONATILIM**
+~ OLD L1825: 
+  NEW L1595: 
+~ OLD L1826: #### <span id="page-136-0"></span>**ONATILIM**
+  NEW L1596: 
+~ OLD L1840: ![](_page_136_Picture_7.jpeg)
+  NEW L1608: #### *—ф—*----------------------------------------------------------------------*—ф—***OROLIM**
+~ OLD L1841: 
+  NEW L1609: 
+~ OLD L1842: #### <span id="page-137-0"></span>*—ф—*----------------------------------------------------------------------*—ф—***OROLIM**
+  NEW L1610: 
+~ OLD L1858: #### <span id="page-138-0"></span>*—т—*----------------------------------------------------------------- *—ф—*
+  NEW L1624: #### *—т—*----------------------------------------------------------------- *—ф—*
+~ OLD L1882: ![](_page_139_Picture_3.jpeg)
+  NEW L1644: #### *—т—*-------------------------------------------------------------------- *—♦*Suriyadagi urush qurboni bo'lgan yosh bolaning so'nggi so'zlari butun jahon ahlini larzaga soldi. Shifokorlar og'ir yaralangan bolaning hayotini saqlab qolishga qancha urinmasin, barcha harakatlar behuda ketdi.
+~ OLD L1883: 
+  NEW L1645: 
+~ OLD L1884: #### <span id="page-140-0"></span>*—т—*-------------------------------------------------------------------- *—♦*![](_page_140_Picture_1.jpeg)
+  NEW L1646: 
+~ OLD L1885: 
+  NEW L1647: 
+~ OLD L1886: Suriyadagi urush qurboni bo'lgan yosh bolaning so'nggi so'zlari butun jahon ahlini larzaga soldi. Shifokorlar og'ir yaralangan bolaning hayotini saqlab qolishga qancha urinmasin, barcha harakatlar behuda ketdi.
+  NEW L1648: 
+~ OLD L1914: ![](_page_141_Picture_6.jpeg)
+  NEW L1670: #### ---------------------------------------------------------------------- *-*
+~ OLD L1915: 
+  NEW L1671: 
+~ OLD L1916: #### <span id="page-142-0"></span>---------------------------------------------------------------------- *-*
+  NEW L1672: 
+~ OLD L1934: #### <span id="page-143-0"></span>**MUDHISH MANZARA** *т>*------------------------------------------------------------------------------ *-*
+  NEW L1688: #### **MUDHISH MANZARA** *т>*------------------------------------------------------------------------------ *-*
+~ OLD L1954: #### <span id="page-144-0"></span>•\*»----------------------------------------------------------------------*-ф -*
+  NEW L1708: #### •\*»----------------------------------------------------------------------*-ф -*
+~ OLD L1964: ![](_page_144_Picture_5.jpeg)
+  NEW L1718: #### ♦ ---------------------------------------------------------------------- *\*ш-*
+~ OLD L1965: 
+  NEW L1719: 
+~ OLD L1966: #### <span id="page-145-0"></span>♦ ---------------------------------------------------------------------- *\*ш-*
+  NEW L1720: 
+~ OLD L1990: #### <span id="page-146-0"></span>•\*>---------------------------------------------------------------------- «\*► **DEHQONLARIM**Eng bejirim shamolda ham hatto tinim bor, Ammo tinim bilmas sizday og'a-inim bor. Mehnat bilan umringizda baxt bor, unum bor, Dehqonlarim, tosh gullaydi imkoningizdan, Tuproq darmon olar sizning darmoningizdan.
+  NEW L1742: #### •\*>---------------------------------------------------------------------- «\*► **DEHQONLARIM**Eng bejirim shamolda ham hatto tinim bor, Ammo tinim bilmas sizday og'a-inim bor. Mehnat bilan umringizda baxt bor, unum bor, Dehqonlarim, tosh gullaydi imkoningizdan, Tuproq darmon olar sizning darmoningizdan.
+~ OLD L2000: ![](_page_146_Picture_6.jpeg)
+  NEW L1752: #### **TEMIRYO'LCHILAR**
+~ OLD L2001: 
+  NEW L1753: 
+~ OLD L2002: #### <span id="page-147-0"></span>**TEMIRYO'LCHILAR**
+  NEW L1754: 
+~ OLD L2016: ![](_page_147_Picture_7.jpeg)
+  NEW L1766: #### **FAVVORALAR**
+~ OLD L2017: 
+  NEW L1767: 
+~ OLD L2018: #### <span id="page-148-0"></span>**FAVVORALAR**
+  NEW L1768: 
+~ OLD L2032: ![](_page_148_Picture_7.jpeg)
+  NEW L1780: #### **BOLALAR UYI**
+~ OLD L2033: 
+  NEW L1781: 
+~ OLD L2034: #### <span id="page-149-0"></span>**BOLALAR UYI**
+  NEW L1782: 
+~ OLD L2056: ![](_page_150_Picture_3.jpeg)
+  NEW L1800: #### **KITOBGA BEGONA BO'LGANLAR...** *•ж\**----------------------------------------------------------------------------- *< -*
+~ OLD L2057: 
+  NEW L1801: 
+~ OLD L2058: #### <span id="page-151-0"></span>**KITOBGA BEGONA BO'LGANLAR...** *•ж\**----------------------------------------------------------------------------- *< -*
+  NEW L1802: Kitobni ko'nglingga sham qilgin, kitobdan yorug'roq ziyo yo'q,
+~ OLD L2059: 
+  NEW L1803: 
+~ OLD L2060: Kitobni ko'nglingga sham qilgin,
+  NEW L1804: Kitobga begona bo'lganlar, shum nafsga parvona bo'lgaydir.
+~ OLD L2061: 
+  NEW L1805: 
+~ OLD L2062: kitobdan yorug'roq ziyo yo'q,
+  NEW L1806: Kitobni ko'ngilda jam qilgin, kitobda kibr yo'q, riyo yo'q,
+~ OLD L2063: 
+  NEW L1807: 
+~ OLD L2064: Kitobga begona bo'lganlar,
+  NEW L1808: Kitobga begona bo'lganlar, oxir sho'r peshona bo'lgaydir.
+~ OLD L2065: 
+  NEW L1809: 
+~ OLD L2066: shum nafsga parvona bo'lgaydir.
+  NEW L1810: Kitobsiz armonni yopish yo'q, armonsiz imkon boy berilmas,
+~ OLD L2067: 
+  NEW L1811: 
+~ OLD L2068: Kitobni ko'ngilda jam qilgin,
+  NEW L1812: Kitobsiz omadni topish yo'q, omadsiz zotga toy berilmas,
+~ OLD L2069: 
+  NEW L1813: 
+~ OLD L2070: kitobda kibr yo'q, riyo yo'q,
+  NEW L1814: Kitobsiz ilmga chopish yo'q, ilmsiz to'rdan joy berilmas,
+~ OLD L2071: 
+  NEW L1815: 
+~ OLD L2072: Kitobga begona bo'lganlar,
+  NEW L1816: Kitobga begona bo'lganlar, joylari ostona bo'lgaydir.
+~ OLD L2073: 
+  NEW L1817: 
+~ OLD L2074: oxir sho'r peshona bo'lgaydir.
+  NEW L1818: Kitobday beminnat do'st yo'qdir, bir do'stki, bag'ringni o'ymaydi,
+~ OLD L2075: 
+  NEW L1819: 
+~ OLD L2076: Kitobsiz armonni yopish yo'q,
+  NEW L1820: Kitobday intizor ko'z yo'qdir, hech qachon mehringga to'ymaydi.
+~ OLD L2077: 
+  NEW L1821: 
+~ OLD L2078: armonsiz imkon boy berilmas,
+  NEW L1822: Kitobday sehrli so'z yo'qdir, o'zliging anglatmay qo'ymaydi,
+~ OLD L2079: 
+  NEW L1823: 
+~ OLD L2080: Kitobsiz omadni topish yo'q,
+  NEW L1824: Kitobga begona bo'lganlar, o'zidan begona bo'lgaydir.
+~ OLD L2081: 
+  NEW L1825: 
+~ OLD L2082: omadsiz zotga toy berilmas,
+  NEW L1826: 
+~ OLD L2083: 
+  NEW L1827: 
+~ OLD L2084: Kitobsiz ilmga chopish yo'q,
+  NEW L1828: 
+~ OLD L2085: 
+  NEW L1829: 
+~ OLD L2086: ilmsiz to'rdan joy berilmas,
+  NEW L1830: 
+~ OLD L2087: 
+  NEW L1831: 
+~ OLD L2088: Kitobga begona bo'lganlar,
+  NEW L1832: 
+~ OLD L2089: 
+  NEW L1833: 
+~ OLD L2090: joylari ostona bo'lgaydir.
+  NEW L1834: 
+~ OLD L2091: 
+  NEW L1835: 
+~ OLD L2092: Kitobday beminnat do'st yo'qdir,
+  NEW L1836: 
+~ OLD L2093: 
+  NEW L1837: 
+~ OLD L2094: bir do'stki, bag'ringni o'ymaydi,
+  NEW L1838: 
+~ OLD L2095: 
+  NEW L1839: 
+~ OLD L2096: Kitobday intizor ko'z yo'qdir,
+  NEW L1840: 
+~ OLD L2097: 
+  NEW L1841: 
+~ OLD L2098: hech qachon mehringga to'ymaydi.
+  NEW L1842: 
+~ OLD L2099: 
+  NEW L1843: 
+~ OLD L2100: Kitobday sehrli so'z yo'qdir,
+  NEW L1844: 
+~ OLD L2101: 
+  NEW L1845: 
+~ OLD L2102: o'zliging anglatmay qo'ymaydi,
+  NEW L1846: 
+~ OLD L2103: 
+  NEW L1847: 
+~ OLD L2104: Kitobga begona bo'lganlar,
+  NEW L1848: 
+~ OLD L2105: 
+  NEW L1849: 
+~ OLD L2106: o'zidan begona bo'lgaydir.
+  NEW L1850: 
+~ OLD L2107: 
+  NEW L1851: 
+~ OLD L2108: ![](_page_151_Picture_25.jpeg)
+  NEW L1852: 
+~ OLD L2109: 
+  NEW L1853: 
+~ OLD L2110: <span id="page-152-0"></span>![](_page_152_Picture_1.jpeg)
+  NEW L1854: 
+~ OLD L2132: <span id="page-153-0"></span>Jarang bir xil, ammo ta'sir turfa hol - Birinchi qo'ng'iroq, so'nggi qo'ng'iroq! Kecha yoqimligim bugun sal malol - Birinchi qo'ng'iroq, so'nggi qo'ng'iroq!
+  NEW L1846: Jarang bir xil, ammo ta'sir turfa hol - Birinchi qo'ng'iroq, so'nggi qo'ng'iroq! Kecha yoqimligim bugun sal malol - Birinchi qo'ng'iroq, so'nggi qo'ng'iroq!
+~ OLD L2144: ![](_page_153_Picture_7.jpeg)
+  NEW L1858: #### *•Щ>- -* ....- — =0%|5-
+~ OLD L2145: 
+  NEW L1859: 
+~ OLD L2146: #### <span id="page-154-0"></span>*•Щ>- -* ....- — =0%|5-
+  NEW L1860: 
+~ OLD L2174: ![](_page_155_Picture_7.jpeg)
+  NEW L1884: #### **BOLALIK**
+~ OLD L2175: 
+  NEW L1885: 
+~ OLD L2176: #### <span id="page-156-0"></span>**BOLALIK**
+  NEW L1886: 
+~ OLD L2219: ![](_page_158_Picture_3.jpeg)
+  NEW L1923: #### **ONA HASRATI**
+~ OLD L2220: 
+  NEW L1924: 
+~ OLD L2221: #### <span id="page-159-0"></span>**ONA HASRATI**
+  NEW L1925: 
+~ OLD L2265: ![](_page_162_Picture_2.jpeg)
+  NEW L1961: #### **GAR NOLISAK...**
+~ OLD L2266: 
+  NEW L1962: 
+~ OLD L2267: #### <span id="page-163-0"></span>**GAR NOLISAK...**
+  NEW L1963: 
+~ OLD L2297: ![](_page_164_Picture_5.jpeg)#### <span id="page-165-0"></span>*•ф -*MEHNAT
+  NEW L1989: *•ф -*MEHNAT
+~ OLD L2315: <span id="page-166-0"></span>Mangu tirik zotga aylandi, Xudo o'zi aziz qilganlar. Yirik-yirik zotga aylandi, Zarralarni ilg'ay bilganlar.
+  NEW L2005: Mangu tirik zotga aylandi, Xudo o'zi aziz qilganlar. Yirik-yirik zotga aylandi, Zarralarni ilg'ay bilganlar.
+~ OLD L2349: ![](_page_168_Picture_3.jpeg)
+  NEW L2033: #### *•т>-* *т~* **MEN SENI YAXSHI KO'RAMAN!**
+~ OLD L2350: 
+  NEW L2034: 
+~ OLD L2351: #### <span id="page-169-0"></span>*•т>-* *т~* **MEN SENI YAXSHI KO'RAMAN!**
+  NEW L2035: 
+~ OLD L2377: <span id="page-171-0"></span>*• в-*
+  NEW L2055: *• в-*
+~ OLD L2417: <span id="page-174-0"></span>*ф -*
+  NEW L2091: *ф -*
+~ OLD L2431: ![](_page_174_Picture_7.jpeg)#### <span id="page-175-0"></span>-**Т**---------------------------------------------------------------------- **О'ZGARIB KETDI**
+  NEW L2105: -**Т**---------------------------------------------------------------------- **О'ZGARIB KETDI**
+~ OLD L2469: ![](_page_177_Picture_4.jpeg)
+  NEW L2139: #### **ОНА**
+~ OLD L2470: 
+  NEW L2140: 
+~ OLD L2471: #### <span id="page-178-0"></span>**ОНА**
+  NEW L2141: 
+~ OLD L2489: <span id="page-179-0"></span>Daryo mavji yetsin sohiligacha, Zuhro yetmoq uchun Tohirigacha. Ey tong, meni uyg'otib yubormay tur, Tushimni ko'rayin oxirigacha. Ey tong!
+  NEW L2157: Daryo mavji yetsin sohiligacha, Zuhro yetmoq uchun Tohirigacha. Ey tong, meni uyg'otib yubormay tur, Tushimni ko'rayin oxirigacha. Ey tong!
+~ OLD L2501: <span id="page-180-0"></span>------------------------------------------------------------------------------
+  NEW L2167: ------------------------------------------------------------------------------
+~ OLD L2515: #### <span id="page-181-0"></span>**FASLLAR JANGI**
+  NEW L2181: #### **FASLLAR JANGI**
+~ OLD L2521: ![](_page_181_Picture_3.jpeg)
+  NEW L2187: #### **TOG'LAR**
+~ OLD L2522: 
+  NEW L2188: 
+~ OLD L2523: #### <span id="page-182-0"></span>**TOG'LAR**
+  NEW L2189: 
+~ OLD L2537: ![](_page_182_Picture_7.jpeg)
+  NEW L2201: #### ------------------------------------------------------------
+~ OLD L2538: 
+  NEW L2202: 
+~ OLD L2539: #### <span id="page-183-0"></span>------------------------------------------------------------
+  NEW L2203: 
+~ OLD L2553: ![](_page_183_Picture_7.jpeg)
+  NEW L2215: #### **KIM BO'LDIM?**0 'zingsan azaliy, abadiy borim, Taqdiring oldida faqat jim bo'ldim. Marhamating cheksiz, Parvardigorim - Kecha kim edim-u, bugun kim bo'ldim?
+~ OLD L2554: 
+  NEW L2216: 
+~ OLD L2555: #### <span id="page-184-0"></span>**KIM BO'LDIM?**0 'zingsan azaliy, abadiy borim, Taqdiring oldida faqat jim bo'ldim. Marhamating cheksiz, Parvardigorim - Kecha kim edim-u, bugun kim bo'ldim?
+  NEW L2217: 
+~ OLD L2585: <span id="page-186-0"></span>*■ф*
+  NEW L2241: *■ф*
+~ OLD L2599: #### <span id="page-187-0"></span>**XABARING YO'Q**
+  NEW L2255: #### **XABARING YO'Q**
+~ OLD L2619: <span id="page-188-0"></span>Sohibini suyguvchi qul - fidoyilik, O'chog'idan uchmagan kul - fidoyilik.
+  NEW L2273: Sohibini suyguvchi qul - fidoyilik, O'chog'idan uchmagan kul - fidoyilik.
+~ OLD L2627: ![](_page_188_Picture_5.jpeg)
+  NEW L2281: # *•т?*
+~ OLD L2628: 
+  NEW L2282: 
+~ OLD L2629: # <span id="page-189-0"></span>*•т?*
+  NEW L2283: 
+~ OLD L2641: ![](_page_189_Picture_6.jpeg)
+  NEW L2293: #### *•ф* **XOTIRA**
+~ OLD L2642: 
+  NEW L2294: 
+~ OLD L2643: #### <span id="page-190-0"></span>*•ф* **XOTIRA**
+  NEW L2295: 
+~ OLD L2653: ![](_page_190_Picture_5.jpeg)
+  NEW L2303: #### **MAQTANAMAN** ч№-
+~ OLD L2654: 
+  NEW L2304: 
+~ OLD L2655: #### **MAQTANAMAN**
+  NEW L2305: 
+~ OLD L2656: 
+  NEW L2306: 
+~ OLD L2657: ч№-
+  NEW L2307: 
+~ OLD L2667: ![](_page_191_Picture_5.jpeg)
+  NEW L2313: #### **NAVRO'ZDA**
+~ OLD L2668: 
+  NEW L2314: 
+~ OLD L2669: #### <span id="page-192-0"></span>**NAVRO'ZDA**
+  NEW L2315: 
+~ OLD L2683: ![](_page_192_Picture_7.jpeg)
+  NEW L2327: #### **O'RTASIDA**
+~ OLD L2684: 
+  NEW L2328: 
+~ OLD L2685: #### <span id="page-193-0"></span>**O'RTASIDA**
+  NEW L2329: 
+~ OLD L2701: ![](_page_193_Picture_7.jpeg)
+  NEW L2343: #### **AYOL** *•ф* -----------------------------------------------------------------------
+~ OLD L2702: 
+  NEW L2344: 
+~ OLD L2703: #### **AYOL**<span id="page-194-0"></span>*•ф* -----------------------------------------------------------------------
+  NEW L2345: 
+~ OLD L2713: ![](_page_194_Picture_5.jpeg)
+  NEW L2353: #### **MENDAN KEYIN**
+~ OLD L2714: 
+  NEW L2354: 
+~ OLD L2715: #### <span id="page-195-0"></span>**MENDAN KEYIN**
+  NEW L2355: 
+~ OLD L2747: <span id="page-197-0"></span>*•Ш>=*----------------------------------------------------------------------
+  NEW L2381: *•Ш>=*----------------------------------------------------------------------
+~ OLD L2763: <span id="page-198-0"></span>Shirin xayolimni to'zg'itar shamol, shamollar yomon, Bilmam yorim kimni suradi xayol, xayollar yomon.
+  NEW L2397: Shirin xayolimni to'zg'itar shamol, shamollar yomon, Bilmam yorim kimni suradi xayol, xayollar yomon.
+~ OLD L2775: ![](_page_198_Picture_7.jpeg)
+  NEW L2409: # *•т>-*---------------------------------------------------------------------- *\*№■*
+~ OLD L2776: 
+  NEW L2410: 
+~ OLD L2777: # <span id="page-199-0"></span>*•т>-*---------------------------------------------------------------------- *\*№■*
+  NEW L2411: 
+~ OLD L2797: #### <span id="page-200-0"></span>♦ ««► **SEVGI NIMA?**
+  NEW L2429: #### ♦ ««► **SEVGI NIMA?**
+~ OLD L2809: ![](_page_200_Picture_6.jpeg)
+  NEW L2441: #### **MEN SENI SEVAMAN**
+~ OLD L2810: 
+  NEW L2442: 
+~ OLD L2811: #### <span id="page-201-0"></span>**MEN SENI SEVAMAN**
+  NEW L2443: 
+~ OLD L2817: ![](_page_201_Picture_3.jpeg)
+  NEW L2447: # *-т>-***-----------------------------------------------------------------***-<т-***MALIKALARGA XOS**
+~ OLD L2818: 
+  NEW L2448: 
+~ OLD L2819: # <span id="page-202-0"></span>*-т>-***-----------------------------------------------------------------***-<т-***MALIKALARGA XOS**
+  NEW L2449: 
+~ OLD L2837: <span id="page-203-0"></span>Oshiqlar visolga
+  NEW L2465: Oshiqlar visolga imkon axtararmish,
+~ OLD L2838: 
+  NEW L2466: 
+~ OLD L2839: imkon axtararmish,
+  NEW L2467: Go'yoki oyini osmon axtararmish.
+~ OLD L2840: 
+  NEW L2468: 
+~ OLD L2841: Go'yoki oyini
+  NEW L2469: Jayronning yo'lini sayyod poylaganday,
+~ OLD L2842: 
+  NEW L2470: 
+~ OLD L2843: osmon axtararmish.
+  NEW L2471: Har oshiq ko'ngilni hijron axtararmish.
+~ OLD L2844: 
+  NEW L2472: 
+~ OLD L2845: Jayronning yo'lini
+  NEW L2473: Hijrondan bu jonni bardosh asragaydir,
+~ OLD L2846: 
+  NEW L2474: 
+~ OLD L2847: sayyod poylaganday,
+  NEW L2475: Sabri yo'q oshiqni gumon axtararmish.
+~ OLD L2848: 
+  NEW L2476: 
+~ OLD L2849: Har oshiq ko'ngilni
+  NEW L2477: Gumonlar yurakka solar o'z g'uborin,
+~ OLD L2850: 
+  NEW L2478: 
+~ OLD L2851: hijron axtararmish.
+  NEW L2479: Gard ham o'z-o'ziga makon axtararmish.
+~ OLD L2852: 
+  NEW L2480: 
+~ OLD L2853: Hijrondan bu jonni
+  NEW L2481: 
+~ OLD L2854: 
+  NEW L2482: 
+~ OLD L2855: bardosh asragaydir,
+  NEW L2483: 
+~ OLD L2856: 
+  NEW L2484: 
+~ OLD L2857: Sabri yo'q oshiqni
+  NEW L2485: 
+~ OLD L2858: 
+  NEW L2486: 
+~ OLD L2859: gumon axtararmish.
+  NEW L2487: 
+~ OLD L2860: 
+  NEW L2488: 
+~ OLD L2861: Gumonlar yurakka
+  NEW L2489: 
+~ OLD L2862: 
+  NEW L2490: 
+~ OLD L2863: solar o'z g'uborin,
+  NEW L2491: 
+~ OLD L2864: 
+  NEW L2492: 
+~ OLD L2865: Gard ham o'z-o'ziga
+  NEW L2493: 
+~ OLD L2866: 
+  NEW L2494: 
+~ OLD L2867: makon axtararmish.
+  NEW L2495: 
+~ OLD L2873: Shundan oshiq yorin
+  NEW L2485: Shundan oshiq yorin hamon axtararmish.
+~ OLD L2874: 
+  NEW L2486: 
+~ OLD L2875: hamon axtararmish.
+  NEW L2487: Dardga nishon bo'ldim, yo'qdir qoshi kamon,
+~ OLD L2876: 
+  NEW L2488: 
+~ OLD L2877: Dardga nishon bo'ldim,
+  NEW L2489: Hanuz nishonini kamon axtararmish.
+~ OLD L2878: 
+  NEW L2490: 
+~ OLD L2879: yo'qdir qoshi kamon,
+  NEW L2491: Jonlar jononini istarmish har mahal,
+~ OLD L2880: 
+  NEW L2492: 
+~ OLD L2881: Hanuz nishonini
+  NEW L2493: Jonlarni ham har on jonon axtararmish.
+~ OLD L2882: 
+  NEW L2494: 
+~ OLD L2883: kamon axtararmish.
+  NEW L2495: Hijronlar vahmiga o'tmas Botirliging,
+~ OLD L2884: 
+  NEW L2496: 
+~ OLD L2885: Jonlar jononini
+  NEW L2497: Ular ishq yo'lida qurbon axtararmish.
+~ OLD L2886: 
+  NEW L2498: 
+~ OLD L2887: istarmish har mahal,
+  NEW L2499: #### *• ф* ---------------------------------------------------------------------- *-ф-***KOKILLARI TOLIM-TOLIM**Yorim ortga qaytmay, ahdidan qaytdi, Malol kelganimni bemalol aytdi.
+~ OLD L2888: 
+  NEW L2500: 
+~ OLD L2889: Jonlarni ham har on
+  NEW L2501: 
+~ OLD L2890: 
+  NEW L2502: 
+~ OLD L2891: jonon axtararmish.
+  NEW L2503: 
+~ OLD L2892: 
+  NEW L2504: 
+~ OLD L2893: Hijronlar vahmiga
+  NEW L2505: 
+~ OLD L2894: 
+  NEW L2506: 
+~ OLD L2895: o'tmas Botirliging,
+  NEW L2507: 
+~ OLD L2896: 
+  NEW L2508: 
+~ OLD L2897: Ular ishq yo'lida
+  NEW L2509: 
+~ OLD L2898: 
+  NEW L2510: 
+~ OLD L2899: qurbon axtararmish.
+  NEW L2511: 
+~ OLD L2900: 
+  NEW L2512: 
+~ OLD L2901: #### <span id="page-204-0"></span>*• ф* ---------------------------------------------------------------------- *-ф-***KOKILLARI TOLIM-TOLIM**Yorim ortga qaytmay, ahdidan qaytdi, Malol kelganimni bemalol aytdi.
+  NEW L2513: 
+~ OLD L2925: <span id="page-205-0"></span>Mani dardimga tabibsanki, sandan boshqasi bekor, Malhamingbop bir xastamanki, mandan boshqasi bekor.
+  NEW L2523: Mani dardimga tabibsanki, sandan boshqasi bekor, Malhamingbop bir xastamanki, mandan boshqasi bekor.
+~ OLD L2941: <span id="page-206-0"></span>Seni sevib qolmoqlik mumkin, Yozish mumkin vasfingga g'azal. Minglab oshiq hajringda tun-kun, Bo'zlamog'i mumkindir, go'zal.
+  NEW L2537: Seni sevib qolmoqlik mumkin, Yozish mumkin vasfingga g'azal. Minglab oshiq hajringda tun-kun, Bo'zlamog'i mumkindir, go'zal.
+~ OLD L2945: ![](_page_206_Picture_3.jpeg)
+  NEW L2541: #### **SOG'INCH NIMA O'ZI?**
+~ OLD L2946: 
+  NEW L2542: 
+~ OLD L2947: #### <span id="page-206-1"></span>**SOG'INCH NIMA O'ZI?**
+  NEW L2543: 
+~ OLD L2955: #### <span id="page-207-0"></span>**ATAYLAB**
+  NEW L2549: #### **ATAYLAB**
+~ OLD L2969: ![](_page_207_Picture_8.jpeg)
+  NEW L2563: #### **QOSHI KAMONLARDAN**
+~ OLD L2970: 
+  NEW L2564: 
+~ OLD L2971: #### <span id="page-208-0"></span>**QOSHI KAMONLARDAN**
+  NEW L2565: 
+~ OLD L3015: ![](_page_210_Picture_5.jpeg)
+  NEW L2603: #### *•Ф* ---------------------------------------------------------------------- *\*в-*
+~ OLD L3016: 
+  NEW L2604: 
+~ OLD L3017: #### <span id="page-211-0"></span>*•Ф* ---------------------------------------------------------------------- *\*в-*
+  NEW L2605: 
+~ OLD L3033: ![](_page_211_Picture_8.jpeg)
+  NEW L2619: #### **QIZG'ON**
+~ OLD L3034: 
+  NEW L2620: 
+~ OLD L3035: #### <span id="page-212-0"></span>**QIZG'ON**
+  NEW L2621: 
+~ OLD L3051: ![](_page_212_Picture_7.jpeg)
+  NEW L2635: #### **OMAD***Aytishadiki, barvaqt turgan odamning omadi chopadi, yo'q, barvaqt turganda kayfiyati yaxshi bo'lgan odamning omadi chopadi.*
+~ OLD L3052: 
+  NEW L2636: 
+~ OLD L3053: #### <span id="page-213-0"></span>**OMAD***Aytishadiki, barvaqt turgan odamning omadi chopadi, yo'q, barvaqt turganda kayfiyati yaxshi bo'lgan odamning omadi chopadi.*
+  NEW L2637: 
+~ OLD L3077: ![](_page_214_Picture_5.jpeg)
+  NEW L2657: #### нЦв»---------------------------------------------------------------------- *<№-* **SO'NGGI SO'ZING**
+~ OLD L3078: 
+  NEW L2658: 
+~ OLD L3079: #### <span id="page-215-0"></span>нЦв»---------------------------------------------------------------------- *<№-* **SO'NGGI SO'ZING**
+  NEW L2659: 
+~ OLD L3101: ![](_page_216_Picture_4.jpeg)
+  NEW L2675: #### нов»----------------------------------------------------------------------<\*►
+~ OLD L3102: 
+  NEW L2676: 
+~ OLD L3103: #### <span id="page-217-0"></span>нов»----------------------------------------------------------------------<\*►
+  NEW L2677: 
+~ OLD L3121: #### <span id="page-218-0"></span>*•Ф* ---------------------------------------------------------------------- *\*№-* **ABADIY ARMON**
+  NEW L2693: #### *•Ф* ---------------------------------------------------------------------- *\*№-* **ABADIY ARMON**
+~ OLD L3122: 
+  NEW L2694: 
+~ OLD L3123: ![](_page_218_Picture_1.jpeg)
+  NEW L2695: 
+~ OLD L3147: <span id="page-220-0"></span>Bir davrada menga qadah uzatildi. Men umuman ichmasligimni aytdim. U inson hayratdan yoqasini ushlagudek bo'lib, «Iye, ichmasdan qanday yozasiz, shoir, ilhom ichganda zo'r keladi, deyishadi-ku?», deb qoldi... «Bo'lmagan gap», dedim, zarda bilan. Ozgina shirakayf bo'lib olgan davradoshimiz, «Botirjon, xafa bo'lmang-u ichmasligingizda, to'g'risi, hayron qoldim. Chunki, shoir desa, xayolimga shisha, shisha desa, shoir keladigan bo'lib qolgan», dedi. Men u insonga haddidan oshayotganligini aytib, chegaradan chiqmasligini eslatdim. U uzr so'radi, ammo dilim g'ashligicha qoldi.
+  NEW L2713: Bir davrada menga qadah uzatildi. Men umuman ichmasligimni aytdim. U inson hayratdan yoqasini ushlagudek bo'lib, «Iye, ichmasdan qanday yozasiz, shoir, ilhom ichganda zo'r keladi, deyishadi-ku?», deb qoldi... «Bo'lmagan gap», dedim, zarda bilan. Ozgina shirakayf bo'lib olgan davradoshimiz, «Botirjon, xafa bo'lmang-u ichmasligingizda, to'g'risi, hayron qoldim. Chunki, shoir desa, xayolimga shisha, shisha desa, shoir keladigan bo'lib qolgan», dedi. Men u insonga haddidan oshayotganligini aytib, chegaradan chiqmasligini eslatdim. U uzr so'radi, ammo dilim g'ashligicha qoldi.
+~ OLD L3179: #### <span id="page-222-0"></span>4Ц»---------------------------------------------------------------------- *\*Ш-***SHOIR**Do'stim, qulog'ingga aytar gapim bor, O'zingga do'stni sen shoirdan izla. Senlasang, o'zingni senlagin takror, Va lekin shoirni e'zozla, sizla.
+  NEW L2743: #### 4Ц»---------------------------------------------------------------------- *\*Ш-***SHOIR**Do'stim, qulog'ingga aytar gapim bor, O'zingga do'stni sen shoirdan izla. Senlasang, o'zingni senlagin takror, Va lekin shoirni e'zozla, sizla.
+~ OLD L3191: ![](_page_222_Picture_7.jpeg)
+  NEW L2755: #### ------------------------------------------------------------ *\*ш*
+~ OLD L3192: 
+  NEW L2756: 
+~ OLD L3193: #### <span id="page-223-0"></span>------------------------------------------------------------ *\*ш*
+  NEW L2757: 
+~ OLD L3205: ![](_page_223_Picture_6.jpeg)
+  NEW L2767: #### **YETAR**
+~ OLD L3206: 
+  NEW L2768: 
+~ OLD L3207: #### <span id="page-224-0"></span>**YETAR**
+  NEW L2769: 
+~ OLD L3231: #### <span id="page-225-0"></span>**TILAK**
+  NEW L2791: #### **TILAK**
+~ OLD L3245: #### <span id="page-226-0"></span>**OMONIM BAHOR**
+  NEW L2805: #### **OMONIM BAHOR**
+~ OLD L3265: <span id="page-227-0"></span>Varaq-varaq o'tadi har kun, Umrim - kitob, har bobi yilim. Kunlarimdan yorishmas nechun, Vujudimning oftobi dilim?
+  NEW L2823: Varaq-varaq o'tadi har kun, Umrim - kitob, har bobi yilim. Kunlarimdan yorishmas nechun, Vujudimning oftobi dilim?
+~ OLD L3271: ![](_page_227_Picture_5.jpeg)
+  NEW L2829: #### **O'ZIM HAQIMDA...**
+~ OLD L3272: 
+  NEW L2830: 
+~ OLD L3273: #### <span id="page-228-0"></span>**O'ZIM HAQIMDA...**
+  NEW L2831: 
+~ OLD L3287: ![](_page_228_Picture_7.jpeg)
+  NEW L2843: #### *•т?*---------------------------------------------------------------------- *\*в-*
+~ OLD L3288: 
+  NEW L2844: 
+~ OLD L3289: #### <span id="page-229-0"></span>*•т?*---------------------------------------------------------------------- *\*в-*
+  NEW L2845: 
+~ OLD L3307: <span id="page-230-0"></span>Hech kim o'z joniga yomonlikni ravo ko'rmaydi, ammo bilibmi, bilmaymi, o'zlarini azoblar qa'riga otayotganlar ham talaygina. Ayol - bu mashaqqatlar chigilini yechuvchi, kerak bo'lsa, bu yo'lda jondan kechuvchi ulkan matonat egasidir. Biroq shunday muqaddas nomni xiralashtirayotgan, biror kimning ko'ngliga yo'l topa olmay, qaynona-qaynotaning kelinini ham qizim-ku, deb bergan tanbehini «hazm» qila olmay, jondan aziz oilasidan, turmushidan, shirin-shirin farzandlar oromidan kechib, o'z ko'nglining ko'chasida yurgan ayollar har qadamda uchrab turibdi. Ularning biriga aka, biriga uka, yana boshqasiga do'st sifatida insof so'rab aytaman... Ko'zingizni oching, yaxshi kuningizni oldindan izlamang, uni ortda qoldirib ketyapsiz. Tez ortingizga... Oilangizga... Farzandlaringizga qayting.
+  NEW L2859: Hech kim o'z joniga yomonlikni ravo ko'rmaydi, ammo bilibmi, bilmaymi, o'zlarini azoblar qa'riga otayotganlar ham talaygina. Ayol - bu mashaqqatlar chigilini yechuvchi, kerak bo'lsa, bu yo'lda jondan kechuvchi ulkan matonat egasidir. Biroq shunday muqaddas nomni xiralashtirayotgan, biror kimning ko'ngliga yo'l topa olmay, qaynona-qaynotaning kelinini ham qizim-ku, deb bergan tanbehini «hazm» qila olmay, jondan aziz oilasidan, turmushidan, shirin-shirin farzandlar oromidan kechib, o'z ko'nglining ko'chasida yurgan ayollar har qadamda uchrab turibdi. Ularning biriga aka, biriga uka, yana boshqasiga do'st sifatida insof so'rab aytaman... Ko'zingizni oching, yaxshi kuningizni oldindan izlamang, uni ortda qoldirib ketyapsiz. Tez ortingizga... Oilangizga... Farzandlaringizga qayting.
+~ OLD L3337: <span id="page-232-0"></span>Vatan nima, koʻngilning shu savoli ham Vatan, Javob uchun har yon uchgan xayoli ham Vatan.
+  NEW L2885: Vatan nima, koʻngilning shu savoli ham Vatan, Javob uchun har yon uchgan xayoli ham Vatan.
+~ OLD L3353: ![](_page_232_Picture_9.jpeg)
+  NEW L2901: #### **SHIFOKORLARGA... ♦ --------------------------------------------------------------------------------- =<\*\*-**
+~ OLD L3354: 
+  NEW L2902: 
+~ OLD L3355: #### <span id="page-233-0"></span>**SHIFOKORLARGA... ♦ --------------------------------------------------------------------------------- =<\*\*-**
+  NEW L2903: 
+~ OLD L3387: <span id="page-235-0"></span>Biz qudrating oldida bechoramiz, rost, Kutilmagan ko'rinmas baloni daf et! Sonsiz gunohlar uchun olmagin qasos, Bizni afv et, Yagonam, bizlarni afv et!
+  NEW L2929: Biz qudrating oldida bechoramiz, rost, Kutilmagan ko'rinmas baloni daf et! Sonsiz gunohlar uchun olmagin qasos, Bizni afv et, Yagonam, bizlarni afv et!
+~ OLD L3407: ![](_page_236_Picture_3.jpeg)
+  NEW L2947: # **♦ ---------------------------------------------------------------------------------** *-ф-*
+~ OLD L3408: 
+  NEW L2948: 
+~ OLD L3409: # <span id="page-237-0"></span>**♦ ---------------------------------------------------------------------------------** *-ф-*
+  NEW L2949: 
+~ OLD L3419: Bu voqealarni ota-onamga bildirmadik. Iloji bo'lsa, televizorning tagida o'tir, Axborotni vaqtincha ko'rsatmay, Navo-navoga qo'yib tur, Sardoba haqida eshitib, kenjatoyining oromi buzilganini
+  NEW L2957: Bu voqealarni ota-onamga bildirmadik. Iloji bo'lsa, televizorning tagida o'tir, Axborotni vaqtincha ko'rsatmay, Navo-navoga qo'yib tur, Sardoba haqida eshitib, kenjatoyining oromi buzilganini bilib qolishmasin, deb qishloqdagi ukamga va uning to'ng'ich o'g'liga qattiq tayinladik.
+~ OLD L3420: 
+  NEW L2958: 
+~ OLD L3421: ![](_page_238_Picture_0.jpeg)
+  NEW L2959: 
+~ OLD L3422: 
+  NEW L2960: 
+~ OLD L3423: ![](_page_238_Picture_1.jpeg)
+  NEW L2961: 
+~ OLD L3424: 
+  NEW L2962: 
+~ OLD L3425: bilib qolishmasin, deb qishloqdagi ukamga va uning to'ng'ich o'g'liga qattiq tayinladik.
+  NEW L2963: 
+~ OLD L3451: <span id="page-240-0"></span>*-----------------------------------------------------*
+  NEW L2979: *-----------------------------------------------------*
+~ OLD L3487: <span id="page-242-0"></span>Tashvish kelsa, birdam, birdona xalqmiz, Haq deb yashar fe'li durdona xalqmiz. Ey, yurtdoshlar, qadni mag'rur tutaylik, Zahmatlarni yenggan mardona xalqmiz!
+  NEW L3011: Tashvish kelsa, birdam, birdona xalqmiz, Haq deb yashar fe'li durdona xalqmiz. Ey, yurtdoshlar, qadni mag'rur tutaylik, Zahmatlarni yenggan mardona xalqmiz!
+~ OLD L3509: ![](_page_243_Picture_4.jpeg)
+  NEW L3031: #### **UYG'ON, O'G'LIM, TUR, O'G'LIM!**Ozod o'g'lim, hur o'g'lim, Har oning huzur, o'g'lim. Shahdingdan kun yorishsin, Yuzi yorug' nur, o'g'lim, Uyg'on, o'g'lim, tur, o'g'lim!
+~ OLD L3510: 
+  NEW L3032: 
+~ OLD L3511: #### <span id="page-244-0"></span>**UYG'ON, O'G'LIM, TUR, O'G'LIM!**Ozod o'g'lim, hur o'g'lim, Har oning huzur, o'g'lim. Shahdingdan kun yorishsin, Yuzi yorug' nur, o'g'lim, Uyg'on, o'g'lim, tur, o'g'lim!
+  NEW L3033: 
+~ OLD L3537: #### <span id="page-246-0"></span>**INSON HISSIYOTI**
+  NEW L3055: #### **INSON HISSIYOTI**
+~ OLD L3563: ![](_page_247_Picture_7.jpeg)
+  NEW L3079: #### ♦ ----------------------------------------------------------------------*-ф -* **TO'RTLIKLAR**
+~ OLD L3564: 
+  NEW L3080: 
+~ OLD L3565: #### <span id="page-248-0"></span>♦ ----------------------------------------------------------------------*-ф -* **TO'RTLIKLAR**
+  NEW L3081: 
+~ OLD L3649: | <b>Ў</b>ртасида | 70 |
+  NEW L3161: | Ў ртасида | 70 |
+~ OLD L3674: | | || The state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the#### -**>**
+  NEW L3186: | | || The state of the state of the#### -**>**
+~ OLD L3675: 
+  NEW L3187: 
+~ OLD L3676: ![](_page_253_Picture_1.jpeg)
+  NEW L3188: 
+~ OLD L3680: | Mendirman o'shal                 |     |
+  NEW L3190: | Mendirman o'shal | |
+~ OLD L3681: | Mening do'stim - shu Vatan!      |     |
+  NEW L3191: | Mening do'stim - shu Vatan! | |
+~ OLD L3682: | Ona tilim                        | 136 |
+  NEW L3192: | Ona tilim | 136 |
+~ OLD L3683: | Orolim                           | 137 |
+  NEW L3193: | Orolim | 137 |
+~ OLD L3684: | Chegarachi askar maktubi         | 138 |
+  NEW L3194: | Chegarachi askar maktubi | 138 |
+~ OLD L3685: | Aytib ber!                       | 140 |
+  NEW L3195: | Aytib ber! | 140 |
+~ OLD L3686: | Dil izhorim                      | 142 |
+  NEW L3196: | Dil izhorim | 142 |
+~ OLD L3687: | Mudhish manzara                  | 143 |
+  NEW L3197: | Mudhish manzara | 143 |
+~ OLD L3688: | Urush va gʻalaba                 | 144 |
+  NEW L3198: | Urush va gʻalaba | 144 |
+~ OLD L3689: | Qalqon bolam                     | 145 |
+  NEW L3199: | Qalqon bolam | 145 |
+~ OLD L3690: | Dehqonlarim                      | 146 |
+  NEW L3200: | Dehqonlarim | 146 |
+~ OLD L3691: | Temiryoʻlchilar                  | 147 |
+  NEW L3201: | Temiryoʻlchilar | 147 |
+~ OLD L3692: | Favvoralar                       | 148 |
+  NEW L3202: | Favvoralar | 148 |
+~ OLD L3693: | Bolalar uyi                      | 149 |
+  NEW L3203: | Bolalar uyi | 149 |
+~ OLD L3694: | Kitobga begona boʻlganlar        | 151 |
+  NEW L3204: | Kitobga begona boʻlganlar | 151 |
+~ OLD L3695: | Ibrat olgin                      | 152 |
+  NEW L3205: | Ibrat olgin | 152 |
+~ OLD L3696: | Soʻnggi qoʻngʻiroq               | 153 |
+  NEW L3206: | Soʻnggi qoʻngʻiroq | 153 |
+~ OLD L3697: | Ona yer                          | 154 |
+  NEW L3207: | Ona yer | 154 |
+~ OLD L3698: | Bolalik                          | 156 |
+  NEW L3208: | Bolalik | 156 |
+~ OLD L3699: | Ota hasrati                      | 157 |
+  NEW L3209: | Ota hasrati | 157 |
+~ OLD L3700: | Ona hasrati                      | 159 |
+  NEW L3210: | Ona hasrati | 159 |
+~ OLD L3701: | Yoshligim                        | 161 |
+  NEW L3211: | Yoshligim | 161 |
+~ OLD L3702: | Gar nolisak                      | 163 |
+  NEW L3212: | Gar nolisak | 163 |
+~ OLD L3703: | Mehnat                           | 165 |
+  NEW L3213: | Mehnat | 165 |
+~ OLD L3704: | Bilganlar                        | 166 |
+  NEW L3214: | Bilganlar | 166 |
+~ OLD L3705: | Baxt                             |     |
+  NEW L3215: | Baxt | |
+~ OLD L3706: | Men seni yaxshi koʻraman!        | 169 |
+  NEW L3216: | Men seni yaxshi koʻraman! | 169 |
+~ OLD L3707: | Gul edim                         | 171 |
+  NEW L3217: | Gul edim | 171 |
+~ OLD L3708: | Ming rahmat!                     | 173 |
+  NEW L3218: | Ming rahmat! | 173 |
+~ OLD L3709: | Qiz uzatish                      | 174 |
+  NEW L3219: | Qiz uzatish | 174 |
+~ OLD L3710: | Oʻzgarib ketdi                   | 175 |
+  NEW L3220: | Oʻzgarib ketdi | 175 |
+~ OLD L3711: |                                  |     |
+  NEW L3221: | | |
+~ OLD L3712: 
+  NEW L3222: 
+~ OLD L3713: | • **\***                           | ~0 **)** |
+  NEW L3223: | • **\*** | ~0 **)** |
+~ OLD L3715: | Ne baxt                              | 176         |
+  NEW L3225: | Ne baxt | 176 |
+~ OLD L3716: | Ona                                  | 178         |
+  NEW L3226: | Ona | 178 |
+~ OLD L3717: | Ey tong                              | 179         |
+  NEW L3227: | Ey tong | 179 |
+~ OLD L3718: | Oʻzing oʻzgarmasang – olam oʻzgarmas |             |
+  NEW L3228: | Oʻzing oʻzgarmasang – olam oʻzgarmas | |
+~ OLD L3719: | Fasllar jangi                        |             |
+  NEW L3229: | Fasllar jangi | |
+~ OLD L3720: | Togʻlar                              |             |
+  NEW L3230: | Togʻlar | |
+~ OLD L3721: | Muhabbat va aql                      |             |
+  NEW L3231: | Muhabbat va aql | |
+~ OLD L3722: | Kim boʻldim?                         |             |
+  NEW L3232: | Kim boʻldim? | |
+~ OLD L3723: | Ayolingiz                            | 186         |
+  NEW L3233: | Ayolingiz | 186 |
+~ OLD L3724: | Xabaring yoʻq                        |             |
+  NEW L3234: | Xabaring yoʻq | |
+~ OLD L3725: | Fidoyilik                            |             |
+  NEW L3235: | Fidoyilik | |
+~ OLD L3726: | Bor bo'lsang                         |             |
+  NEW L3236: | Bor bo'lsang | |
+~ OLD L3727: | Xotira                               |             |
+  NEW L3237: | Xotira | |
+~ OLD L3728: | Maqtanaman                           |             |
+  NEW L3238: | Maqtanaman | |
+~ OLD L3729: | Navroʻzda                            |             |
+  NEW L3239: | Navroʻzda | |
+~ OLD L3730: | O'rtasida                            |             |
+  NEW L3240: | O'rtasida | |
+~ OLD L3731: | Ayol                                 | 194         |
+  NEW L3241: | Ayol | 194 |
+~ OLD L3732: | Mendan keyin                         | 195         |
+  NEW L3242: | Mendan keyin | 195 |
+~ OLD L3733: | Kelur                                |             |
+  NEW L3243: | Kelur | |
+~ OLD L3734: | Uqubat                               |             |
+  NEW L3244: | Uqubat | |
+~ OLD L3735: | Ayollar yomon                        |             |
+  NEW L3245: | Ayollar yomon | |
+~ OLD L3736: | Ey guldahanim                        | 199         |
+  NEW L3246: | Ey guldahanim | 199 |
+~ OLD L3737: | Sevgi nima?                          |             |
+  NEW L3247: | Sevgi nima? | |
+~ OLD L3738: | Men seni sevaman                     |             |
+  NEW L3248: | Men seni sevaman | |
+~ OLD L3739: | Malikalarga xos                      | 202         |
+  NEW L3249: | Malikalarga xos | 202 |
+~ OLD L3740: | Axtararmish                          | 203         |
+  NEW L3250: | Axtararmish | 203 |
+~ OLD L3741: | Kokillari tolim-tolim                | 204         |
+  NEW L3251: | Kokillari tolim-tolim | 204 |
+~ OLD L3742: | Boshqasi bekor                       | 205         |
+  NEW L3252: | Boshqasi bekor | 205 |
+~ OLD L3743: | Mumkin                               | 206         |
+  NEW L3253: | Mumkin | 206 |
+~ OLD L3744: | Sog'inch nima o'zi?                  | 206         |
+  NEW L3254: | Sog'inch nima o'zi? | 206 |
+~ OLD L3745: | Ataylab                              | 207         |
+  NEW L3255: | Ataylab | 207 |
+~ OLD L3746: | Qoshi kamonlardan                    | 208         |
+  NEW L3256: | Qoshi kamonlardan | 208 |
+~ OLD L3747: | Qiynoq                               | 209         |
+  NEW L3257: | Qiynoq | 209 |
+~ OLD L3748: | O'xshatmasa, uchratmas               |             |
+  NEW L3258: | O'xshatmasa, uchratmas | |
+~ OLD L3749: | Qizgʻon                              |             |
+  NEW L3259: | Qizgʻon | |
+~ OLD L3750: | Omad                                 |             |
+  NEW L3260: | Omad | |
+~ OLD L3751: | Soʻnggi soʻzing                      |             |
+  NEW L3261: | Soʻnggi soʻzing | |
+~ OLD L3752: | Uchragaydir                          |             |
+  NEW L3262: | Uchragaydir | |
+~ OLD L3753: | Abadiy armon                         |             |
+  NEW L3263: | Abadiy armon | |
+~ OLD L3754: | Samimiy istak                        | 220         |
+  NEW L3264: | Samimiy istak | 220 |
+~ OLD L3755: 
+  NEW L3265: 
+~ OLD L3756: | • **\***(*)                      | -0), K |
+  NEW L3266: | • **\***(*) | -0), K |
+~ OLD L3758: | Shoir                          | 222    |
+  NEW L3268: | Shoir | 222 |
+~ OLD L3759: | Zahmat tugʻiladi               | 223    |
+  NEW L3269: | Zahmat tugʻiladi | 223 |
+~ OLD L3760: | Yetar                          |        |
+  NEW L3270: | Yetar | |
+~ OLD L3761: | Tilak                          | 225    |
+  NEW L3271: | Tilak | 225 |
+~ OLD L3762: | Omonim bahor                   | 226    |
+  NEW L3272: | Omonim bahor | 226 |
+~ OLD L3763: | Umrim kitobi                   | 227    |
+  NEW L3273: | Umrim kitobi | 227 |
+~ OLD L3764: | Oʻzim haqimda                  | 228    |
+  NEW L3274: | Oʻzim haqimda | 228 |
+~ OLD L3765: | Tilagim shudir                 |        |
+  NEW L3275: | Tilagim shudir | |
+~ OLD L3766: | Yolgʻiz ayollar                |        |
+  NEW L3276: | Yolgʻiz ayollar | |
+~ OLD L3767: | Vatan nima?                    | 232    |
+  NEW L3277: | Vatan nima? | 232 |
+~ OLD L3768: | Shifokorlarga                  |        |
+  NEW L3278: | Shifokorlarga | |
+~ OLD L3769: | Bizlarni afv et!               |        |
+  NEW L3279: | Bizlarni afv et! | |
+~ OLD L3770: | Rahmat aytib yashagin, bolam!  |        |
+  NEW L3280: | Rahmat aytib yashagin, bolam! | |
+~ OLD L3771: | Ikki ming yigirma              | 240    |
+  NEW L3281: | Ikki ming yigirma | 240 |
+~ OLD L3772: | Goʻzal hayot                   | 242    |
+  NEW L3282: | Goʻzal hayot | 242 |
+~ OLD L3773: | Uygʻon, oʻgʻlim, tur, oʻgʻlim! |        |
+  NEW L3283: | Uygʻon, oʻgʻlim, tur, oʻgʻlim! | |
+~ OLD L3774: | Inson hissiyoti                |        |
+  NEW L3284: | Inson hissiyoti | |
+~ OLD L3775: | Sevaman                        |        |
+  NEW L3285: | Sevaman | |
+~ OLD L3776: | To'rtliklar                    | 248    |
+  NEW L3286: | To'rtliklar | 248 |
+
+INSERTED ROWS
+- none
+
+REVIEW CHECKLIST
+[ ] I have reviewed this file-level change log.
